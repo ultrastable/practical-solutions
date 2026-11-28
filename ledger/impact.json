@@ -1,12 +1,12 @@
 {
- "at": "2026-11-28T12:16:06.930Z",
+ "at": "2026-11-28T20:31:23.342Z",
  "readings": {
   "impact.ready_share": 0.577,
   "impact.held_back": 3,
   "impact.problems_covered": 0.952,
   "impact.problems_seeking": 811,
   "impact.catalogue_size": 47,
-  "reach.views_30d": 12462
+  "reach.views_30d": 12941
  },
  "assessments": [
   {
@@ -47,8 +47,8 @@
   {
    "id": "reach.views_30d",
    "status": "unknown",
-   "gap": 1247,
-   "value": 12462,
+   "gap": 1295,
+   "value": 12941,
    "note": "history shorter than the plateau window"
   }
  ],
@@ -65,6 +65,10 @@
    {
     "at": 1795806575016,
     "v": 0.577
+   },
+   {
+    "at": 1795897883340,
+    "v": 0.577
    }
   ],
   "impact.held_back": [
@@ -78,6 +82,10 @@
    },
    {
     "at": 1795806575016,
+    "v": 3
+   },
+   {
+    "at": 1795897883340,
     "v": 3
    }
   ],
@@ -93,6 +101,10 @@
    {
     "at": 1795806575016,
     "v": 0.952
+   },
+   {
+    "at": 1795897883340,
+    "v": 0.952
    }
   ],
   "impact.catalogue_size": [
@@ -106,6 +118,10 @@
    },
    {
     "at": 1795806575016,
+    "v": 47
+   },
+   {
+    "at": 1795897883340,
     "v": 47
    }
   ],
@@ -121,6 +137,10 @@
    {
     "at": 1795806575016,
     "v": 12462
+   },
+   {
+    "at": 1795897883340,
+    "v": 12941
    }
   ],
   "impact.problems_seeking": [
