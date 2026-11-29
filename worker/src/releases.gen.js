@@ -5,8 +5,97 @@ export const RELEASES = {
  "schema": "ps-releases/1",
  "min_days": 1,
  "max_gap_days": 7,
- "count": 9,
+ "count": 10,
  "releases": [
+  {
+   "version": "2026.11.29",
+   "date": "2026-11-29",
+   "first": false,
+   "through": "2026-11-29T11:57:46Z",
+   "added": {
+    "problems": [],
+    "solutions": [],
+    "syntheses": [],
+    "insights": [
+     {
+      "id": "latrine-subsidy:1587d680d8",
+      "title": "latrine-subsidy: Lack of community engagement and education undermines subsidy effectiveness"
+     },
+     {
+      "id": "latrine-subsidy:3a0aeac3f5",
+      "title": "latrine-subsidy: Subsidies do not increase latrine ownership"
+     },
+     {
+      "id": "latrine-subsidy:5a25b4de42",
+      "title": "latrine-subsidy: Latrine ownership leads to safely managed waste"
+     },
+     {
+      "id": "latrine-subsidy:691fae3b31",
+      "title": "latrine-subsidy: Subsidies benefit the wealthy at the expense of the poor"
+     },
+     {
+      "id": "pph-bundle:1b97472d42",
+      "title": "pph-bundle: Inequitable access to treatment"
+     },
+     {
+      "id": "pph-bundle:66ff6d29dc",
+      "title": "pph-bundle: Assumed availability of resources"
+     },
+     {
+      "id": "smartphones-for-women:170410c703",
+      "title": "smartphones-for-women: Lack of infrastructure support for long-term smartphone use"
+     },
+     {
+      "id": "smartphones-for-women:191e3b31fc",
+      "title": "smartphones-for-women: Assumption that smartphone access leads to internet use"
+     },
+     {
+      "id": "smartphones-for-women:cb40b1b448",
+      "title": "smartphones-for-women: Dependence on smartphones for financial transactions"
+     },
+     {
+      "id": "smartphones-for-women:dd10b14421",
+      "title": "smartphones-for-women: No increase in household spending"
+     },
+     {
+      "id": "tb-community-screening:0362c9e5dc",
+      "title": "tb-community-screening: Inadequate testing methodology or implementation"
+     },
+     {
+      "id": "tb-community-screening:0c61a64a88",
+      "title": "tb-community-screening: Unnecessary testing and resource waste"
+     },
+     {
+      "id": "tb-community-screening:a587d05fe2",
+      "title": "tb-community-screening: Ineffective reduction in tuberculosis"
+     },
+     {
+      "id": "tb-community-screening:ab03b13bff",
+      "title": "tb-community-screening: Assumed high prevalence of tuberculosis"
+     }
+    ],
+    "features": [
+     {
+      "id": "98e5676",
+      "pr": 277,
+      "title": "Agent: Impact: what keeps \"Reliable immunisation camps with a small incentive\" from ready to implement"
+     }
+    ]
+   },
+   "totals": {
+    "problems": 21,
+    "solutions": 26,
+    "syntheses": 3,
+    "insights": 101
+   },
+   "counts": {
+    "problems": 0,
+    "solutions": 0,
+    "syntheses": 0,
+    "insights": 14,
+    "features": 1
+   }
+  },
   {
    "version": "2026.11.28",
    "date": "2026-11-28",
