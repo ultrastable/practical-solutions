@@ -10,7 +10,7 @@
    "why": "draft refused: figure(s) 0 are not in the abstract of source 1"
   },
   "ncd": {
-   "at": "2026-11-28T20:31:32.494Z",
+   "at": "2026-11-29T20:50:40.761Z",
    "why": "no usable source ([{\"id\":\"ncd\",\"event\":\"kept 0 of 8\"}], query \"diabetes\")"
   },
   "suicide": {
@@ -38,5 +38,5 @@
    ]
   }
  ],
- "at": "2026-11-29T12:30:24.212Z"
+ "at": "2026-11-29T20:50:40.762Z"
 }
