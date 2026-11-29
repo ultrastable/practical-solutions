@@ -1,6 +1,6 @@
 {
  "schema": "ps-syntheses-verified/1",
- "at": "2026-11-28T12:17:58.081Z",
+ "at": "2026-11-29T12:31:20.590Z",
  "entries": {
   "barbershop-hearts": {
    "status": "verified",
@@ -48,9 +48,84 @@
      "reason": "matched"
     }
    },
-   "novelty": [],
-   "novelty_error": "https://api.openalex.org/works -> HTTP 429",
-   "checked_at": "2026-11-28T12:16:59.663Z"
+   "novelty": [
+    {
+     "label": "barbershop and hypertension, Africa or Asia",
+     "total": 19,
+     "closest": [
+      {
+       "title": "Global epidemiology, health burden and effective interventions for elevated blood pressure and hypertension",
+       "year": 2021,
+       "url": "https://doi.org/10.1038/s41569-021-00559-8",
+       "hit": false
+      },
+      {
+       "title": "Addressing global disparities in blood pressure control: perspectives of the International Society of Hypertension",
+       "year": 2022,
+       "url": "https://doi.org/10.1093/cvr/cvac130",
+       "hit": false
+      },
+      {
+       "title": "Prevalence and associated factors of hypertension among Africans",
+       "year": 2026,
+       "url": "https://openalex.org/W7224141463",
+       "hit": false
+      },
+      {
+       "title": "Hypertension in Sub-Saharan Africa: Burden, Barriers and Priorities for Improving Treatment Outcomes",
+       "year": 2025,
+       "url": "https://doi.org/10.1161/circresaha.124.323889",
+       "hit": false
+      },
+      {
+       "title": "World Heart Federation Roadmap for Hypertension – A 2021 Update",
+       "year": 2021,
+       "url": "https://doi.org/10.5334/gh.1066",
+       "hit": false
+      }
+     ],
+     "possible_prior_work": false
+    },
+    {
+     "label": "hair salon and blood pressure",
+     "total": 68,
+     "closest": [
+      {
+       "title": "A Literature Synthesis of Health Promotion Research in Salons and Barbershops",
+       "year": 2014,
+       "url": "https://doi.org/10.1016/j.amepre.2014.02.007",
+       "hit": true
+      },
+      {
+       "title": "Reckoning Time in the Barber Shop:A Qualitative Study of a Barber Navigating Time, Temporality, and Rhythm",
+       "year": 2014,
+       "url": "https://openalex.org/W2243527285",
+       "hit": true
+      },
+      {
+       "title": "A pilot study to examine the feasibility of involving urban beauty salons and stylists in a social marketing campaign aimed at improving calcium consumption among low income, African-American and Hispanic children",
+       "year": 2008,
+       "url": "https://doi.org/10.7282/t3v1254t",
+       "hit": true
+      },
+      {
+       "title": "Formative Development of a Culturally Appropriate Mammography Screening Campaign for Low-Income African-American Women.",
+       "year": 2012,
+       "url": "https://openalex.org/W166737179",
+       "hit": false
+      },
+      {
+       "title": "Stay Beautiful -- Stay Alive: Assessing the Receptivity of African American Beauty Salon Owners to the Integration of Breast Cancer Intervention Programs into Salon Operations",
+       "year": 2013,
+       "url": "https://openalex.org/W45837067",
+       "hit": true
+      }
+     ],
+     "possible_prior_work": true
+    }
+   ],
+   "novelty_error": null,
+   "checked_at": "2026-11-29T12:30:34.140Z"
   },
   "expectation-framing-hearts": {
    "status": "verified",
@@ -101,7 +176,7 @@
    "novelty": [
     {
      "label": "nocebo framing and antihypertensive adherence",
-     "total": 21,
+     "total": 23,
      "closest": [
       {
        "title": "The nocebo effect of drugs",
@@ -128,9 +203,9 @@
        "hit": false
       },
       {
-       "title": "Effectiveness and reliability of hypnosis in stereotaxy: a randomized study",
-       "year": 2024,
-       "url": "https://doi.org/10.1007/s00701-024-05943-0",
+       "title": "Adherence to Pharmacological Smoking Cessation Treatment among Weight-Concerned Women",
+       "year": 2004,
+       "url": "https://openalex.org/W148963916",
        "hit": false
       }
      ],
@@ -138,7 +213,7 @@
     },
     {
      "label": "side-effect counselling script and hypertension in Africa",
-     "total": 1833,
+     "total": 1868,
      "closest": [
       {
        "title": "Integrated management of HIV, diabetes, and hypertension in sub-Saharan Africa (INTE-AFRICA): a pragmatic cluster-randomised, controlled trial",
@@ -175,7 +250,7 @@
     }
    ],
    "novelty_error": null,
-   "checked_at": "2026-11-28T12:17:17.186Z"
+   "checked_at": "2026-11-29T12:30:46.350Z"
   },
   "elder-teaching-at-the-right-level": {
    "status": "verified",
@@ -229,7 +304,7 @@
    "novelty": [
     {
      "label": "older adult volunteers delivering foundational learning in low-income countries",
-     "total": 653,
+     "total": 679,
      "closest": [
       {
        "title": "Literacy and numeracy support for homeless adults",
@@ -266,7 +341,7 @@
     },
     {
      "label": "Teaching at the Right Level and older volunteers",
-     "total": 45175,
+     "total": 46881,
      "closest": [
       {
        "title": "Self-growth, wellbeing and volunteering - Implications for social prescribing: A qualitative study",
@@ -303,7 +378,7 @@
     }
    ],
    "novelty_error": null,
-   "checked_at": "2026-11-28T12:17:35.254Z"
+   "checked_at": "2026-11-29T12:31:08.754Z"
   },
   "kmc-ors-zinc": {
    "status": "failed",
@@ -369,7 +444,7 @@
     }
    ],
    "novelty_error": null,
-   "checked_at": "2026-11-28T12:17:50.039Z"
+   "checked_at": "2026-11-29T12:31:14.883Z"
   },
   "itn-tarl": {
    "status": "failed",
@@ -402,7 +477,7 @@
    "novelty": [
     {
      "label": "Existing studies",
-     "total": 486,
+     "total": 499,
      "closest": [
       {
        "title": "Impact of Insecticide-Treated Nets on Plasmodium falciparum Infection Rates: A Meta-Analysis",
@@ -417,6 +492,12 @@
        "hit": true
       },
       {
+       "title": "Utilisation of insecticide treated nets among women in rural Nigeria: Themes, Stories, and Performance",
+       "year": 2017,
+       "url": "https://openalex.org/W2593651459",
+       "hit": false
+      },
+      {
        "title": "Assessment of the Willingness to Buy and the Use of Insecticide Treated Nets (ITN) among Caregivers of Under-Five Children Attending Immunization Clinics in a Private Tertiary Hospital in Plateau State, Nigeria",
        "year": 2020,
        "url": "https://doi.org/10.4236/aid.2020.102008",
@@ -427,19 +508,13 @@
        "year": 2022,
        "url": "https://doi.org/10.1186/s12936-022-04126-5",
        "hit": false
-      },
-      {
-       "title": "A decline in the coverage and utilization of long-lasting insecticidal nets in Southern Ethiopia: A repeated cross-sectional study",
-       "year": 2025,
-       "url": "https://doi.org/10.1371/journal.pone.0322342",
-       "hit": false
       }
      ],
      "possible_prior_work": true
     }
    ],
    "novelty_error": null,
-   "checked_at": "2026-11-28T12:17:58.081Z"
+   "checked_at": "2026-11-29T12:31:20.590Z"
   }
  },
  "errors": []
