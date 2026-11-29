@@ -1,17 +1,17 @@
 {
  "schema": "ps-redteam/1",
- "at": "2026-11-28T13:34:34.383Z",
+ "at": "2026-11-29T13:44:59.687Z",
  "model": "workers-ai (tenant model Worker)",
  "bySubject": {
   "cash": {
-   "at": "2026-11-23T15:20:26.060Z",
+   "at": "2026-11-29T13:44:59.687Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "No impact on assets and consumption",
-     "falsifier": "A randomized controlled trial showing no significant difference in assets and consumption between treatment and control groups",
+     "challenge": "No improvement in dietary intake",
+     "falsifier": "A randomized controlled trial showing no significant difference in dietary intake between households receiving unconditional cash transfers and those not receiving them",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -19,8 +19,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Inflation hurts local businesses",
-     "falsifier": "Survey data indicating a significant increase in prices and a corresponding decline in sales for local businesses",
+     "challenge": "Inflation harms local businesses",
+     "falsifier": "Data showing a significant increase in local business closures or revenue decline following the implementation of unconditional cash transfers",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -28,8 +28,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assuming perfect targeting",
-     "falsifier": "Audit findings revealing a high rate of targeting errors, with a significant portion of cash transfers going to non-poor households",
+     "challenge": "Assumption of effective targeting",
+     "falsifier": "An audit revealing a high rate of targeting errors, such as cash transfers being received by non-poor households",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -37,8 +37,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Long-run income effects are negligible",
-     "falsifier": "Longitudinal data showing no sustained increase in income for recipient households after the cash transfer program ends",
+     "challenge": "Long-term dependence on cash transfers",
+     "falsifier": "A long-term study showing that households receiving unconditional cash transfers are no more likely to have increased their income or assets than those not receiving them",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -46,14 +46,14 @@
    ]
   },
   "chlorine": {
-   "at": "2026-11-23T15:20:26.060Z",
+   "at": "2026-11-29T13:44:59.687Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Increased child mortality with chlorination",
-     "falsifier": "Observation of higher child mortality rates in communities with free, automatic or supervised chlorine dosing at community water points",
+     "challenge": "Ineffective Chlorine Dosing",
+     "falsifier": "Increased child mortality rates in areas with free, automatic, or supervised chlorine dosing at community water points",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -61,8 +61,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Vulnerable populations not using dispensers",
-     "falsifier": "Evidence of increased water-borne illnesses or child mortality among households that do not use the chlorine dispensers",
+     "challenge": "Assumed Universal Access",
+     "falsifier": "Significant portions of the population lacking access to community water points with chlorine dosing",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -70,17 +70,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assumed consistent use of dispensers",
-     "falsifier": "Data showing low usage rates of chlorine dispensers at community water points, leading to minimal impact on child mortality",
-     "severity": 2,
-     "source": "model",
-     "family": "meta"
-    },
-    {
-     "pass": "red_team",
-     "q": 15,
-     "challenge": "Ineffective chlorination in certain contexts",
-     "falsifier": "Studies demonstrating that free, automatic or supervised chlorine dosing at community water points has little to no effect on child mortality in areas with existing water treatment infrastructure",
+     "challenge": "Ineffective Distribution",
+     "falsifier": "Widespread malfunction or inadequate maintenance of chlorine dispensers at community water points",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -901,14 +892,14 @@
    ]
   },
   "vita": {
-   "at": "2026-11-22T12:50:52.081Z",
+   "at": "2026-11-29T13:44:59.687Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
      "challenge": "No effect on mortality",
-     "falsifier": "A randomized controlled trial showing no significant difference in child mortality between vitamin A supplemented and placebo groups",
+     "falsifier": "A randomized controlled trial showing no significant difference in child mortality between vitamin A supplemented and non-supplemented groups",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -916,8 +907,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Harm to children with adequate vitamin A levels",
-     "falsifier": "Reports of vitamin A toxicity or adverse effects in children with normal or high vitamin A levels who received high-dose supplements",
+     "challenge": "Assumed deficiency levels",
+     "falsifier": "Surveys indicating that the target population has sufficient vitamin A levels, making supplementation unnecessary",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -925,17 +916,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assumption of consistent supplement quality and delivery",
-     "falsifier": "Studies revealing variability in supplement quality, distribution issues, or inadequate training of healthcare workers administering the supplements",
-     "severity": 2,
-     "source": "model",
-     "family": "meta"
-    },
-    {
-     "pass": "red_team",
-     "q": 15,
-     "challenge": "Inadequate consideration of alternative interventions",
-     "falsifier": "Research demonstrating that other interventions, such as dietary diversification or fortification, are more effective or cost-effective in reducing child mortality than vitamin A supplementation",
+     "challenge": "Inadequate dosing or administration",
+     "falsifier": "Investigations revealing that the high-dose capsules were not administered correctly, or that the dosage was inadequate to produce the desired effect",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -943,14 +925,14 @@
    ]
   },
   "women-leaders": {
-   "at": "2026-11-22T12:50:52.081Z",
+   "at": "2026-11-29T13:44:59.687Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Lack of representation effectiveness",
-     "falsifier": "Observation of no significant difference in funding priorities between councils with and without reserved seats for women",
+     "challenge": "Reservation of leadership seats does not change funding priorities",
+     "falsifier": "A study showing no significant difference in funding priorities between councils with and without reserved seats for women",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -958,8 +940,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Potential harm to men or other groups",
-     "falsifier": "Evidence of decreased funding for projects benefiting men or other groups in councils with reserved seats for women",
+     "challenge": "Men or other groups are disproportionately harmed by the reservation policy",
+     "falsifier": "Evidence of men or other groups being systematically disadvantaged or excluded from decision-making processes in councils with reserved seats for women",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -967,8 +949,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assumption of homogeneous female preferences",
-     "falsifier": "Discovery of significant diversity in funding priorities among women in different councils or regions",
+     "challenge": "Assuming women's preferences are homogeneous and representative of all women",
+     "falsifier": "A study showing significant diversity in preferences among women, or that the reserved seats do not accurately represent the interests of all women",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -976,8 +958,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Inadequate consideration of contextual factors",
-     "falsifier": "Identification of contextual factors (e.g., socioeconomic status, education level) that negate the effect of reserved seats on funding priorities",
+     "challenge": "Implementation issues or unintended consequences undermine the effectiveness of the reservation policy",
+     "falsifier": "A review of councils with reserved seats for women revealing widespread implementation problems, corruption, or unintended consequences that negate the intended benefits",
      "severity": 2,
      "source": "model",
      "family": "meta"
