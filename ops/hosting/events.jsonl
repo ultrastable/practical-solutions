@@ -380,3 +380,4 @@
 {"at":"2026-11-29T12:32:50.668Z","kind":"host-expect","subject":"tenant-ps-web","summary":"deploy recorded as expected","data":{"sha256":"cd6d055f7ff62a708a4e1e8538065081dfb4c86313c6ce83b91f9f99d1e7513f"}}
 {"at":"2026-11-29T14:16:06.260Z","kind":"host-expect","subject":"tenant-ps-web","summary":"deploy recorded as expected","data":{"sha256":"9173c6f2c7823b03122b1008ec9626a6e70901bdac43b299ecf8ad798e322e53"}}
 {"at":"2026-11-29T14:20:52.464Z","kind":"host-expect","subject":"tenant-ps-web","summary":"deploy recorded as expected","data":{"sha256":"97a962748d4617f6aca7e8e35155adde4776ecd937b3b6f2159c905f51cb9dbc"}}
+{"at":"2026-11-29T14:30:14.694Z","kind":"host-state","host":"cloudflare-gateway","subject":"ops/hosting/state.json","summary":"runtime state written back to the repository","data":{"scripts":3,"at":"2026-11-29T14:30:14.694Z"}}
