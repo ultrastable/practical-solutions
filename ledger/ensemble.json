@@ -78,16 +78,16 @@
    "outcome": "rejected"
   },
   "pph-bundle": {
-   "at": "2026-11-20T13:59:08.078Z",
+   "at": "2026-11-29T14:12:33.531Z",
    "outcome": "rejected"
   },
   "tb-community-screening": {
-   "at": "2026-11-20T13:59:08.078Z",
+   "at": "2026-11-29T14:12:33.531Z",
    "outcome": "rejected"
   },
   "cash-birth-certificate": {
-   "at": "2026-11-21T13:27:22.746Z",
-   "outcome": "no change proposed: No source provides evidence contradicting or updating any field of the entry."
+   "at": "2026-11-29T14:12:33.531Z",
+   "outcome": "no change proposed: None of the supplied sources discuss a cash‑transfer programme conditional on birth‑certificate registration, so no field can be verified or corrected against them."
   },
   "latrine-subsidy": {
    "at": "2026-11-21T13:27:22.746Z",
@@ -677,6 +677,63 @@
    "status": "rejected",
    "reason": "evidence check failed: the quote is not in the abstract; the old text is not found exactly once in the source file",
    "at": "2026-11-28T14:09:50.261Z"
+  },
+  {
+   "id": "489cbee9db8f",
+   "entry": "pph-bundle",
+   "field": "claim",
+   "old": "Collecting blood in a calibrated drape after vaginal birth, and giving every first-response treatment for heavy bleeding together instead of one after another, cut severe bleeding, surgery for bleeding and death from bleeding by more than half.",
+   "new": "Collecting blood in a calibrated drape after vaginal birth, and giving every first-response treatment for heavy bleeding together instead of one after another, cut severe bleeding, surgery for bleeding and death from bleeding by up to 60%.",
+   "source": {
+    "url": "https://europepmc.org/article/MED/41552274",
+    "title": "Feasibility, acceptability, and effectiveness of the E-MOTIVE bundle intervention for early detection and management of postpartum hemorrhage in a low-middle-income country: implementation research."
+   },
+   "quote": "The E-MOTIVE bundle is an innovative approach for the early detection and management of postpartum hemorrhage that reduces maternal mortality by as high as 60%.",
+   "why": "The source provides a more precise figure for the reduction in maternal mortality.",
+   "proposer": {
+    "id": "mistral-small-3.1",
+    "vendor": "mistral",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "the quote is not in the abstract",
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: the quote is not in the abstract; the old text is not found exactly once in the source file",
+   "at": "2026-11-29T14:12:33.531Z"
+  },
+  {
+   "id": "c2410c530f70",
+   "entry": "tb-community-screening",
+   "field": "claim",
+   "old": "Three yearly rounds of sputum testing offered to all adults, with or without symptoms, left a community with markedly less tuberculosis than standard clinic-based case finding.",
+   "new": "Community‑wide active case finding using rapid molecular testing irrespective of symptoms detects many asymptomatic TB cases, and multiple annual rounds have been shown to achieve substantial reductions in community TB prevalence compared with standard clinic‑based case finding.",
+   "source": {
+    "url": "https://europepmc.org/article/MED/42305733",
+    "title": "Scoping review of community-wide screening to break the chain of TB transmission."
+   },
+   "quote": "Reducing the force of infection can be accomplished by performing multiple cycles of community‑wide screening to reach substantial numbers of community members with TB.",
+   "why": "The original claim of a marked reduction after three yearly rounds is not directly supported; sources show detection of asymptomatic cases and that multiple cycles can substantially lower prevalence.",
+   "proposer": {
+    "id": "gpt-oss-120b",
+    "vendor": "openai",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: the old text is not found exactly once in the source file",
+   "at": "2026-11-29T14:12:33.531Z"
   }
  ],
  "health": {
@@ -715,12 +772,12 @@
    "last": "Unexpected token 'O', \"OK\r\n\" is not valid JSON"
   },
   "mistral-small-3.1": {
-   "calls": 11,
+   "calls": 12,
    "errors": 0
   },
   "gemma-4": {
-   "calls": 9,
-   "errors": 4,
+   "calls": 10,
+   "errors": 5,
    "last": "empty"
   },
   "qwen3-30b": {
@@ -749,7 +806,7 @@
    "last": "worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
   },
   "gpt-oss-120b": {
-   "calls": 21,
+   "calls": 23,
    "errors": 2,
    "last": "empty"
   },
@@ -1070,11 +1127,25 @@
    "failures": [
     "gemma-4: empty"
    ]
+  },
+  {
+   "at": "2026-11-29T14:12:33.531Z",
+   "examined": 3,
+   "proposed": 2,
+   "accepted": 0,
+   "uncertain": 0,
+   "rejected": 2,
+   "pending": 0,
+   "none": 1,
+   "panel_failures": 0,
+   "failures": [
+    "gemma-4: empty"
+   ]
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-11-28T14:09:50.261Z"
+ "at": "2026-11-29T14:12:33.531Z"
 }
