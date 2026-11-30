@@ -1,0 +1,136 @@
+{
+ "schema": "ps-plans/1",
+ "plans": {
+  "smartphones-for-women": {
+   "plan": {
+    "makers": [
+     {
+      "name": "Transsion Holdings (Tecno, Infinix, itel)",
+      "role": "builds entry-level Android smartphones that sell for under USD 100 in East Africa",
+      "where": "sold across East Africa",
+      "status": "scaled",
+      "basis": "knowledge"
+     },
+     {
+      "name": "Samsung Electronics (Galaxy A series)",
+      "role": "second source for entry-level Android handsets, with a repair network",
+      "where": "sold across East Africa",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "Vodacom Tanzania retail shops and M-Pesa agents",
+      "role": "sells handsets with the SIM registered in the woman's own name",
+      "where": "Tanzania",
+      "status": "scaled",
+      "basis": "knowledge"
+     },
+     {
+      "name": "Airtel Tanzania retail network",
+      "role": "second operator channel, so a woman is not tied to one network",
+      "where": "Tanzania",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "Vodacom Tanzania customer care and M-Pesa agents",
+      "role": "activation, data bundles, mobile-money set-up and referral to repair",
+      "where": "Tanzania",
+      "status": "scaled",
+      "basis": "knowledge"
+     },
+     {
+      "name": "Samsung authorised service centres",
+      "role": "warranty repair for the handset",
+      "where": "Tanzania",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "Vodacom Tanzania (device financing recouped from airtime)",
+      "share": "about 80% of handset cost, spread over 12 months",
+      "mechanism": "pay-as-you-go device credit repaid in small airtime top-ups"
+     },
+     {
+      "payer": "Universal Communications Service Access Fund (UCSAF), Tanzania",
+      "share": "deposit and first data bundle for the poorest households",
+      "mechanism": "output-based subsidy paid to the operator on verified activation by a woman"
+     }
+    ],
+    "unit_cost": {
+     "usd": 55,
+     "per": "per woman reached, entry handset plus first year of data",
+     "basis": "estimate: 40 USD entry-level handset + 15 USD data over a year",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "Lower import duty and excise on entry-level smartphones",
+      "authority": "Ministry of Finance and Planning, Tanzania, through the annual Finance Act",
+      "instrument": "Finance Act amendment",
+      "status": "needed"
+     },
+     {
+      "change": "Let a woman register a SIM with a community-leader attestation or a national ID number she can get free of charge",
+      "authority": "Tanzania Communications Regulatory Authority (TCRA)",
+      "instrument": "SIM card registration regulations",
+      "status": "needed"
+     },
+     {
+      "change": "Allow the universal service fund to pay handset and data subsidies",
+      "authority": "Tanzania Communications Regulatory Authority (TCRA) and the UCSAF board",
+      "instrument": "fund guidelines",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "GSMA Connected Women",
+      "where": "mobile operators in many countries",
+      "what": "operator commitments and guidance to close the mobile gender gap",
+      "source": null
+     },
+     {
+      "name": "Safaricom Lipa Mdogo Mdogo",
+      "where": "Kenya",
+      "what": "pay-as-you-go smartphone financing repaid in small daily payments",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-3",
+      "action": "Ask TCRA and the UCSAF board to confirm in writing that fund money may subsidise handsets and data for women",
+      "owner": "Vodacom Tanzania regulatory team"
+     },
+     {
+      "when": "months 3-9",
+      "action": "Pilot device credit in 40 shops in two regions, women only, with a woman-registered SIM and a repair voucher",
+      "owner": "Vodacom Tanzania product team"
+     },
+     {
+      "when": "months 9-18",
+      "action": "Compare handset retention and data use at 12 months with matched shops, and publish the result",
+      "owner": "independent evaluator named in the pilot agreement"
+     }
+    ],
+    "drafted_by": "Claude, from general knowledge on 2026-11-30 as the worked example for the plan gate; the plan loop replaces it once it has source-checked every name"
+   },
+   "plan_sources": [
+    {
+     "title": "The economic impact of mobile phone ownership: Results from a randomized controlled trial in Tanzania",
+     "year": 2021,
+     "url": "https://doi.org/none"
+    }
+   ]
+  }
+ },
+ "solutions": [],
+ "impl": {}
+}

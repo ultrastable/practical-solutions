@@ -27,9 +27,6 @@ jobs:
       - name: find real sources for the solutions that are not yet ready (Europe PMC, DOI resolved at Crossref)
         run: node --no-warnings tools/implevidence.mjs
       - run: node --no-warnings tools/impactloop.mjs
-      - name: grow the catalogue by one sourced solution for one problem (checked against real abstracts, tests, then merged)
-        run: node --no-warnings tools/growsolution.mjs || echo "growth step failed; recorded, next pass retries"
-        env: { GITHUB_TOKEN: '${{ github.token }}', PS_LLM_URL: 'https://tenant-ps-llm.ultrastable.workers.dev/ps/llm' }
       - name: start the code agent now (a schedule alone can skip hours)
         run: gh workflow run agent.yml || echo "agent dispatch failed; its own 2-hour schedule is the second route"
       - name: commit ledger
