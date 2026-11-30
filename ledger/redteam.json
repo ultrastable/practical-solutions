@@ -1,6 +1,6 @@
 {
  "schema": "ps-redteam/1",
- "at": "2026-11-29T13:44:59.687Z",
+ "at": "2026-11-30T16:10:03.833Z",
  "model": "workers-ai (tenant model Worker)",
  "bySubject": {
   "cash": {
@@ -79,14 +79,41 @@
    ]
   },
   "clean-cooking": {
-   "at": "2026-11-23T15:20:26.060Z",
+   "at": "2026-11-30T16:10:03.833Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Vulnerable population",
-     "falsifier": "Infants in households using LPG stoves show a lower incidence of severe pneumonia compared to those using traditional stoves",
+     "challenge": "Assuming health benefits are certain",
+     "falsifier": "A significant reduction in severe infant pneumonia in a similar trial",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Vulnerable populations not benefiting from LPG stoves",
+     "falsifier": "Evidence of significant health improvements in low-income households using LPG stoves",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Assuming consistent LPG stove use",
+     "falsifier": "Data showing high adherence to LPG stove use in trial households",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Methodological flaws in the trial",
+     "falsifier": "An independent review confirming the trial's methodology and results",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -94,14 +121,14 @@
    ]
   },
   "deworming": {
-   "at": "2026-11-23T15:20:26.060Z",
+   "at": "2026-11-30T16:10:03.833Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assuming mass treatment has no effect",
-     "falsifier": "A significant increase in school attendance and academic performance in treated schools compared to untreated schools",
+     "challenge": "Lack of significant impact on attendance",
+     "falsifier": "A subsequent large-scale trial showing no attendance increase",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -109,8 +136,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Potential harm to children with undiagnosed health conditions",
-     "falsifier": "Reports of adverse reactions or health complications in children receiving mass deworming treatment",
+     "challenge": "Potential harm to children with adverse reactions",
+     "falsifier": "Reports of widespread adverse reactions to deworming treatment",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -118,8 +145,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assuming all children in the treatment group have worm infestations",
-     "falsifier": "A high percentage of children in the treatment group testing negative for worm infestations",
+     "challenge": "Assumption of high worm infection rates",
+     "falsifier": "Prevalence studies showing low worm infection rates in treated populations",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -127,8 +154,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Inadequate consideration of external factors influencing treatment outcomes",
-     "falsifier": "Significant differences in socioeconomic status, access to healthcare, or nutrition between treatment and control groups",
+     "challenge": "Inadequate consideration of confounding variables",
+     "falsifier": "Identification of significant confounding variables not accounted for in the original study",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -136,7 +163,7 @@
    ]
   },
   "emissions-market": {
-   "at": "2026-11-24T15:15:27.181Z",
+   "at": "2026-11-30T16:10:03.833Z",
    "family": "meta",
    "findings": [
     {
@@ -151,8 +178,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Local communities experience adverse health effects due to inadequate emissions reduction",
-     "falsifier": "Evidence of significant negative health impacts on local populations despite the cap-and-trade market",
+     "challenge": "Local communities experience adverse health effects due to ineffective emissions reduction",
+     "falsifier": "Documentation of increased respiratory problems or other health issues in nearby communities",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -160,8 +187,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assumption that continuous monitoring is accurately reflective of overall emissions",
-     "falsifier": "Discovery of significant discrepancies between monitored emissions and actual emissions due to evasion or monitoring errors",
+     "challenge": "Assuming continuous monitoring is always effective and accurate",
+     "falsifier": "Discovery of malfunctioning or manipulated monitoring equipment",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -169,8 +196,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Inadequate enforcement or market design flaws leading to ineffective emissions reduction",
-     "falsifier": "Identification of systemic flaws in the market's design or enforcement mechanisms that undermine its effectiveness",
+     "challenge": "Inadequate enforcement or loopholes in the cap-and-trade system",
+     "falsifier": "Identification of plants exploiting loopholes or lack of enforcement mechanisms",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -178,41 +205,14 @@
    ]
   },
   "friendship-bench": {
-   "at": "2026-11-24T15:15:27.181Z",
+   "at": "2026-11-30T16:10:03.833Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Ineffectiveness of Lay Health Workers",
-     "falsifier": "A randomized controlled trial showing no significant reduction in symptoms of common mental disorders after brief problem-solving therapy delivered by trained grandmothers",
-     "severity": 2,
-     "source": "model",
-     "family": "meta"
-    },
-    {
-     "pass": "red_team",
-     "q": 15,
-     "challenge": "Vulnerability of Severe Cases",
-     "falsifier": "Documentation of severe mental health cases that deteriorated due to lack of specialist care after receiving brief problem-solving therapy from lay health workers",
-     "severity": 2,
-     "source": "model",
-     "family": "meta"
-    },
-    {
-     "pass": "red_team",
-     "q": 15,
-     "challenge": "Assumed Accessibility and Engagement",
-     "falsifier": "Evidence showing that a significant portion of the target population cannot access or does not engage with trained grandmothers for problem-solving therapy",
-     "severity": 2,
-     "source": "model",
-     "family": "meta"
-    },
-    {
-     "pass": "red_team",
-     "q": 15,
-     "challenge": "Inadequate Training or Support",
-     "falsifier": "An investigation revealing that trained grandmothers lack sufficient training, resources, or ongoing support to effectively deliver problem-solving therapy",
+     "challenge": "Vulnerable Populations",
+     "falsifier": "Disproportionate worsening of mental health outcomes among marginalized or vulnerable groups receiving therapy from lay health workers",
      "severity": 2,
      "source": "model",
      "family": "meta"
