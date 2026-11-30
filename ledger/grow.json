@@ -6,8 +6,8 @@
    "why": "draft refused: field works_where is missing or too short"
   },
   "maternal": {
-   "at": "2026-11-29T12:30:24.212Z",
-   "why": "draft refused: figure(s) 0 are not in the abstract of source 1"
+   "at": "2026-11-30T14:20:56.470Z",
+   "why": "draft refused: figure(s) 20, 30 are not in the abstract of source 1"
   },
   "ncd": {
    "at": "2026-11-29T20:50:40.761Z",
@@ -38,5 +38,5 @@
    ]
   }
  ],
- "at": "2026-11-30T02:56:42.909Z"
+ "at": "2026-11-30T14:20:56.470Z"
 }
