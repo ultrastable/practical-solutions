@@ -67,16 +67,23 @@
    "cash-birth-certificate:bb0f4901ed",
    "cash-birth-certificate:f46f83318c",
    "cash:38c2c7b855",
+   "cash:3bbc4c9421",
    "cash:44f0691be4",
+   "cash:47c5814397",
    "cash:6059188020",
+   "cash:7fe897c19a",
    "cash:8612cc3d53",
+   "cash:93c6397f61",
    "cash:bfd493aacf",
    "cash:d6e14f97c1",
    "chlorine:06735c34b0",
    "chlorine:2ee23efc55",
+   "chlorine:3f90ac3403",
+   "chlorine:4f0b38dd31",
    "chlorine:4f2a67d3b0",
    "chlorine:760b13357f",
    "chlorine:8904c3b380",
+   "chlorine:b0d53d2b67",
    "chlorine:f9f09b8488",
    "clean-cooking:2b4622d94e",
    "clean-cooking:6132f34c63",
@@ -224,11 +231,17 @@
    "tuberculosis-intervention:ca428a2ac9",
    "vita:0400647cc8",
    "vita:15478a7c79",
+   "vita:964d213e78",
+   "vita:a08b81813c",
    "vita:e1faa40ef1",
    "vita:f05c606f38",
+   "women-leaders:08c5e7e7db",
    "women-leaders:0b5db76bd6",
+   "women-leaders:1bc8e4fe90",
    "women-leaders:301f0c22f1",
+   "women-leaders:47ce8c7787",
    "women-leaders:671c6a2822",
+   "women-leaders:70e8bdd09b",
    "women-leaders:b4d56b8047"
   ]
  },
@@ -1633,6 +1646,78 @@
     "solutions": 26,
     "syntheses": 3,
     "insights": 101
+   }
+  },
+  {
+   "version": "2026.11.30",
+   "date": "2026-11-30",
+   "first": false,
+   "through": "2026-11-30T13:41:38Z",
+   "added": {
+    "problems": [],
+    "solutions": [],
+    "syntheses": [],
+    "insights": [
+     {
+      "id": "cash:3bbc4c9421",
+      "title": "cash: Long-term dependence on cash transfers"
+     },
+     {
+      "id": "cash:47c5814397",
+      "title": "cash: No improvement in dietary intake"
+     },
+     {
+      "id": "cash:7fe897c19a",
+      "title": "cash: Assumption of effective targeting"
+     },
+     {
+      "id": "cash:93c6397f61",
+      "title": "cash: Inflation harms local businesses"
+     },
+     {
+      "id": "chlorine:3f90ac3403",
+      "title": "chlorine: Ineffective Chlorine Dosing"
+     },
+     {
+      "id": "chlorine:4f0b38dd31",
+      "title": "chlorine: Assumed Universal Access"
+     },
+     {
+      "id": "chlorine:b0d53d2b67",
+      "title": "chlorine: Ineffective Distribution"
+     },
+     {
+      "id": "vita:964d213e78",
+      "title": "vita: Inadequate dosing or administration"
+     },
+     {
+      "id": "vita:a08b81813c",
+      "title": "vita: Assumed deficiency levels"
+     },
+     {
+      "id": "women-leaders:08c5e7e7db",
+      "title": "women-leaders: Reservation of leadership seats does not change funding priorities"
+     },
+     {
+      "id": "women-leaders:1bc8e4fe90",
+      "title": "women-leaders: Assuming women's preferences are homogeneous and representative of all women"
+     },
+     {
+      "id": "women-leaders:47ce8c7787",
+      "title": "women-leaders: Implementation issues or unintended consequences undermine the effectiveness of the reservation policy"
+     },
+     {
+      "id": "women-leaders:70e8bdd09b",
+      "title": "women-leaders: Men or other groups are disproportionately harmed by the reservation policy"
+     }
+    ],
+    "features": []
+   },
+   "totals": {
+    "problems": 21,
+    "solutions": 26,
+    "syntheses": 3,
+    "insights": 99
    }
   }
  ]

@@ -5,8 +5,87 @@ export const RELEASES = {
  "schema": "ps-releases/1",
  "min_days": 1,
  "max_gap_days": 7,
- "count": 10,
+ "count": 11,
  "releases": [
+  {
+   "version": "2026.11.30",
+   "date": "2026-11-30",
+   "first": false,
+   "through": "2026-11-30T13:41:38Z",
+   "added": {
+    "problems": [],
+    "solutions": [],
+    "syntheses": [],
+    "insights": [
+     {
+      "id": "cash:3bbc4c9421",
+      "title": "cash: Long-term dependence on cash transfers"
+     },
+     {
+      "id": "cash:47c5814397",
+      "title": "cash: No improvement in dietary intake"
+     },
+     {
+      "id": "cash:7fe897c19a",
+      "title": "cash: Assumption of effective targeting"
+     },
+     {
+      "id": "cash:93c6397f61",
+      "title": "cash: Inflation harms local businesses"
+     },
+     {
+      "id": "chlorine:3f90ac3403",
+      "title": "chlorine: Ineffective Chlorine Dosing"
+     },
+     {
+      "id": "chlorine:4f0b38dd31",
+      "title": "chlorine: Assumed Universal Access"
+     },
+     {
+      "id": "chlorine:b0d53d2b67",
+      "title": "chlorine: Ineffective Distribution"
+     },
+     {
+      "id": "vita:964d213e78",
+      "title": "vita: Inadequate dosing or administration"
+     },
+     {
+      "id": "vita:a08b81813c",
+      "title": "vita: Assumed deficiency levels"
+     },
+     {
+      "id": "women-leaders:08c5e7e7db",
+      "title": "women-leaders: Reservation of leadership seats does not change funding priorities"
+     },
+     {
+      "id": "women-leaders:1bc8e4fe90",
+      "title": "women-leaders: Assuming women's preferences are homogeneous and representative of all women"
+     },
+     {
+      "id": "women-leaders:47ce8c7787",
+      "title": "women-leaders: Implementation issues or unintended consequences undermine the effectiveness of the reservation policy"
+     },
+     {
+      "id": "women-leaders:70e8bdd09b",
+      "title": "women-leaders: Men or other groups are disproportionately harmed by the reservation policy"
+     }
+    ],
+    "features": []
+   },
+   "totals": {
+    "problems": 21,
+    "solutions": 26,
+    "syntheses": 3,
+    "insights": 99
+   },
+   "counts": {
+    "problems": 0,
+    "solutions": 0,
+    "syntheses": 0,
+    "insights": 13,
+    "features": 0
+   }
+  },
   {
    "version": "2026.11.29",
    "date": "2026-11-29",
