@@ -1,6 +1,6 @@
 {
  "schema": "ps-pipeline/1",
- "at": "2026-11-29T16:20:28.556Z",
+ "at": "2026-11-30T20:19:42.912Z",
  "rules": {
   "window_days": 7,
   "min_substantive_7d": 3,
@@ -39,7 +39,7 @@
    "duty": "find evidence, get a solution listed, or step aside after 14 days",
    "since": "2026-11-21T11:34:22.711Z",
    "last_move": "2026-11-24T14:59:03.023Z",
-   "turns": 9,
+   "turns": 10,
    "hits": 5,
    "candidates": [],
    "proposed": "2026-11-24T14:59:03.023Z"
@@ -52,8 +52,8 @@
    "advocate": "advocate:wb-sn-itk-msfi-zs",
    "duty": "find evidence, get a solution listed, or step aside after 14 days",
    "since": "2026-11-21T11:34:22.711Z",
-   "last_move": "2026-11-21T11:38:05.547Z",
-   "turns": 9,
+   "last_move": "2026-11-30T00:21:36.110Z",
+   "turns": 10,
    "hits": 5,
    "candidates": [],
    "proposed": "2026-11-30T00:21:36.110Z"
@@ -66,8 +66,8 @@
    "advocate": "advocate:sdg-15-5-1",
    "duty": "find evidence, get a solution listed, or step aside after 14 days",
    "since": "2026-11-21T11:34:22.711Z",
-   "last_move": "2026-11-21T11:38:05.547Z",
-   "turns": 9,
+   "last_move": "2026-11-30T06:31:53.316Z",
+   "turns": 10,
    "hits": 5,
    "candidates": [],
    "proposed": "2026-11-30T06:31:53.316Z"
@@ -80,8 +80,8 @@
    "advocate": "advocate:wb-sm-pop-opip-ea",
    "duty": "find evidence, get a solution listed, or step aside after 14 days",
    "since": "2026-11-21T11:34:22.711Z",
-   "last_move": "2026-11-21T11:38:05.547Z",
-   "turns": 9,
+   "last_move": "2026-11-30T12:42:19.214Z",
+   "turns": 10,
    "hits": 5,
    "candidates": [],
    "proposed": "2026-11-30T12:42:19.214Z"
@@ -95,7 +95,7 @@
    "duty": "find evidence, get a solution listed, or step aside after 14 days",
    "since": "2026-11-21T11:34:22.711Z",
    "last_move": "2026-11-21T11:38:05.547Z",
-   "turns": 9,
+   "turns": 10,
    "hits": 5,
    "candidates": []
   },
@@ -108,7 +108,7 @@
    "duty": "find evidence, get a solution listed, or step aside after 14 days",
    "since": "2026-11-21T11:34:22.711Z",
    "last_move": "2026-11-21T11:38:05.547Z",
-   "turns": 9,
+   "turns": 10,
    "hits": 5,
    "candidates": []
   },
@@ -121,7 +121,7 @@
    "duty": "find evidence, get a solution listed, or step aside after 14 days",
    "since": "2026-11-21T11:34:22.711Z",
    "last_move": "2026-11-21T11:38:05.547Z",
-   "turns": 9,
+   "turns": 10,
    "hits": 1,
    "candidates": []
   },
@@ -134,7 +134,7 @@
    "duty": "find evidence, get a solution listed, or step aside after 14 days",
    "since": "2026-11-21T11:34:22.711Z",
    "last_move": "2026-11-21T11:38:05.547Z",
-   "turns": 9,
+   "turns": 10,
    "hits": 1,
    "candidates": []
   },
@@ -147,7 +147,7 @@
    "duty": "find evidence, get a solution listed, or step aside after 14 days",
    "since": "2026-11-21T11:34:22.711Z",
    "last_move": "2026-11-21T11:38:05.547Z",
-   "turns": 9,
+   "turns": 10,
    "hits": 5,
    "candidates": []
   },
@@ -160,7 +160,7 @@
    "duty": "find evidence, get a solution listed, or step aside after 14 days",
    "since": "2026-11-21T11:34:22.711Z",
    "last_move": "2026-11-21T11:38:05.547Z",
-   "turns": 9,
+   "turns": 10,
    "hits": 5,
    "candidates": []
   },
@@ -173,7 +173,7 @@
    "duty": "find evidence, get a solution listed, or step aside after 14 days",
    "since": "2026-11-21T11:34:22.711Z",
    "last_move": "2026-11-21T11:38:05.547Z",
-   "turns": 9,
+   "turns": 10,
    "hits": 5,
    "candidates": []
   },
@@ -186,7 +186,7 @@
    "duty": "find evidence, get a solution listed, or step aside after 14 days",
    "since": "2026-11-21T11:34:22.711Z",
    "last_move": "2026-11-21T11:38:05.547Z",
-   "turns": 9,
+   "turns": 10,
    "hits": 5,
    "candidates": []
   }
@@ -622,25 +622,50 @@
    },
    "moved": 0,
    "intake": 0
+  },
+  {
+   "at": "2026-11-30T20:19:42.912Z",
+   "source": "run",
+   "counts": {
+    "intake": 812,
+    "triage": 388,
+    "solved_problems": 21,
+    "queue": 12,
+    "evidence_leads": 12,
+    "solutions": 26,
+    "evidence_items": 29,
+    "verified": 4,
+    "bca": 6,
+    "redteam_findings": 99,
+    "leads": 116,
+    "leads_open": 7,
+    "leads_consumed": 3,
+    "syntheses_proposed": 2,
+    "syntheses_verified": 3
+   },
+   "moved": 0,
+   "intake": 0
   }
  ],
  "health": {
-  "status": "ok",
+  "status": "stalled",
   "window_days": 7,
   "covered_days": 7,
-  "days_since_substantive": 2,
-  "substantive_moves": 16,
+  "days_since_substantive": 3.1,
+  "substantive_moves": 17,
   "intake_moves": 0,
   "by_kind": {
    "solutions": 2,
    "evidence_items": 2,
    "leads_consumed": 3,
-   "redteam_findings": 9
+   "redteam_findings": 10
   },
   "runs": 7,
   "idle_runs": 3,
   "idle_share": 0.42857142857142855,
-  "reasons": [],
+  "reasons": [
+   "no substantive move for 3.1 days, the ceiling is 3"
+  ],
   "trivial_note": "Intake (new indicators) is inflow and does not count as substantive; a run that changes no count is churn."
  }
 }
