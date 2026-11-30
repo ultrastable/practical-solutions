@@ -1,6 +1,6 @@
 {
  "schema": "ps-synth-discovered/1",
- "at": "2026-11-30T00:21:36.109Z",
+ "at": "2026-11-30T06:31:53.316Z",
  "entries": [
   {
    "id": "kmc-ors-zinc",
@@ -514,6 +514,11 @@
    "detail": [
     "d"
    ]
+  },
+  {
+   "at": "2026-11-30T06:31:53.316Z",
+   "id": "red-list-index-intervention",
+   "event": "rejected: citation outside the verified list"
   }
  ]
 }
