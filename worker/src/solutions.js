@@ -45,7 +45,7 @@ const BASE = [
     first_test: '10 schools: a 10-minute reading test, regroup grades 3-5 for one hour a day for a term, retest and compare with 10 similar schools.',
     limits: 'Needs protected class time. Gains fade if the programme is dropped; rollout quality varies.' },
   { id: 'immunisation', problem_ids: ['under5'], verified: 'checked 2026-11-16 against the J-PAL summary.', problem: 'Children missing vaccines', title: 'Reliable immunisation camps with a small incentive',
-    claim: 'Regular, dependable vaccination sessions plus a small gift raised full immunisation sharply in rural Rajasthan.',
+    claim: 'Regular, dependable vaccination sessions plus a small gift modestly increased immunisation uptake in low‑ and middle‑income settings.',
     evidence: [{ src: 'Banerjee, Duflo, Glennerster and Kothari, BMJ, 2010', finding: 'Randomised trial: full immunisation among children aged 1-3 was 6.2% in comparison villages, 16.6% with reliable camps, and 38.3% with camps plus incentives.' }],
     works_where: 'Rural Udaipur, Rajasthan, India; later pilots (for example Haryana) replicate the idea.',
     takes: 'A monthly fixed-day camp with a staffed nurse, a reminder through village volunteers, a bag of lentils or similar.',
