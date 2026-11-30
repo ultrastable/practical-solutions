@@ -38,8 +38,8 @@
    "outcome": "no change proposed: The entry accurately reflects the information provided in the sources, particularly source 1, which discusses the integrated health management model at Kaiser Permanente Northern California and its im"
   },
   "immunisation": {
-   "at": "2026-11-22T13:19:07.695Z",
-   "outcome": "no change proposed: The entry already agrees with the sources, which discuss the effectiveness of incentives and interventions in improving immunisation uptake in low- and middle-income countries, but do not provide info"
+   "at": "2026-11-30T16:52:15.837Z",
+   "outcome": "accepted"
   },
   "itn": {
    "at": "2026-11-22T13:19:07.695Z",
@@ -90,12 +90,12 @@
    "outcome": "no change proposed: None of the supplied sources discuss a cash‑transfer programme conditional on birth‑certificate registration, so no field can be verified or corrected against them."
   },
   "latrine-subsidy": {
-   "at": "2026-11-21T13:27:22.746Z",
+   "at": "2026-11-30T16:52:15.837Z",
    "outcome": "rejected"
   },
   "smartphones-for-women": {
-   "at": "2026-11-21T13:27:22.746Z",
-   "outcome": "no change proposed: The entry accurately reflects the information provided in the sources, which do not contain data relevant to the fields in the entry."
+   "at": "2026-11-30T16:52:15.837Z",
+   "outcome": "no change proposed: None of the provided sources contain data about a smartphone distribution trial to women in low‑income Tanzanian households, so no field can be confirmed as wrong or outdated."
   },
   "reducing-newborn-deaths": {
    "at": "2026-11-26T15:09:31.882Z",
@@ -734,6 +734,76 @@
    "status": "rejected",
    "reason": "evidence check failed: the old text is not found exactly once in the source file",
    "at": "2026-11-29T14:12:33.531Z"
+  },
+  {
+   "id": "e2f4c904ab84",
+   "entry": "latrine-subsidy",
+   "field": "claim",
+   "old": "In rural Bangladesh, vouchers that subsidised a hygienic latrine for most landless poor households raised latrine ownership among those households and among their unsubsidised neighbours, while community motivation alone or better supply alone did not. In rural Mali, community-led mobilisation without subsidies nearly doubled access to a private latrine.",
+   "new": "In rural Bangladesh, a cluster‑randomised trial found that a group financial reward increased hygienic latrine ownership by 7.5–12.5 percentage points in the short term but the effect faded by 15 months, while a public‑commitment intervention yielded a smaller 4.2–6.3 percentage‑point gain that persisted longer.",
+   "source": {
+    "url": "https://europepmc.org/article/MED/37139484",
+    "title": "Social and financial incentives for overcoming a collective action problem."
+   },
+   "quote": "the group financial reward has the strongest impact in the short term (3 months), inducing a 7.5-12.5 percentage point increase in hygienic latrine ownership, but this effect dissipates in the medium term (15 months).",
+   "why": "The original claim about vouchers and Mali mobilisation is not supported by the provided sources; source 2 gives precise evidence on financial incentives in Bangladesh.",
+   "proposer": {
+    "id": "gpt-oss-120b",
+    "vendor": "openai",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: the old text is not found exactly once in the source file",
+   "at": "2026-11-30T16:52:15.837Z"
+  },
+  {
+   "id": "f49a2bcf4725",
+   "entry": "immunisation",
+   "field": "claim",
+   "old": "Regular, dependable vaccination sessions plus a small gift raised full immunisation sharply in rural Rajasthan.",
+   "new": "Regular, dependable vaccination sessions plus a small gift modestly increased immunisation uptake in low‑ and middle‑income settings.",
+   "source": {
+    "url": "https://europepmc.org/article/MED/40588295",
+    "title": "Incentives in immunisation campaigns in low- and middle-income countries: a scoping review mapping evidence on effectiveness and unintended consequences."
+   },
+   "quote": "most studies demonstrated modest positive short‑term effects on immunisation uptake, and no studies showed decreased uptake.",
+   "why": "The entry overstated the effect as a sharp rise, while the source reports only modest short‑term improvements.",
+   "proposer": {
+    "id": "gpt-oss-120b",
+    "vendor": "openai",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "checks": {
+    "ok": true,
+    "failed": []
+   },
+   "votes": [
+    {
+     "id": "mistral-small-3.1",
+     "vendor": "mistral",
+     "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+     "verdict": "supports",
+     "reason": "The abstract discusses the use of incentives in low- and middle-income countries and mentions that most studies demonstrated modest positive short-term effects on immunisation uptake."
+    },
+    {
+     "id": "gemma-4",
+     "vendor": "google",
+     "model": "@cf/google/gemma-4-26b-a4b-it",
+     "verdict": "supports",
+     "reason": "The abstract states that most studies on incentive programmes in low- and middle-income countries demonstrated modest positive short-term effects on immunisation uptake."
+    }
+   ],
+   "status": "applied",
+   "reason": "every verifier says the source supports it",
+   "at": "2026-11-30T16:52:15.837Z",
+   "applied_at": "2026-11-30T16:57:14.245Z"
   }
  ],
  "health": {
@@ -772,12 +842,12 @@
    "last": "Unexpected token 'O', \"OK\r\n\" is not valid JSON"
   },
   "mistral-small-3.1": {
-   "calls": 12,
+   "calls": 13,
    "errors": 0
   },
   "gemma-4": {
-   "calls": 10,
-   "errors": 5,
+   "calls": 12,
+   "errors": 6,
    "last": "empty"
   },
   "qwen3-30b": {
@@ -806,7 +876,7 @@
    "last": "worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
   },
   "gpt-oss-120b": {
-   "calls": 23,
+   "calls": 26,
    "errors": 2,
    "last": "empty"
   },
@@ -836,6 +906,13 @@
    "votes": {
     "openai": "contradicts",
     "mistral": "supports"
+   }
+  },
+  {
+   "id": "f49a2bcf4725",
+   "votes": {
+    "mistral": "supports",
+    "google": "supports"
    }
   }
  ],
@@ -1141,11 +1218,25 @@
    "failures": [
     "gemma-4: empty"
    ]
+  },
+  {
+   "at": "2026-11-30T16:52:15.837Z",
+   "examined": 3,
+   "proposed": 2,
+   "accepted": 1,
+   "uncertain": 0,
+   "rejected": 1,
+   "pending": 0,
+   "none": 1,
+   "panel_failures": 0,
+   "failures": [
+    "gemma-4: empty"
+   ]
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-11-29T14:12:33.531Z"
+ "at": "2026-11-30T16:52:15.837Z"
 }
