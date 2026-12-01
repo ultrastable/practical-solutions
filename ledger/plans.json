@@ -55,6 +55,11 @@
    "n": 1,
    "at": "2026-12-01T22:54:08.034Z",
    "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:mentorship-initiatives-for-female-teachers'"
+  },
+  "sdg-2-1-2": {
+   "n": 1,
+   "at": "2026-12-01T22:58:29.853Z",
+   "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:cash-transfer-programmes-for-food-insecurity-sdg'"
   }
  },
  "declined": {},
@@ -87,6 +92,18 @@
    "id": "renewable-energy-subsidies",
    "problem": "wb-en-ghg-tot-zg-ar5",
    "at": "2026-12-01T22:52:54.387Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "cash-transfer-programmes-for-food-insecurity",
+   "problem": "wb-sn-itk-svfi-zs",
+   "at": "2026-12-01T22:56:23.776Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "un-industrial-development-organization-ccs",
+   "problem": "wb-en-ghg-ch4-ip-mt-ce-ar5",
+   "at": "2026-12-01T22:56:51.634Z",
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
@@ -202,5 +219,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-01T22:54:55.779Z"
+ "at": "2026-12-01T22:58:46.483Z"
 }

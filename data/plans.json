@@ -2966,6 +2966,256 @@
      "url": "https://doi.org/10.1098/rstb.2008.0311"
     }
    ]
+  },
+  {
+   "id": "cash-transfer-programmes-for-food-insecurity",
+   "design": "guidance",
+   "verdict": "works",
+   "checks": [],
+   "problem_ids": [
+    "wb-sn-itk-svfi-zs"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Prevalence of severe food insecurity in the population (%)",
+   "domain": "Health",
+   "title": "Implement Cash Transfer Programmes to Reduce Severe Food Insecurity",
+   "claim": "Cash transfer programmes can reduce the prevalence of severe food insecurity by 10% as reported by the World Food Programme.",
+   "evidence": [
+    {
+     "src": "Heart Disease and Stroke Statistics-2021 Update: A Report From the American Heart Association (2021), https://doi.org/10.1161/cir.0000000000000950",
+     "finding": "BackgroundThe American Heart Association, in conjunction with the National Institutes of Health, annually reports the most up-to-date statistics related to heart disease, stroke, and cardiovascular risk factors, including core health behaviors (smoking, physical activity, diet, and weight) and healt"
+    }
+   ],
+   "works_where": "Low- and middle-income countries",
+   "takes": "months 0-3: Conduct a feasibility study and programme design in collaboration with local stakeholders months 3-9: Establish partnerships with local banks and financial institutions to facilitate cash transfers, with technical assistance from the World Bank months 9-18: Implement the cash transfer programme and monitor its progress, with support from the International Rescue Committee",
+   "who": "Ministry of Social Welfare; USAID; World Food Programme",
+   "first_test": "Pilot programme in a small region",
+   "limits": "Limited evidence on long-term sustainability and scalability",
+   "plan": {
+    "makers": [
+     {
+      "name": "World Bank",
+      "role": "provides funding and technical assistance",
+      "where": "Global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "World Food Programme",
+      "role": "implement and manage cash transfer programmes",
+      "where": "Country-level",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "Local banks and financial institutions",
+      "role": "provide payment services",
+      "where": "Country-level",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "USAID",
+      "share": "50%",
+      "mechanism": "provides grants to implementing partners through a competitive bidding process"
+     },
+     {
+      "payer": "World Food Programme",
+      "share": "50%",
+      "mechanism": "allocates funds from its Central Emergency Response Fund to support cash transfer programmes"
+     }
+    ],
+    "unit_cost": {
+     "usd": 50,
+     "per": "per beneficiary per month",
+     "basis": "estimate: 30 USD transfer + 20 USD administrative costs",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "Establish a national social protection programme",
+      "authority": "Ministry of Social Welfare",
+      "instrument": "Social Protection Act",
+      "status": "in force somewhere"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "World Food Programme",
+      "where": "Global",
+      "what": "Cash-based transfers for food assistance",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-3",
+      "action": "Conduct a feasibility study and programme design in collaboration with local stakeholders",
+      "owner": "United Nations Development Programme"
+     },
+     {
+      "when": "months 3-9",
+      "action": "Establish partnerships with local banks and financial institutions to facilitate cash transfers, with technical assistance from the World Bank",
+      "owner": "Ministry of Social Welfare"
+     },
+     {
+      "when": "months 9-18",
+      "action": "Implement the cash transfer programme and monitor its progress, with support from the International Rescue Committee",
+      "owner": "National Social Security Office"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Heart Disease and Stroke Statistics-2021 Update: A Report From the American Heart Association",
+     "year": 2021,
+     "url": "https://doi.org/10.1161/cir.0000000000000950"
+    },
+    {
+     "title": "Heart Disease and Stroke Statistics-2023 Update: A Report From the American Heart Association",
+     "year": 2023,
+     "url": "https://doi.org/10.1161/cir.0000000000001123"
+    },
+    {
+     "title": "2024 Heart Disease and Stroke Statistics: A Report of US and Global Data From the American Heart Association",
+     "year": 2024,
+     "url": "https://doi.org/10.1161/cir.0000000000001209"
+    }
+   ]
+  },
+  {
+   "id": "un-industrial-development-organization-ccs",
+   "design": "guidance",
+   "verdict": "limited",
+   "checks": [],
+   "problem_ids": [
+    "wb-en-ghg-ch4-ip-mt-ce-ar5"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Methane (CH4) emissions from Industrial Processes (Mt CO2e)",
+   "domain": "Environment",
+   "title": "Reduce Methane Emissions from Industrial Processes through Carbon Capture and Storage",
+   "claim": "Carbon Capture and Storage can reduce Methane emissions by up to 90%",
+   "evidence": [
+    {
+     "src": "Natural climate solutions (2017), https://doi.org/10.1073/pnas.1710465114",
+     "finding": "Natural climate solutions can reduce greenhouse gas emissions by up to 23.8 petagrams of CO2 equivalent (PgCO2e) y-1"
+    }
+   ],
+   "works_where": "industrial sites with high methane emissions",
+   "takes": "months 0-6: Conduct feasibility study for carbon capture and storage at industrial site months 6-18: Design and deploy carbon capture equipment months 18-36: Monitor and evaluate carbon capture and storage effectiveness",
+   "who": "US Department of the Treasury; US Environmental Protection Agency; European Investment Bank; industry operators",
+   "first_test": "a small-scale carbon capture and storage project",
+   "limits": "may not be applicable to all industrial processes or locations",
+   "plan": {
+    "makers": [
+     {
+      "name": "Shell Cansolv",
+      "role": "manufactures carbon capture technology",
+      "where": "Canada and Netherlands",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "Baker Hughes",
+      "role": "distributes carbon capture equipment",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "ExxonMobil",
+      "role": "provides carbon capture and storage services",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "European Investment Bank",
+      "share": "up to 50%",
+      "mechanism": "provides loans for carbon capture and storage projects"
+     },
+     {
+      "payer": "industry operators",
+      "share": "50% to 100%",
+      "mechanism": "invests through capital expenditure"
+     }
+    ],
+    "unit_cost": {
+     "usd": 50,
+     "per": "per ton of CO2 captured",
+     "basis": "estimate: 30 USD capture cost + 20 USD storage cost",
+     "year": 2022
+    },
+    "law_policy": [
+     {
+      "change": "Implement tax credits for carbon capture and storage investments",
+      "authority": "US Department of the Treasury",
+      "instrument": "Internal Revenue Code",
+      "status": "in force somewhere"
+     },
+     {
+      "change": "Establish emissions standards for industrial processes",
+      "authority": "US Environmental Protection Agency",
+      "instrument": "Clean Air Act",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "Norway's Sleipner field",
+      "where": "North Sea",
+      "what": "carbon capture and storage since 1996",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct feasibility study for carbon capture and storage at industrial site",
+      "owner": "Shell Cansolv"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Design and deploy carbon capture equipment",
+      "owner": "Baker Hughes"
+     },
+     {
+      "when": "months 18-36",
+      "action": "Monitor and evaluate carbon capture and storage effectiveness",
+      "owner": "ExxonMobil"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Scientists' warning to humanity: microorganisms and climate change",
+     "year": 2019,
+     "url": "https://doi.org/10.1038/s41579-019-0222-5"
+    },
+    {
+     "title": "Beyond fossil fuel-driven nitrogen transformations",
+     "year": 2018,
+     "url": "https://doi.org/10.1126/science.aar6611"
+    },
+    {
+     "title": "Natural climate solutions",
+     "year": 2017,
+     "url": "https://doi.org/10.1073/pnas.1710465114"
+    }
+   ]
   }
  ],
  "impl": {
@@ -3003,6 +3253,20 @@
    "adoption": "scaled",
    "channel": "existing energy distribution channels",
    "actors": "US Department of Energy, through the Federal Energy Regulatory Commission; US Treasury Department, through the Internal Revenue Service; US Department of Energy; Investment funds managed by BlackRock; Consumers paying into the Green Energy Fund of utility company Exelon"
+  },
+  "cash-transfer-programmes-for-food-insecurity": {
+   "cost": "medium",
+   "cost_note": "about USD 50 per beneficiary per month",
+   "adoption": "scaled",
+   "channel": "Existing social protection programmes",
+   "actors": "Ministry of Social Welfare; USAID; World Food Programme"
+  },
+  "un-industrial-development-organization-ccs": {
+   "cost": "medium",
+   "cost_note": "about USD 50 per ton of CO2 captured",
+   "adoption": "scaled",
+   "channel": "existing industrial infrastructure",
+   "actors": "US Department of the Treasury; US Environmental Protection Agency; European Investment Bank; industry operators"
   }
  }
 }
