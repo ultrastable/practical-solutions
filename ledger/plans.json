@@ -65,6 +65,11 @@
    "n": 1,
    "at": "2026-12-01T23:02:17.503Z",
    "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:cash-transfer-programs-for-food-insecurity'"
+  },
+  "wb-se-sec-tcaq-up-ma-zs": {
+   "n": 1,
+   "at": "2026-12-01T23:05:50.860Z",
+   "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:teacher-training-programs-wb-se-sec-tcaq-up-ma-z'"
   }
  },
  "declined": {},
@@ -121,6 +126,18 @@
    "id": "emergency-shelter-provision",
    "problem": "wb-vc-idp-nwds",
    "at": "2026-12-01T23:01:30.286Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "lifestyle-intervention-program-for-diabetes",
+   "problem": "wb-sh-sta-diab-zs",
+   "at": "2026-12-01T23:04:02.818Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "landfill-methane-capture",
+   "problem": "wb-en-ghg-n2o-wa-mt-ce-ar5",
+   "at": "2026-12-01T23:04:21.186Z",
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
@@ -236,5 +253,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-01T23:03:24.362Z"
+ "at": "2026-12-01T23:06:08.218Z"
 }
