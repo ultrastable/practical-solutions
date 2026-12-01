@@ -25,6 +25,7 @@ import { askRoute, LIMITS as ASK_LIMITS } from './ask.js';  // ASK-1
 import { connectionsRoute } from './connections.js';  // DISCOVER-1
 import { allow, callerId } from '../../vendor/ultrastable/core/ask/index.js';
 import { sitePage } from './site.js';
+import { outcomes } from './outcomes.js';  // OUTCOMES-FEED-1
 import { freshnessResponse } from './freshness.js';  // PAGES-FRESH-1
 import { sitemapFor, sitemapIndex, parsePath, localizable } from '../../vendor/ultrastable/core/i18n/index.js';  // I18N-1
 import { CODES, manifest, liveLangs, decorate, syncDictionaries, SOURCE_LANG } from './i18n.js';
@@ -133,6 +134,7 @@ const handler = {
     const edge = typeof caches !== 'undefined' && r.method === 'GET' ? caches.default : null, ckey = edge && new Request(origin + u.pathname + u.search);
     if (edge) { const hit = await edge.match(ckey); if (hit) return hit; }
     const cat = await catalog(env); cat.ign = await ignView(env.STATE).catch(() => null); cat.reach = u.pathname === '/impact' ? await summary(env.STATE) : null;
+    if (u.pathname === '/api/outcomes') return Response.json(outcomes(cat), { headers: { 'cache-control': 'no-store', 'access-control-allow-origin': '*' } });  // OUTCOMES-FEED-1
     const site = route(new URL(u.pathname + u.search, origin), cat);
     if (site) { if (edge && site.status === 200 && ctx && ctx.waitUntil) ctx.waitUntil(edge.put(ckey, site.clone()).catch(() => {})); return site; }
     // HEALTH-FRONT-1: a plain fetch of the backend's workers.dev address is refused between Workers of one account (error 1042); the service binding is the route.
