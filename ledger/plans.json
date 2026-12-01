@@ -60,6 +60,11 @@
    "n": 1,
    "at": "2026-12-01T22:58:29.853Z",
    "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:cash-transfer-programmes-for-food-insecurity-sdg'"
+  },
+  "wb-sn-itk-msfi-zs": {
+   "n": 1,
+   "at": "2026-12-01T23:02:17.503Z",
+   "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:cash-transfer-programs-for-food-insecurity'"
   }
  },
  "declined": {},
@@ -104,6 +109,18 @@
    "id": "un-industrial-development-organization-ccs",
    "problem": "wb-en-ghg-ch4-ip-mt-ce-ar5",
    "at": "2026-12-01T22:56:51.634Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "renewable-energy-subsidies-wb-en-ghg-co2-zg-ar5",
+   "problem": "wb-en-ghg-co2-zg-ar5",
+   "at": "2026-12-01T23:01:03.629Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "emergency-shelter-provision",
+   "problem": "wb-vc-idp-nwds",
+   "at": "2026-12-01T23:01:30.286Z",
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
@@ -219,5 +236,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-01T22:58:46.483Z"
+ "at": "2026-12-01T23:03:24.362Z"
 }

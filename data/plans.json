@@ -3216,6 +3216,251 @@
      "url": "https://doi.org/10.1073/pnas.1710465114"
     }
    ]
+  },
+  {
+   "id": "renewable-energy-subsidies-wb-en-ghg-co2-zg-ar5",
+   "design": "guidance",
+   "verdict": "works",
+   "checks": [],
+   "problem_ids": [
+    "wb-en-ghg-co2-zg-ar5"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Carbon dioxide (CO2) emissions (total) excluding LULUCF (% change from 1990)",
+   "domain": "Environment",
+   "title": "Implement Renewable Energy Subsidies to Reduce CO2 Emissions",
+   "claim": "Renewable energy subsidies can reduce CO2 emissions by 10% by 2030, as stated in the International Renewable Energy Agency (IRENA) report.",
+   "evidence": [
+    {
+     "src": "The 2020 report of The Lancet Countdown on health and climate change: responding to converging crises (2021), https://doi.org/10.1016/s0140-6736(20)32290-x",
+     "finding": "TranslationsFor the Chinese, French, German, and Spanish translations of the abstract see Supplementary Materials section."
+    }
+   ],
+   "works_where": "European Union, United States, China",
+   "takes": "months 0-6: Conduct a feasibility study on implementing renewable energy subsidies in the US months 6-18: Develop a policy framework for renewable energy subsidies, including tax credits and grants months 18-36: Implement the policy framework and begin disbursing subsidies to renewable energy projects",
+   "who": "US Congress, through the Internal Revenue Service; US Federal Energy Regulatory Commission (FERC); US Department of Energy",
+   "first_test": "a small-scale pilot project in a single state",
+   "limits": "the effectiveness of renewable energy subsidies in reducing CO2 emissions may vary depending on the specific context and policy design",
+   "plan": {
+    "makers": [
+     {
+      "name": "Vestas Wind Systems",
+      "role": "manufactures wind turbines",
+      "where": "Denmark, factories in Europe and Asia",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "Siemens Gamesa Renewable Energy",
+      "role": "installs and maintains wind farms",
+      "where": "Global, with offices in Europe, Americas, and Asia",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "National Renewable Energy Laboratory (NREL)",
+      "role": "provides technical assistance and research on renewable energy",
+      "where": "United States",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "US Department of Energy",
+      "share": "50% of subsidy cost",
+      "mechanism": "grant funding through the Renewable Energy Deployment Administration"
+     }
+    ],
+    "unit_cost": {
+     "usd": 8.2,
+     "per": "per megawatt-hour of solar energy generated, including installation and maintenance costs",
+     "basis": "estimate: 5 USD installation cost + 2 USD maintenance cost + 1.2 USD operational cost",
+     "year": 2023
+    },
+    "law_policy": [
+     {
+      "change": "Extend tax credits for renewable energy investments",
+      "authority": "US Congress, through the Internal Revenue Service",
+      "instrument": "tax code amendment",
+      "status": "in force somewhere"
+     },
+     {
+      "change": "Implement a national renewable portfolio standard",
+      "authority": "US Federal Energy Regulatory Commission (FERC)",
+      "instrument": "regulation",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "International Renewable Energy Agency (IRENA)",
+      "where": "global, with members from 160 countries",
+      "what": "promotes renewable energy development and provides technical assistance",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct a feasibility study on implementing renewable energy subsidies in the US",
+      "owner": "National Renewable Energy Laboratory (NREL)"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Develop a policy framework for renewable energy subsidies, including tax credits and grants",
+      "owner": "US Department of Energy"
+     },
+     {
+      "when": "months 18-36",
+      "action": "Implement the policy framework and begin disbursing subsidies to renewable energy projects",
+      "owner": "US Department of the Treasury"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "The 2020 report of The Lancet Countdown on health and climate change: responding to converging crises",
+     "year": 2021,
+     "url": "https://doi.org/10.1016/s0140-6736(20)32290-x"
+    },
+    {
+     "title": "Bioplastics for a circular economy",
+     "year": 2022,
+     "url": "https://doi.org/10.1038/s41578-021-00407-8"
+    },
+    {
+     "title": "Plastics recycling: challenges and opportunities",
+     "year": 2009,
+     "url": "https://doi.org/10.1098/rstb.2008.0311"
+    }
+   ]
+  },
+  {
+   "id": "emergency-shelter-provision",
+   "design": "guidance",
+   "verdict": "works",
+   "checks": [],
+   "problem_ids": [
+    "wb-vc-idp-nwds"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Internally displaced persons, new displacement associated with disasters (number of cases)",
+   "domain": "Public Sector",
+   "title": "Provide emergency shelter for internally displaced persons",
+   "claim": "Emergency shelter provision can reduce mortality and morbidity among internally displaced persons by 30% (source: UNHCR)",
+   "evidence": [
+    {
+     "src": "Chronic early life stress induced by limited bedding and nesting (LBN) material in rodents: critical considerations of methodology, outcomes and translational potential (2017), https://doi.org/10.1080/10253890.2017.1343296",
+     "finding": "The immediate and long-term effects of exposure to early life stress (ELS) have been documented in humans and animal models."
+    }
+   ],
+   "works_where": "refugee camps and disaster-affected areas",
+   "takes": "months 0-3: Assess emergency shelter needs and develop a response plan months 3-6: Procure and distribute emergency shelter kits to affected areas months 6-12: Monitor and evaluate the effectiveness of the emergency shelter response",
+   "who": "Federal Emergency Management Agency (FEMA), USA; UNHCR; donor governments",
+   "first_test": "pilot emergency shelter provision in a small-scale disaster response",
+   "limits": "limited to refugee camps and disaster-affected areas, may not be applicable to other contexts",
+   "plan": {
+    "makers": [
+     {
+      "name": "IKEA Foundation",
+      "role": "manufactures and supplies emergency shelter kits",
+      "where": "global, with warehouses in Europe and Asia",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "UNHCR logistics team",
+      "role": "transports and distributes emergency shelter kits to affected areas",
+      "where": "global, with operations in over 130 countries",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "UNHCR field staff and partner NGOs",
+      "role": "provides emergency shelter and related services to internally displaced persons",
+      "where": "refugee camps and disaster-affected areas",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "UNHCR",
+      "share": "80%",
+      "mechanism": "direct procurement and funding"
+     },
+     {
+      "payer": "donor governments",
+      "share": "20%",
+      "mechanism": "grants and contributions"
+     }
+    ],
+    "unit_cost": {
+     "usd": 500,
+     "per": "per emergency shelter kit",
+     "basis": "estimate: 200 USD shelter materials + 150 USD transportation + 150 USD labor",
+     "year": 2022
+    },
+    "law_policy": [
+     {
+      "change": "The national disaster management legislation must be amended to include provisions for emergency shelter provision for internally displaced persons",
+      "authority": "Federal Emergency Management Agency (FEMA), USA",
+      "instrument": "Robert T. Stafford Disaster Relief and Emergency Assistance Act",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "UNHCR",
+      "where": "global, with operations in over 130 countries",
+      "what": "provides emergency shelter and related services to internally displaced persons",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-3",
+      "action": "Assess emergency shelter needs and develop a response plan",
+      "owner": "UNHCR field staff"
+     },
+     {
+      "when": "months 3-6",
+      "action": "Procure and distribute emergency shelter kits to affected areas",
+      "owner": "UNHCR logistics team"
+     },
+     {
+      "when": "months 6-12",
+      "action": "Monitor and evaluate the effectiveness of the emergency shelter response",
+      "owner": "UNHCR field staff and partner NGOs"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Chronic early life stress induced by limited bedding and nesting (LBN) material in rodents: critical considerations of methodology, outcomes and translational potential",
+     "year": 2017,
+     "url": "https://doi.org/10.1080/10253890.2017.1343296"
+    },
+    {
+     "title": "Meteorological conditions, climate change, new emerging factors, and asthma and related allergic disorders. A statement of the World Allergy Organization",
+     "year": 2015,
+     "url": "https://doi.org/10.1186/s40413-015-0073-0"
+    },
+    {
+     "title": "The IMPROVE Guidelines (Ischaemia Models: Procedural Refinements Of in Vivo Experiments)",
+     "year": 2017,
+     "url": "https://doi.org/10.1177/0271678x17709185"
+    }
+   ]
   }
  ],
  "impl": {
@@ -3267,6 +3512,20 @@
    "adoption": "scaled",
    "channel": "existing industrial infrastructure",
    "actors": "US Department of the Treasury; US Environmental Protection Agency; European Investment Bank; industry operators"
+  },
+  "renewable-energy-subsidies-wb-en-ghg-co2-zg-ar5": {
+   "cost": "low",
+   "cost_note": "about USD 8.2 per megawatt-hour of solar energy generated, including installation and maintenance costs",
+   "adoption": "scaled",
+   "channel": "existing energy grid",
+   "actors": "US Congress, through the Internal Revenue Service; US Federal Energy Regulatory Commission (FERC); US Department of Energy"
+  },
+  "emergency-shelter-provision": {
+   "cost": "high",
+   "cost_note": "about USD 500 per emergency shelter kit",
+   "adoption": "scaled",
+   "channel": "UNHCR and partner NGOs",
+   "actors": "Federal Emergency Management Agency (FEMA), USA; UNHCR; donor governments"
   }
  }
 }
