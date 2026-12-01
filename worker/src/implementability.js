@@ -4,6 +4,7 @@
 // cost: low | medium | high (cost to one implementer to start; `cost_note` says why). adoption: scaled (run at national or multi-country scale) |
 // piloted (run beyond the trial by programmes) | trial-only. channel: an existing delivery channel that can carry it, or null. actors: who holds the remit and money.
 // The facts are the maintainers' reading of the cited sources and are shown beside the score so a reader can disagree with them.
+import PLANS from '../../data/plans.json' with { type: 'json' };
 export const IMPL = {
   kmc: { cost: 'low', cost_note: 'No equipment; training and a ward corner', adoption: 'scaled', channel: 'newborn wards and national newborn programmes', actors: 'ministries of health, district hospitals' },
   'ors-zinc': { cost: 'low', cost_note: 'A few cents a course', adoption: 'scaled', channel: 'clinics, community health workers, essential-medicines lists', actors: 'ministries of health, procurement units' },
@@ -40,7 +41,7 @@ export const RULE = `Score ${Math.min(...Object.values(COST)) + Math.min(...Obje
 
 // Score 2-8: cost (1-3) + adoption (1-3) + an existing delivery channel (2 or 0). Below MIN_PRACTICAL a solution is held back from the main list.
 export function implementability(id) {
-  const f = IMPL[id];
+  const f = IMPL[id] || (PLANS.impl || {})[id];
   if (!f) return null;
   const score = COST[f.cost] + ADOPT[f.adoption] + (f.channel ? CHANNEL_POINTS : 0);
   return { ...f, score, practical: score >= MIN_PRACTICAL, band: score >= READY ? 'ready to implement' : score >= MIN_PRACTICAL ? 'implementable with effort' : 'not yet practical' };

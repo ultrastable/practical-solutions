@@ -62,6 +62,7 @@
     "worker/src/ask.js": "this tenant's Ask page and model wiring over core/ask",
     "worker/src/audiences.js": "tenant audiences",
     "worker/src/autonomy.js": "the /autonomy page of this tenant: counts its own loop records and release ledger with its UI kit; nothing generic to lift",
+    "worker/src/plan-view.js": "renders the implementation plan of each entry of this catalogue from its plan fields; bound to this catalogue's data model and gated by ps/plan.js",
     "worker/src/behaviour.js": "builds the change profile of each entry of this catalogue and renders it on its pages; bound to this catalogue's fields and the /change routes",
     "worker/src/catalogue-pages.js": "renders this tenant's problem catalogue pages from its generated scan module",
     "worker/src/connections.js": "the /connections page of this tenant: renders its own catalogue graph with its UI kit; the generic engine is core/discover",

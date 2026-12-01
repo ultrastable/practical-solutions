@@ -1,0 +1,38 @@
+# SPDX-License-Identifier: LicenseRef-Ultrastable-USL-1.0
+# Copyright (c) 2026 Rowan Brad Quni-Gudzinas. Non-commercial use free; commercial use requires a license. See LICENSE.
+# budget: public repository, unmetered; at most 10 minutes a run.
+# trigger: every 3 hours, and by dispatch. Each run writes up to 3 implementation plans: first for entries that have none, then for problems that have no solution (worsening first, one domain at a time).
+# free-alternative: none needed; models run on GitHub Models with the run's own GITHUB_TOKEN, then Workers AI behind the tenant model Worker with the run's OIDC token.
+# PLAN-1: tools/growplan.mjs drafts, ps/plan.js gates (named actors for supply, distribution and service; who pays and the unit cost; the law to change and who changes it; who already does it; dated steps), npm test runs, then data/plans.json is pushed and deploy-tenant ships it.
+name: plans
+on:
+  schedule: [{ cron: '17 */3 * * *' }]
+  workflow_dispatch: { inputs: { max: { description: 'plans this run (default 3)', required: false }, problem: { description: 'one problem id to work on', required: false } } }
+concurrency: { group: plans, cancel-in-progress: false }
+permissions: { contents: write, models: read, id-token: write }
+jobs:
+  plans:
+    if: ${{ vars.HALT != '1' }}  # HALT-1: the repository variable HALT=1 stops every job
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+      PS_LLM_URL: https://tenant-ps-llm.ultrastable.workers.dev/ps/llm
+    steps:
+      - uses: actions/checkout@v7
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: write plans (drafts that fail the gate are recorded with their reason and retried after a cool-down)
+        run: |
+          args="--max ${{ inputs.max || 3 }} --seconds 420"
+          [ -n "${{ inputs.problem }}" ] && args="$args --problem ${{ inputs.problem }}"
+          node --no-warnings tools/growplan.mjs $args | tee plans.out
+      - name: commit
+        run: |
+          git config user.name practical-solutions-bot
+          git config user.email bot@users.noreply.github.com
+          git add data/plans.json ledger/plans.json
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -m "plans: $(tail -1 plans.out | cut -c1-200)"
+          for i in 1 2 3; do git pull --rebase -q -X theirs origin main && git push && break; sleep $((i*5)); done

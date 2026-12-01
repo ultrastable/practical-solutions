@@ -87,4 +87,6 @@ const BASE = [
 ];
 
 import { MORE } from './more-solutions.js';
-export const SOLUTIONS = [...BASE, ...MORE];
+// PLAN-1: generated entries and the implementation plans written by tools/growplan.mjs (gate: ps/plan.js) live in data/plans.json
+import PLANS from '../../data/plans.json' with { type: 'json' };
+export const SOLUTIONS = [...BASE, ...MORE, ...(PLANS.solutions || [])].map(s => (PLANS.plans && PLANS.plans[s.id] ? { ...s, ...PLANS.plans[s.id] } : s));

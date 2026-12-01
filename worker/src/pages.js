@@ -9,6 +9,7 @@ import { bcaBlock } from './bca.js';
 import { unknownsBlock } from './unknowns.js';
 import { ensembleBlock } from './ensemble-view.js';
 import { changeBlock } from './behaviour.js';
+import { planBlock, planKeys, money } from './plan-view.js';  // PLAN-1
 import { FOOTER } from './publish.js';
 import { RELEASES } from './releases.gen.js';
 import { digest } from '../../vendor/ultrastable/core/progress/index.js';  // PROGRESS-1: counts of recorded changes per period, from the core's shared rule
@@ -81,20 +82,20 @@ export function citation(title, path, o) { return `Practical Solutions. "${title
 const correctionHref = (what, path) => `${CORRECTIONS_URL}?title=${encodeURIComponent('Correction: ' + what)}&body=${encodeURIComponent('Page: ' + path + '\n\nWhat is wrong, and the source that shows it:\n')}`;
 
 // ---------------------------------------------------------------- entity pages
+registerSection('solution', { id: 'plan', title: 'Implementation plan', order: 5, render: s => planBlock(s) });
+registerSection('solution', { id: 'audit', title: 'Evidence audit', order: 85, render: (s, c) => {
+  const parts = [['Cross-model check', ensembleBlock(s.id)], ['What we do not know, and the red team', unknownsBlock(s.id, c)], ['Arguments for and against', argumentBlock(s, c)], ['Making the change happen: people, beliefs and first steps', '<span id="change"></span>' + changeBlock(s)]].filter(x => x[1]);
+  return parts.length ? `<p class="m">Automated checks on the claims above, kept for anyone who wants to audit them. Not part of the plan.</p>${parts.map(([t, h]) => ui.details(t, h)).join('')}` : ''; } });
 registerSection('solution', { id: 'works', title: 'Where it works', order: 10, render: s => `<p>${esc(s.works_where)}</p>` });
 registerSection('solution', { id: 'fits', title: 'Where it fits by income level', order: 15, render: s => `<p>${esc(s.fit.why)}</p>${ui.list(LEVELS.map(l => s.fit.levels.includes(l.id) ? `<a href="/solutions?level=${l.id}">${esc(l.name)}</a>: relevant` : `${esc(l.name)}: less relevant`))}` });
 registerSection('solution', { id: 'takes', title: 'What it takes', order: 20, render: s => `<p>${esc(s.takes)}</p><p><b>Who can act:</b> ${esc(s.who)}</p>` });
 registerSection('solution', { id: 'first-test', title: 'Cheapest first test', order: 30, render: s => `<p>${esc(s.first_test)}</p>` });
 registerSection('solution', { id: 'implementable', title: 'Can it be implemented?', order: 40, render: s => implBlock(s) });
-registerSection('solution', { id: 'change', title: 'Making the change happen: people, beliefs and first steps', order: 42, render: s => changeBlock(s) });
 registerSection('solution', { id: 'bca', title: 'Benefit and cost, in WELLBYs', order: 45, render: s => bcaBlock(s.bca, s.id) });
-registerSection('solution', { id: 'unknowns', title: 'What we do not know, and the red team', order: 55, render: (s, c) => unknownsBlock(s.id, c) });
-registerSection('solution', { id: 'crosscheck', title: 'Cross-model check', order: 56, render: s => ensembleBlock(s.id) });
 registerSection('solution', { id: 'evidence', title: 'Evidence and sources', order: 50, render: (s, c) => {
   const dz = DESIGN[s.design];
   return `<p>${esc(dz.name)}: ${esc(dz.note)}</p><ul class="list">${s.links.map(l => `<li><b>${esc(l.cite)}</b><br>${esc(l.finding)}<span class="links">${l.direct.map(d => `<a href="${esc(d.url)}">${esc(d.label)}</a>`).join('')}<a href="${esc(l.search)}">Find this paper on Europe PMC</a></span></li>`).join('')}</ul>
 <p class="m">Verification: ${esc(s.verified)}${s.checkable ? ' The loop re-checks the quoted numbers against the paper abstract every day.' : ' No automatic check is defined for this entry yet, so the figures are the source\'s own, unconfirmed here.'}</p>`; } });
-registerSection('solution', { id: 'arguments', title: 'Arguments for and against', order: 58, render: (s, c) => argumentBlock(s, c) });
 registerSection('solution', { id: 'limits', title: 'Limits', order: 60, render: s => `<p>${esc(s.limits)}</p>` });
 registerSection('solution', { id: 'related', title: 'See also', order: 70, render: (s, c) => { const r = c.related(s); return r.length ? ui.cardGrid(r.map(x => solCard(x, c))) : ''; } });
 registerSection('solution', { id: 'connections', title: 'Connections', order: 72, render: (s, c) => connectionsBlock('solution', s.id, c) });
@@ -103,7 +104,7 @@ registerSection('solution', { id: 'use', title: 'Use and cite this entry', order
 <p><a href="${esc(sUrl(s))}.json">This entry as JSON</a> · <a href="/compare?ids=${esc(s.id)}">Compare with others</a> · <a href="${esc(correctionHref(s.title, sUrl(s)))}">Report an error or suggest a correction</a></p>` });
 
 registerSection('problem', { id: 'why', title: 'Why it is on the list', order: 10, render: (p, c) => `${p.ranked ? ui.bar(gapPct(p), `Gap to target ${gapPct(p)} percent`) : ''}<p>Indicator ${esc(p.ind)} (World Bank): ${gapText(p)}. ${p.ranked ? `Gap to target: <b>${gapPct(p)}%</b>. Rank ${p.rank} of ${c.probs.filter(x => x.ranked).length}.` : ''} <a href="https://data.worldbank.org/indicator/${esc(p.ind)}">Source data</a></p>` });
-registerSection('problem', { id: 'solutions', title: 'Solutions', order: 20, render: (p, c) => { const s = c.byProblem[p.id] || []; return s.length ? ui.cardGrid(s.map(x => solCard(x, c))) : `<p>No reviewed solution is listed yet. <span class="m">Problems with no solution join the advocate queue on /pipeline, which searches Europe PMC for reviews and trials.</span></p>`; } });
+registerSection('problem', { id: 'solutions', title: 'Solutions', order: 20, render: (p, c) => { const s = c.byProblem[p.id] || []; return s.length ? ui.cardGrid(s.map(x => solCard(x, c))) : `<p>No implementation plan is published for this problem yet. The plan loop (tools/growplan.mjs, every three hours) takes problems in a published order, worsening first and one domain at a time, and publishes a plan only if it passes the gate in ps/plan.js.</p>`; } });
 registerSection('problem', { id: 'leads', title: 'Leads found by the loop', order: 30, render: (p, c) => {
   const L = c.leads[p.id]; const out = [];
   if (L.drafts.length) out.push(`<p class="m">Sentences quoted unchanged from systematic-review abstracts and re-checked by a separate step.</p>` + L.drafts.map(d => `<div class="box"><b>${esc(d.title)}</b> (${esc(d.year)}) · <a href="https://pubmed.ncbi.nlm.nih.gov/${esc(d.pmid)}/">PubMed ${esc(d.pmid)}</a><br>${d.quotes.results.map(q => `<q>${esc(q)}</q>`).join(' ')} ${d.quotes.conclusions.map(q => `<q>${esc(q)}</q>`).join(' ')}<br><span class="m">${esc(d.review || '')}</span></div>`).join(''));
@@ -113,7 +114,7 @@ registerSection('problem', { id: 'leads', title: 'Leads found by the loop', orde
 registerSection('problem', { id: 'questions', title: 'Open questions', order: 40, render: (p, c) => ui.list(openQuestions(p, c).map(esc)) });
 registerSection('problem', { id: 'related', title: 'Related problems', order: 70, render: (p, c) => { const r = c.probs.filter(x => x.domain === p.domain && x.id !== p.id); return r.length ? ui.cardGrid(r.map(x => probCard(x, c))) : ''; } });
 registerSection('problem', { id: 'connections', title: 'Connections', order: 72, render: (p, c) => connectionsBlock('problem', p.id, c) });
-registerSection('problem', { id: 'unknowns', title: 'What we do not know', order: 80, render: (p, c) => unknownsBlock(p.id, c) });
+registerSection('problem', { id: 'unknowns', title: 'Evidence audit', order: 80, render: (p, c) => { const h = unknownsBlock(p.id, c); return h ? ui.details('What we do not know (automated challenges)', h) : ''; } });
 registerSection('problem', { id: 'use', title: 'Use and cite this entry', order: 90, render: (p, c, o) => `${ui.cite(citation(p.title, pUrl(p), o))}<p><a href="${esc(pUrl(p))}.json">This entry as JSON</a> · <a href="${esc(correctionHref(p.title, pUrl(p)))}">Report an error or suggest a correction</a></p>` });
 
 // One template for every entity type: breadcrumbs, title, key messages, an aside of facts, sections in order, a table of contents.
@@ -130,8 +131,8 @@ export function solutionPage(s, c, o) {
   const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: s.title, description: s.claim, url: o + sUrl(s), isPartOf: { '@type': 'WebSite', name: SITE, url: o }, citation: s.evidence.map(e => e.src), about: probs.map(p => p.title) };
   return entityPage({ type: 'solution', entity: s, c, o, path: sUrl(s), title: s.title, desc: s.claim, lede: s.claim,
     crumb: [{ label: 'Home', href: '/' }, { label: 'Solutions', href: '/solutions' }, { label: s.title }], badges: [labelBadge(s.label), implBadge(s.impl), ui.badge('design: ' + DESIGN[s.design].name.toLowerCase())],
-    keys: [`<b>Evidence:</b> ${esc(s.label)}. Strongest design cited: ${esc(DESIGN[s.design].name.toLowerCase())}.`, s.impl ? `<b>Implementation:</b> ${esc(s.impl.band)} (${s.impl.score} of 8). Cost to start is ${esc(s.impl.cost)}; adoption is ${esc(s.impl.adoption)}.` : '', `<b>Start with:</b> ${esc(s.first_test)}`, `<b>Main limit:</b> ${esc(s.limits)}`].filter(Boolean),
-    facts: [['Evidence label', labelBadge(s.label)], ['Implementability', implBadge(s.impl)], ['Cost to start', s.impl ? esc(s.impl.cost) : ''], ['Delivery channel', s.impl && s.impl.channel ? esc(s.impl.channel) : ''], ['Who can act', esc(s.who)],
+    keys: [...planKeys(s), `<b>Evidence:</b> ${esc(s.label)}. Strongest design cited: ${esc(DESIGN[s.design].name.toLowerCase())}.`, !s.plan && s.impl ? `<b>Implementation:</b> ${esc(s.impl.band)} (${s.impl.score} of 8). Cost to start is ${esc(s.impl.cost)}; adoption is ${esc(s.impl.adoption)}.` : '', !s.plan ? `<b>Start with:</b> ${esc(s.first_test)}` : '', `<b>Main limit:</b> ${esc(s.limits)}`].filter(Boolean),
+    facts: [['Evidence label', labelBadge(s.label)], ['Implementability', implBadge(s.impl)], ['Unit cost', s.plan ? esc(money(s.plan.unit_cost)) : ''], ['Cost to start', s.impl ? esc(s.impl.cost) : ''], ['Delivery channel', s.impl && s.impl.channel ? esc(s.impl.channel) : ''], ['Who can act', esc(s.who)],
       ['Addresses', probs.map(pLink).join('<br>')], ['Domain', s.domains.map(d => `<a href="/domains/${esc(domainOf(c, d).slug)}">${esc(d)}</a>`).join(', ')], ['Last checked', esc(s.verified)]], jsonld: ld });
 }
 
