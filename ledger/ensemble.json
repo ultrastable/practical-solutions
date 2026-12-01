@@ -104,6 +104,18 @@
   "tuberculosis-intervention": {
    "at": "2026-11-26T15:09:31.882Z",
    "outcome": "rejected"
+  },
+  "birth-registration-outreach-program": {
+   "at": "2026-12-01T23:49:37.766Z",
+   "outcome": "no change proposed: None of the provided sources discuss birth registration outreach programs or a 25% increase, so there is no evidence to correct the claim."
+  },
+  "carbon-capture-and-storage": {
+   "at": "2026-12-01T23:49:37.766Z",
+   "outcome": "no change proposed: None of the provided sources discuss Carbon Capture and Storage reduction percentages or cite the International Energy Agency, so the entry's claim cannot be verified or corrected based on these abstr"
+  },
+  "cash-transfer-programmes-for-food-insecurity": {
+   "at": "2026-12-01T23:49:37.766Z",
+   "outcome": "rejected"
   }
  },
  "proposals": [
@@ -804,6 +816,34 @@
    "reason": "every verifier says the source supports it",
    "at": "2026-11-30T16:52:15.837Z",
    "applied_at": "2026-11-30T16:57:14.245Z"
+  },
+  {
+   "id": "ac2e460db011",
+   "entry": "cash-transfer-programmes-for-food-insecurity",
+   "field": "claim",
+   "old": "Cash transfer programmes can reduce the prevalence of severe food insecurity by 10% as reported by the World Food Programme.",
+   "new": "Cash transfer programmes show potential to reduce severe food insecurity, though quantitative impact remains uncertain.",
+   "source": {
+    "url": "https://europepmc.org/article/MED/43005547",
+    "title": "Nutrition security in Malawi: navigating climate shocks, food insecurity, and malnutrition in the 2025 landscape-narrative review."
+   },
+   "quote": "cash transfers show potential but remain constrained by limited funding and coordination challenges.",
+   "why": "The source mentions potential but does not provide a specific 10% reduction figure, so the original claim is unsupported.",
+   "proposer": {
+    "id": "gpt-oss-120b",
+    "vendor": "openai",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: the old text is not found exactly once in the source file",
+   "at": "2026-12-01T23:49:37.766Z"
   }
  ],
  "health": {
@@ -876,7 +916,7 @@
    "last": "worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
   },
   "gpt-oss-120b": {
-   "calls": 26,
+   "calls": 29,
    "errors": 2,
    "last": "empty"
   },
@@ -1232,11 +1272,23 @@
    "failures": [
     "gemma-4: empty"
    ]
+  },
+  {
+   "at": "2026-12-01T23:49:37.766Z",
+   "examined": 3,
+   "proposed": 1,
+   "accepted": 0,
+   "uncertain": 0,
+   "rejected": 1,
+   "pending": 0,
+   "none": 2,
+   "panel_failures": 0,
+   "failures": []
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-11-30T16:52:15.837Z"
+ "at": "2026-12-01T23:49:37.766Z"
 }
