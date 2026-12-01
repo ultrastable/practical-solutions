@@ -15,6 +15,11 @@
    "n": 1,
    "at": "2026-12-01T22:02:39.334Z",
    "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:unfccc-rice-cultivation-management'"
+  },
+  "wb-en-ghg-ch4-pi-mt-ce-ar5": {
+   "n": 1,
+   "at": "2026-12-01T22:13:38.601Z",
+   "why": "held back by the test suite: not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:carbon-capture-and-storage-for-power-industry'"
   }
  },
  "declined": {},
@@ -108,7 +113,17 @@
    "id": "graduation",
    "at": "2026-12-01T22:09:06.829Z",
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "deworming",
+   "at": "2026-12-01T22:11:12.461Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "clean-cooking",
+   "at": "2026-12-01T22:11:28.432Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-01T22:09:35.212Z"
+ "at": "2026-12-01T22:14:00.991Z"
 }

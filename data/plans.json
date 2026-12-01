@@ -1524,6 +1524,209 @@
      "url": "https://doi.org/10.1186/1472-6963-8-19"
     }
    ]
+  },
+  "deworming": {
+   "plan": {
+    "makers": [
+     {
+      "name": "Merck KGaA",
+      "role": "manufactures deworming medication",
+      "where": "Germany",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "UNICEF Supply Division",
+      "role": "procures and distributes deworming medication",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "World Health Organization",
+      "role": "provides technical assistance for school-based deworming",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "World Health Organization",
+      "share": "minority of costs",
+      "mechanism": "grant funding through specific disease control programmes"
+     },
+     {
+      "payer": "UNICEF",
+      "share": "minority of costs",
+      "mechanism": "project-based funding allocations"
+     },
+     {
+      "payer": "national ministries of health",
+      "share": "majority of costs",
+      "mechanism": "government budget allocation"
+     }
+    ],
+    "unit_cost": {
+     "usd": 12.5,
+     "per": "per person reached, including deworming treatment and educational support provided by UNESCO and the World Health Organization",
+     "basis": "estimate: 10 USD for medication costs as reported by UNICEF + 2.5 USD for administrative costs as estimated by the World Bank",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "Mandatory deworming programs must be added to existing health policies for primary schools",
+      "authority": "World Health Organization (WHO)",
+      "instrument": "Guideline for Deworming in Schools",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "Schistosomiasis Control Initiative",
+      "where": "sub-Saharan Africa",
+      "what": "school-based deworming programmes",
+      "source": 2
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct a situation analysis to identify areas with high prevalence of soil-transmitted helminth infections",
+      "owner": "World Health Organization"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Develop a national school-based deworming programme, including training for teachers and health workers",
+      "owner": "national ministries of health"
+     },
+     {
+      "when": "months 18-36",
+      "action": "Implement and evaluate the national school-based deworming programme",
+      "owner": "national ministries of health"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Global, regional, and national trends in haemoglobin concentration and prevalence of total and severe anaemia in children and pregnant and non-pregnant women for 1995-2011: a systematic analysis of population-representative data",
+     "year": 2013,
+     "url": "https://doi.org/10.1016/s2214-109x(13)70001-9"
+    },
+    {
+     "title": "Helminth infections: the great neglected tropical diseases",
+     "year": 2008,
+     "url": "https://doi.org/10.1172/jci34261"
+    },
+    {
+     "title": "Global numbers of infection and disease burden of soil transmitted helminth infections in 2010",
+     "year": 2014,
+     "url": "https://doi.org/10.1186/1756-3305-7-37"
+    }
+   ]
+  },
+  "clean-cooking": {
+   "plan": {
+    "makers": [
+     {
+      "name": "Biolite",
+      "role": "manufactures clean-fuel stoves",
+      "where": "factories in the US and China, shipped to Africa and Asia",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "TotalEnergies retail network",
+      "role": "sells and distributes clean fuel and stoves in shops and kiosks",
+      "where": "Africa and Asia",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "Local health extension workers",
+      "role": "provides education on clean fuel use and stove maintenance",
+      "where": "rural areas in Africa and Asia",
+      "status": "piloting",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "households",
+      "share": "100% of stove and fuel cost",
+      "mechanism": "cash purchase"
+     },
+     {
+      "payer": "carbon credit buyers",
+      "share": "50% of stove cost, as a subsidy",
+      "mechanism": "carbon credits for reduced emissions"
+     }
+    ],
+    "unit_cost": {
+     "usd": 50,
+     "per": "per stove",
+     "basis": "estimate: 30 USD stove + 20 USD distribution and marketing",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "Mandate the use of clean-fuel stoves in all households to reduce smoky cooking fuel emissions",
+      "authority": "United States Environmental Protection Agency (USA)",
+      "instrument": "Clean Air Act",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "Global Alliance for Clean Cookstoves",
+      "where": "30+ countries",
+      "what": "promotes adoption of clean cookstoves",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct market research on demand for clean-fuel stoves in target countries",
+      "owner": "Biolite market research team"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Pilot distribution of clean-fuel stoves through TotalEnergies retail network in 3 countries",
+      "owner": "TotalEnergies operations team"
+     },
+     {
+      "when": "months 18-36",
+      "action": "Scale up distribution to 10 countries, and evaluate impact on air quality and health outcomes",
+      "owner": "Global Alliance for Clean Cookstoves"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Global burden of childhood pneumonia and diarrhoea",
+     "year": 2013,
+     "url": "https://doi.org/10.1016/s0140-6736(13)60222-6"
+    },
+    {
+     "title": "An integrated risk function for estimating the global burden of disease attributable to ambient fine particulate matter exposure",
+     "year": 2014,
+     "url": "https://doi.org/10.1289/ehp.1307049"
+    },
+    {
+     "title": "Drivers of improved PM2.5 air quality in China from 2013 to 2017",
+     "year": 2019,
+     "url": "https://doi.org/10.1073/pnas.1907956116"
+    }
+   ]
   }
  },
  "solutions": [
