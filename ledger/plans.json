@@ -30,6 +30,11 @@
    "n": 1,
    "at": "2026-12-01T22:18:35.524Z",
    "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:teacher-training-programs-wb-se-pre-tcaq-fe-zs'"
+  },
+  "wb-se-pre-tcaq-zs": {
+   "n": 1,
+   "at": "2026-12-01T22:40:59.840Z",
+   "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:mentorship-initiatives-for-preprimary-teachers'"
   }
  },
  "declined": {},
@@ -154,7 +159,17 @@
    "id": "cytisine",
    "at": "2026-12-01T22:23:33.886Z",
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "latrine-subsidy",
+   "at": "2026-12-01T22:38:16.392Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "cash-birth-certificate",
+   "at": "2026-12-01T22:38:34.709Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-01T22:23:52.686Z"
+ "at": "2026-12-01T22:41:21.744Z"
 }

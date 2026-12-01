@@ -2035,6 +2035,199 @@
      "url": "https://doi.org/10.1146/annurev-med-111314-033712"
     }
    ]
+  },
+  "latrine-subsidy": {
+   "plan": {
+    "makers": [
+     {
+      "name": "Toto Ltd",
+      "role": "manufactures affordable hygienic latrines",
+      "where": "India and Vietnam factories, shipped to sub-Saharan Africa",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "UNICEF supply chain network",
+      "role": "procures and delivers latrines to local health centres",
+      "where": "sub-Saharan Africa",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "World Vision community development programme",
+      "role": "implements community mobilisation and latrine installation",
+      "where": "rural sub-Saharan Africa",
+      "status": "piloting",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "households",
+      "share": "20% of latrine cost",
+      "mechanism": "direct purchase"
+     },
+     {
+      "payer": "World Bank water and sanitation programme",
+      "share": "50% of latrine cost",
+      "mechanism": "output-based subsidy paid on verified installation"
+     },
+     {
+      "payer": "USAID water, sanitation and hygiene programme",
+      "share": "30% of latrine cost",
+      "mechanism": "grant funding for community mobilisation"
+     }
+    ],
+    "unit_cost": {
+     "usd": 120,
+     "per": "per hygienic latrine installed",
+     "basis": "estimate: 80 USD latrine + 20 USD installation + 20 USD community mobilisation",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "Increase tax exemption on imported sanitation hardware",
+      "authority": "the finance ministry, through the annual finance act, with the revenue authority",
+      "instrument": "finance act amendment",
+      "status": "needed"
+     },
+     {
+      "change": "Enforce mandatory latrine installation in all new housing developments",
+      "authority": "the ministry of housing and urban development",
+      "instrument": "national building code",
+      "status": "in force somewhere"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "WaterAid sanitation programme",
+      "where": "rural areas of sub-Saharan Africa and South Asia",
+      "what": "supports community-led total sanitation and latrine installation",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct a market study of affordable latrine options and manufacturers",
+      "owner": "World Bank water and sanitation programme"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Pilot subsidised latrine installation in 20 rural communities, with community mobilisation and monitoring",
+      "owner": "World Vision community development programme"
+     },
+     {
+      "when": "months 18-36",
+      "action": "Evaluate pilot outcomes and scale up to 100 communities, with phased introduction of output-based subsidy payments",
+      "owner": "independent evaluator"
+     }
+    ]
+   },
+   "plan_sources": []
+  },
+  "cash-birth-certificate": {
+   "plan": {
+    "makers": [
+     {
+      "name": "National printers and security paper companies",
+      "role": "prints and supplies secure birth certificates",
+      "where": "local factories",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "UNICEF",
+      "role": "distributes birth certificates to families",
+      "where": "rural and urban areas of developing countries",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "Social workers and community health workers",
+      "role": "provides registration and certificate services",
+      "where": "local communities",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "the government, through the child cash transfer programme",
+      "share": "full cost of certificate",
+      "mechanism": "conditional cash transfer"
+     },
+     {
+      "payer": "UNICEF and the World Bank",
+      "share": "partial cost of certificate and programme implementation",
+      "mechanism": "grant funding through their respective country offices"
+     }
+    ],
+    "unit_cost": {
+     "usd": 5,
+     "per": "per birth certificate issued",
+     "basis": "estimate: 2 USD printing + 3 USD distribution",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "Make birth registration a condition for child cash transfers",
+      "authority": "the ministry of social welfare, through the child cash transfer programme policy",
+      "instrument": "programme policy update",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "The Zimbabwe Harmonized Social Cash Transfer programme",
+      "where": "Zimbabwe",
+      "what": "conditional cash transfer with birth registration requirement",
+      "source": 3
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-3",
+      "action": "Update the Bolsa Familia programme policy to include birth registration as a requirement for eligibility",
+      "owner": "Brazilian Ministry of Social Development"
+     },
+     {
+      "when": "months 3-9",
+      "action": "Train social workers and community health workers from the National Health Service (SUS) on new policy and registration procedures",
+      "owner": "UNICEF Brazil"
+     },
+     {
+      "when": "months 9-18",
+      "action": "Implement and monitor new policy, with evaluation of registration rates and programme impact, in collaboration with the Brazilian Institute of Geography and Statistics (IBGE)",
+      "owner": "Brazilian Ministry of Social Development and UNICEF Brazil"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Global, regional, and national life expectancy, all-cause mortality, and cause-specific mortality for 249 causes of death, 1980-2015: a systematic analysis for the Global Burden of Disease Study 2015",
+     "year": 2016,
+     "url": "https://doi.org/10.1016/s0140-6736(16)31012-1"
+    },
+    {
+     "title": "Heart Disease and Stroke Statistics-2021 Update: A Report From the American Heart Association",
+     "year": 2021,
+     "url": "https://doi.org/10.1161/cir.0000000000000950"
+    },
+    {
+     "title": "Heart Disease and Stroke Statistics-2023 Update: A Report From the American Heart Association",
+     "year": 2023,
+     "url": "https://doi.org/10.1161/cir.0000000000001123"
+    }
+   ]
   }
  },
  "solutions": [
