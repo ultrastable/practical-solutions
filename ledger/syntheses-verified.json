@@ -1,6 +1,6 @@
 {
  "schema": "ps-syntheses-verified/1",
- "at": "2026-12-01T21:57:04.916Z",
+ "at": "2026-12-01T22:53:41.005Z",
  "entries": {
   "barbershop-hearts": {
    "status": "verified",
@@ -125,7 +125,7 @@
     }
    ],
    "novelty_error": null,
-   "checked_at": "2026-12-01T21:55:33.803Z"
+   "checked_at": "2026-12-01T22:53:13.806Z"
   },
   "expectation-framing-hearts": {
    "status": "verified",
@@ -250,7 +250,7 @@
     }
    ],
    "novelty_error": null,
-   "checked_at": "2026-12-01T21:56:00.187Z"
+   "checked_at": "2026-12-01T22:53:28.425Z"
   },
   "elder-teaching-at-the-right-level": {
    "status": "verified",
@@ -378,7 +378,7 @@
     }
    ],
    "novelty_error": null,
-   "checked_at": "2026-12-01T21:56:24.385Z"
+   "checked_at": "2026-12-01T22:53:32.325Z"
   },
   "kmc-ors-zinc": {
    "status": "failed",
@@ -401,7 +401,11 @@
     },
     "5": {
      "found": false,
-     "reason": "no Crossref title match"
+     "doi": "10.83842/kangaroomotcar",
+     "title": "Kangaroo Mother Care",
+     "year": null,
+     "similarity": 0.33,
+     "reason": "year null is not 2019"
     }
    },
    "novelty": [
@@ -444,7 +448,7 @@
     }
    ],
    "novelty_error": null,
-   "checked_at": "2026-12-01T21:56:40.197Z"
+   "checked_at": "2026-12-01T22:53:36.768Z"
   },
   "itn-tarl": {
    "status": "failed",
@@ -514,7 +518,7 @@
     }
    ],
    "novelty_error": null,
-   "checked_at": "2026-12-01T21:57:04.916Z"
+   "checked_at": "2026-12-01T22:53:41.005Z"
   }
  },
  "errors": []
