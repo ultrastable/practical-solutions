@@ -1,57 +1,6 @@
 {
  "schema": "ps-plans-ledger/1",
- "failed": {
-  "kmc": {
-   "n": 1,
-   "at": "2026-12-01T18:07:45.435Z",
-   "why": "backfill refused: service: \"Local health facilities\" is a category, not a named actor"
-  },
-  "ors-zinc": {
-   "n": 1,
-   "at": "2026-12-01T18:08:49.845Z",
-   "why": "backfill refused: each payer needs a named payer, a share and a mechanism"
-  },
-  "chlorine": {
-   "n": 1,
-   "at": "2026-12-01T18:09:16.911Z",
-   "why": "backfill refused: no model route answered"
-  },
-  "itn": {
-   "n": 1,
-   "at": "2026-12-01T18:10:06.639Z",
-   "why": "backfill refused: unit_cost needs usd > 0, what it is per, and a basis"
-  },
-  "vita": {
-   "n": 1,
-   "at": "2026-12-01T18:12:37.281Z",
-   "why": "backfill refused: unit_cost needs usd > 0, what it is per, and a basis"
-  },
-  "cash": {
-   "n": 1,
-   "at": "2026-12-01T18:13:55.241Z",
-   "why": "backfill refused: unit_cost needs usd > 0, what it is per, and a basis"
-  },
-  "friendship-bench": {
-   "n": 1,
-   "at": "2026-12-01T18:20:13.239Z",
-   "why": "backfill refused: each law_policy entry needs a change, a named authority, an instrument and a status of needed / in force somewhere / none needed"
-  },
-  "wb-se-sec-tcaq-up-fe-zs": {
-   "n": 1,
-   "at": "2026-12-01T18:24:43.232Z",
-   "why": "each payer needs a named payer, a share and a mechanism"
-  },
-  "wb-en-ghg-ch4-zg-ar5": {
-   "n": 1,
-   "at": "2026-12-01T18:26:20.571Z",
-   "why": "the answer was not JSON"
-  },
-  "who-finprotection-imp-np-rel-level-million": {
-   "n": 1,
-   "at": "2026-12-01T18:27:14.415Z",
-   "why": "evidence names a source that was not given"
-  }
- },
+ "failed": {},
  "declined": {},
  "added": [],
  "backfilled": [

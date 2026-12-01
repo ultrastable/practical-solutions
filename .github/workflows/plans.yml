@@ -7,6 +7,7 @@
 name: plans
 on:
   schedule: [{ cron: '17 * * * *' }]
+  workflow_run: { workflows: [deploy-tenant], types: [completed] }   # second route: GitHub's scheduler did not start this workflow once in its first 2.5 hours; a finished deploy (the loop's own, or any other) starts the next pass
   workflow_dispatch: { inputs: { max: { description: 'plans this run (default 3)', required: false }, problem: { description: 'one problem id to work on', required: false } } }
 concurrency: { group: plans, cancel-in-progress: false }
 permissions: { contents: write, models: read, id-token: write, actions: write }
@@ -14,7 +15,7 @@ jobs:
   plans:
     if: ${{ vars.HALT != '1' }}  # HALT-1: the repository variable HALT=1 stops every job
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     env:
       GITHUB_TOKEN: ${{ github.token }}
       GH_TOKEN: ${{ github.token }}
@@ -26,7 +27,7 @@ jobs:
         with: { node-version: 22 }
       - name: write plans (drafts that fail the gate are recorded with their reason and retried after a cool-down)
         run: |
-          args="--max ${{ inputs.max || 3 }} --seconds 420"
+          args="--max ${{ inputs.max || 3 }} --seconds 600"
           [ -n "${{ inputs.problem }}" ] && args="$args --problem ${{ inputs.problem }}"
           node --no-warnings tools/growplan.mjs $args | tee plans.out
       - name: commit

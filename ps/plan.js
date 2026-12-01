@@ -134,3 +134,52 @@ export function order(entries, { failed = {}, solved = new Set(), now = Date.now
   for (let i = 0; lists.some(l => l[i]); i++) for (const l of lists) if (l[i]) out.push(l[i]);
   return out;
 }
+
+// ---- repair: a weak model rarely gets the whole object right at once, so a refused draft is mended one section at a time. The gate above stays the judge:
+// a repaired section is merged into the draft and the whole draft is checked again. Nothing is accepted that the gate would refuse.
+const ACTOR = '[{"name":"a real, named organisation or programme (never a category such as health workers or local clinics)","role":"what it does in this plan","where":"country or region","status":"scaled|piloting|proposed","basis":"knowledge"}]';
+export const SHAPES = {
+  'plan.makers': ACTOR, 'plan.distributors': ACTOR, 'plan.service': ACTOR,
+  'plan.payers': '[{"payer":"a named organisation or fund","share":"which part of the cost","mechanism":"how the money moves, in a sentence"}]',
+  'plan.unit_cost': '{"usd":12.5,"per":"per person reached, saying what is included","basis":"estimate: 10 USD first item + 2.5 USD second item","year":2024}',
+  'plan.law_policy': '[{"change":"what must change, in a sentence","authority":"the named office that changes it, with its country","instrument":"act, regulation, budget line or guideline","status":"needed|in force somewhere|none needed"}]',
+  'plan.already_doing': '[{"name":"a real named programme or organisation","where":"country or region","what":"what it does, in a sentence","source":null}]',
+  'plan.steps': '[{"when":"months 0-3","action":"a concrete action, in a sentence","owner":"a named organisation"},{"when":"months 3-9","action":"...","owner":"..."},{"when":"months 9-18","action":"...","owner":"..."}]',
+  id: '"a-short-kebab-case-slug"', design: '"review|trial|observational|guidance"', verdict: '"works|mixed|limited"',
+};
+for (const k of ['title', 'claim', 'works_where', 'first_test', 'limits', 'delivery_channel']) SHAPES[k] = '"one plain sentence of at least twelve characters"';
+// Which part of the draft a refusal is about; null means the whole draft.
+export function sectionOf(why) {
+  const w = String(why);
+  let m = /^(makers|distributors|service):/.exec(w) || /plan\.(makers|distributors|service|payers|law_policy|already_doing|steps)\b/.exec(w); if (m) return 'plan.' + m[1];
+  if (/payer/.test(w)) return 'plan.payers'; if (/unit[_ ]cost/.test(w)) return 'plan.unit_cost'; if (/law_policy/.test(w)) return 'plan.law_policy'; if (/already_doing/.test(w)) return 'plan.already_doing'; if (/\bsteps?\b/.test(w)) return 'plan.steps';
+  m = /^field (\w+)/.exec(w); if (m && SHAPES[m[1]]) return m[1];
+  if (/^id /.test(w)) return 'id'; if (/^design/.test(w)) return 'design';
+  return null;
+}
+export function buildRepairPrompt(problem, candidate, section, current, why) {
+  return `One part of an implementation plan was rejected. Problem: "${problem.title}". Intervention: "${candidate.intervention}". Part: ${section}.
+Rejected because: ${why}.
+What you wrote: ${JSON.stringify(current ?? null).slice(0, 1500)}
+Write that part again, corrected. Name real organisations, programmes or offices from your own knowledge. Answer with JSON only, exactly in this shape and nothing else:
+${SHAPES[section]}`;
+}
+export const parseJson = text => { const t = String(text).replace(/```(?:json)?/g, '').trim(); for (const re of [/^[\s\S]*$/, /\{[\s\S]*\}/, /\[[\s\S]*\]/, /"[^"]*"/]) { const m = re.exec(t); if (m) { try { return JSON.parse(m[0]); } catch { /* next */ } } } return undefined; };
+// Merge a repaired part. A model often wraps the part in an object keyed by its name; unwrap that.
+export function applyRepair(draft, section, value) {
+  const key = section.replace('plan.', ''); let v = value;
+  if (v && typeof v === 'object' && !Array.isArray(v) && key in v && key !== 'unit_cost') v = v[key];
+  if (v && typeof v === 'object' && !Array.isArray(v) && key === 'unit_cost' && v.unit_cost) v = v.unit_cost;
+  if (v === undefined) return false;
+  if (section.startsWith('plan.')) { draft.plan = draft.plan && typeof draft.plan === 'object' ? draft.plan : {}; draft.plan[key] = v; } else draft[key] = v;
+  return true;
+}
+// Evidence is mended in code, never by asking again: a finding whose figures are not in its abstract is dropped; if none is left, the first sentence of the
+// first abstract is quoted as it stands.
+export function mendEvidence(draft, hits) {
+  const ok = (Array.isArray(draft.evidence) ? draft.evidence : []).filter(e => e && hits[Number(e.source)] && typeof e.finding === 'string' && e.finding.trim().length >= 12 && nums(e.finding).every(n => nums(hits[Number(e.source)].abstract).includes(n)));
+  draft.evidence = ok.length ? ok : hits.length ? [{ source: 0, finding: (/^.{40,400}?[.!?](?=\s|$)/.exec(hits[0].abstract) || [hits[0].abstract.slice(0, 300)])[0] }] : [];
+  for (const a of (draft.plan && Array.isArray(draft.plan.already_doing) ? draft.plan.already_doing : [])) if (a && a.source != null && !hits[Number(a.source)]) a.source = null;
+  for (const k of ['makers', 'distributors', 'service']) for (const a of (draft.plan && Array.isArray(draft.plan[k]) ? draft.plan[k] : [])) if (a && a.basis !== 'knowledge' && !(Number.isInteger(a.basis) && hits[a.basis])) a.basis = 'knowledge';
+  return draft;
+}
