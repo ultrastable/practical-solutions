@@ -10,6 +10,11 @@
    "n": 1,
    "at": "2026-12-01T21:27:42.801Z",
    "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:teacher-training-programs'"
+  },
+  "wb-en-ghg-ch4-zg-ar5": {
+   "n": 1,
+   "at": "2026-12-01T22:02:39.334Z",
+   "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:unfccc-rice-cultivation-management'"
   }
  },
  "declined": {},
@@ -61,7 +66,17 @@
    "id": "itn",
    "at": "2026-12-01T21:29:33.965Z",
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "vita",
+   "at": "2026-12-01T22:00:28.029Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "cash",
+   "at": "2026-12-01T22:00:51.485Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-01T21:30:11.548Z"
+ "at": "2026-12-01T22:02:56.480Z"
 }

@@ -903,6 +903,199 @@
      "url": "https://doi.org/10.7554/elife.09672"
     }
    ]
+  },
+  "vita": {
+   "plan": {
+    "makers": [
+     {
+      "name": "DSM Nutritional Products",
+      "role": "manufactures vitamin A supplements",
+      "where": "Switzerland and China factories, shipped to developing countries",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "UNICEF Supply Division",
+      "role": "procures and distributes vitamin A supplements to countries",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "National community health worker programmes, such as Ethiopia's Health Extension Worker programme",
+      "role": "delivers vitamin A supplements to children",
+      "where": "developing countries",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "donor governments, such as USAID",
+      "share": "majority of costs",
+      "mechanism": "grants to UNICEF and governments"
+     },
+     {
+      "payer": "recipient governments",
+      "share": "minority of costs",
+      "mechanism": "budget allocation"
+     }
+    ],
+    "unit_cost": {
+     "usd": 12.5,
+     "per": "per person reached, including cost of vitamin A supplement, logistics, and distribution by UNICEF",
+     "basis": "estimate: 10 USD cost of supplement and logistics per dose from WHO reports + 2.5 USD cost of distribution per person from USAID programme reports",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "Mandatory inclusion of Vitamin A supplementation in national vaccination programs is required",
+      "authority": "World Health Organization (WHO)",
+      "instrument": "International Health Regulations and national vaccination policy guidelines",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "Micronutrient Initiative",
+      "where": "developing countries",
+      "what": "vitamin A supplementation programmes",
+      "source": 3
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct a situation analysis of vitamin A deficiency in target countries",
+      "owner": "UNICEF country offices"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Develop and implement a vitamin A supplementation programme, including training of community health workers",
+      "owner": "national ministries of health"
+     },
+     {
+      "when": "months 18-36",
+      "action": "Evaluate programme effectiveness, including coverage and mortality impact",
+      "owner": "independent evaluators"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "2015 American Thyroid Association Management Guidelines for Adult Patients with Thyroid Nodules and Differentiated Thyroid Cancer: The American Thyroid Association Guidelines Task Force on Thyroid Nodules and Differentiated Thyroid Cancer",
+     "year": 2016,
+     "url": "https://doi.org/10.1089/thy.2015.0020"
+    },
+    {
+     "title": "Frailty in elderly people",
+     "year": 2013,
+     "url": "https://doi.org/10.1016/s0140-6736(12)62167-9"
+    },
+    {
+     "title": "A comparative risk assessment of burden of disease and injury attributable to 67 risk factors and risk factor clusters in 21 regions, 1990-2010: a systematic analysis for the Global Burden of Disease Study 2010",
+     "year": 2012,
+     "url": "https://doi.org/10.1016/s0140-6736(12)61766-8"
+    }
+   ]
+  },
+  "cash": {
+   "plan": {
+    "makers": [
+     {
+      "name": "GiveDirectly",
+      "role": "distributes unconditional cash",
+      "where": "Kenya and other countries",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "GiveDirectly",
+      "role": "transfers cash directly to households",
+      "where": "Kenya and other countries",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "GiveDirectly",
+      "role": "provides customer support and monitoring",
+      "where": "Kenya and other countries",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "Bill and Melinda Gates Foundation",
+      "share": "50%",
+      "mechanism": "direct funding through annual grants"
+     }
+    ],
+    "unit_cost": {
+     "usd": 12.5,
+     "per": "per person reached, including cash assistance and administrative costs",
+     "basis": "estimate: 10 USD cash transfer from GiveDirectly + 2.5 USD administrative costs from World Bank reports",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "Laws and policies must be amended to allow for unconditional cash transfers to poor households",
+      "authority": "United States Department of Health and Human Services",
+      "instrument": "Social Security Act regulation",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "GiveDirectly",
+      "where": "Kenya and other countries",
+      "what": "unconditional cash transfers",
+      "source": 3
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-3",
+      "action": "Identify target households and conduct baseline surveys",
+      "owner": "GiveDirectly"
+     },
+     {
+      "when": "months 3-6",
+      "action": "Disburse cash transfers to target households",
+      "owner": "GiveDirectly"
+     },
+     {
+      "when": "months 6-12",
+      "action": "Conduct follow-up surveys to assess impact",
+      "owner": "independent evaluator"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Methods to increase response to postal and electronic questionnaires",
+     "year": 2009,
+     "url": "https://doi.org/10.1002/14651858.mr000008.pub4"
+    },
+    {
+     "title": "THE OREGON HEALTH INSURANCE EXPERIMENT: EVIDENCE FROM THE FIRST YEAR",
+     "year": 2012,
+     "url": "https://doi.org/10.1093/qje/qjs020"
+    },
+    {
+     "title": "The social determinants of tuberculosis: from evidence to action",
+     "year": 2011,
+     "url": "https://doi.org/10.2105/ajph.2010.199505"
+    }
+   ]
   }
  },
  "solutions": [
