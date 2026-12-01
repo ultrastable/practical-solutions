@@ -1,12 +1,12 @@
 # SPDX-License-Identifier: LicenseRef-Ultrastable-USL-1.0
 # Copyright (c) 2026 Rowan Brad Quni-Gudzinas. Non-commercial use free; commercial use requires a license. See LICENSE.
 # budget: public repository, unmetered; at most 10 minutes a run.
-# trigger: every 3 hours, and by dispatch. Each run writes up to 3 implementation plans: first for entries that have none, then for problems that have no solution (worsening first, one domain at a time).
+# trigger: hourly, and by dispatch. Each run writes up to 3 implementation plans: first for entries that have none, then for problems that have no solution (worsening first, one domain at a time).
 # free-alternative: none needed; models run on GitHub Models with the run's own GITHUB_TOKEN, then Workers AI behind the tenant model Worker with the run's OIDC token.
 # PLAN-1: tools/growplan.mjs drafts, ps/plan.js gates (named actors for supply, distribution and service; who pays and the unit cost; the law to change and who changes it; who already does it; dated steps), npm test runs, then data/plans.json is pushed and deploy-tenant ships it.
 name: plans
 on:
-  schedule: [{ cron: '17 */3 * * *' }]
+  schedule: [{ cron: '17 * * * *' }]
   workflow_dispatch: { inputs: { max: { description: 'plans this run (default 3)', required: false }, problem: { description: 'one problem id to work on', required: false } } }
 concurrency: { group: plans, cancel-in-progress: false }
 permissions: { contents: write, models: read, id-token: write }
