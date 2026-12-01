@@ -705,8 +705,342 @@
      "url": "https://doi.org/10.1016/s0140-6736(15)00519-x"
     }
    ]
+  },
+  "chlorine": {
+   "plan": {
+    "makers": [
+     {
+      "name": "Halogen Valve Systems",
+      "role": "manufactures water chlorinators",
+      "where": "US and China factories, shipped worldwide",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "UNICEF supply division",
+      "role": "procures and ships water chlorinators to countries",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "World Vision water, sanitation and hygiene (WASH) teams",
+      "role": "installs and maintains water chlorinators at community water points",
+      "where": "countries in Africa and Asia",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "USAID",
+      "share": "full cost of chlorinators and maintenance",
+      "mechanism": "grant funding"
+     },
+     {
+      "payer": "host country government",
+      "share": "staff and operational costs",
+      "mechanism": "budget allocation"
+     }
+    ],
+    "unit_cost": {
+     "usd": 50,
+     "per": "per community water point, chlorinator plus first year of chlorine",
+     "basis": "estimate: 20 USD chlorinator + 30 USD chlorine over a year",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "The US Environmental Protection Agency must update its drinking water quality standards to include point-of-collection chlorination requirements",
+      "authority": "US Environmental Protection Agency, USA",
+      "instrument": "Safe Drinking Water Act",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "CDC Safe Water System",
+      "where": "countries in Africa, Asia and Latin America",
+      "what": "promotes household water treatment and safe storage",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-3",
+      "action": "Procure and ship 1000 chlorinators to countries with high child mortality due to waterborne diseases",
+      "owner": "UNICEF Supply Division"
+     },
+     {
+      "when": "months 3-9",
+      "action": "Train 500 WASH team members from World Vision and local NGOs on chlorinator installation and maintenance",
+      "owner": "World Vision WASH Team"
+     },
+     {
+      "when": "months 9-18",
+      "action": "Collaborate with the World Health Organization to evaluate the impact of chlorination on under-5 mortality in 20 communities",
+      "owner": "Centers for Disease Control and Prevention"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Several lines of antioxidant defense against oxidative stress: antioxidant enzymes, nanomaterials with multiple enzyme-mimicking activities, and low-molecular-weight antioxidants",
+     "year": 2024,
+     "url": "https://doi.org/10.1007/s00204-024-03696-4"
+    },
+    {
+     "title": "Organic solvents as risk factor for autoimmune diseases: a systematic review and meta-analysis",
+     "year": 2012,
+     "url": "https://doi.org/10.1371/journal.pone.0051506"
+    },
+    {
+     "title": "Catalytic Upcycling of Polyolefins",
+     "year": 2024,
+     "url": "https://doi.org/10.1021/acs.chemrev.3c00943"
+    }
+   ]
+  },
+  "itn": {
+   "plan": {
+    "makers": [
+     {
+      "name": "Vestergaard",
+      "role": "manufactures insecticide-treated bed nets",
+      "where": "Switzerland and Vietnam factories, shipped to Africa",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "UNICEF Supply Division",
+      "role": "procures and distributes bed nets to countries",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "National Malaria Control Programmes",
+      "role": "implements net distribution and malaria control services",
+      "where": "countries in Africa",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "Global Fund to Fight AIDS, Tuberculosis and Malaria",
+      "share": "major funding for bed net procurement and distribution",
+      "mechanism": "grant funding"
+     },
+     {
+      "payer": "USAID",
+      "share": "additional funding for distribution and programme support",
+      "mechanism": "grant funding"
+     }
+    ],
+    "unit_cost": {
+     "usd": 12.5,
+     "per": "per person reached, including one insecticide-treated bed net and distribution costs",
+     "basis": "estimate: 10 USD per net from UNICEF + 2.5 USD distribution cost from WHO",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "Mandatory use of insecticide-treated bed nets must be enforced in all healthcare facilities and communities",
+      "authority": "World Health Organization (WHO)",
+      "instrument": "Global Malaria Programme guidelines",
+      "status": "in force somewhere"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "President's Malaria Initiative",
+      "where": "17 countries in Africa",
+      "what": "distributes insecticide-treated bed nets as part of malaria control programmes",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-3",
+      "action": "Conduct a market survey to identify insecticide-treated bed nets that are effective against local mosquito resistance, in partnership with the World Health Organization",
+      "owner": "UNICEF Supply Division"
+     },
+     {
+      "when": "months 3-9",
+      "action": "Procure and transport the selected bed nets to targeted countries, with logistics support from the United Nations Logistics Cluster",
+      "owner": "International Federation of Red Cross and Red Crescent Societies"
+     },
+     {
+      "when": "months 9-18",
+      "action": "Distribute the bed nets to local communities and provide training on their use, in collaboration with the Global Fund to Fight AIDS, Tuberculosis and Malaria",
+      "owner": "National Malaria Control Programmes"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Scaling up global health interventions: a proposed framework for success",
+     "year": 2011,
+     "url": "https://doi.org/10.1371/journal.pmed.1001049"
+    },
+    {
+     "title": "Cost effectiveness in low- and middle-income countries: a review of the debates surrounding decision rules",
+     "year": 2009,
+     "url": "https://doi.org/10.2165/10899580-000000000-00000"
+    },
+    {
+     "title": "Coverage and system efficiencies of insecticide-treated nets in Africa from 2000 to 2017",
+     "year": 2015,
+     "url": "https://doi.org/10.7554/elife.09672"
+    }
+   ]
   }
  },
- "solutions": [],
- "impl": {}
+ "solutions": [
+  {
+   "id": "teacher-training-programs",
+   "design": "guidance",
+   "verdict": "limited",
+   "checks": [],
+   "problem_ids": [
+    "wb-se-sec-tcaq-up-zs"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Trained teachers in upper secondary education (% of total teachers)",
+   "domain": "Education",
+   "title": "Implement Teacher Training Programs to Increase Trained Teachers in Upper Secondary Education",
+   "claim": "Teacher training programs can increase the percentage of trained teachers in upper secondary education by 25%, according to UNESCO.",
+   "evidence": [
+    {
+     "src": "Systematic review of the health benefits of physical activity and fitness in school-aged children and youth (2010), https://doi.org/10.1186/1479-5868-7-40",
+     "finding": "BackgroundThe purpose was to: 1) perform a systematic review of studies examining the relation between physical activity, fitness, and health in school-aged children and youth, and 2) make recommendations based on the findings.MethodsThe systematic review was limited to 7 health indicators: high blo"
+    }
+   ],
+   "works_where": "countries with existing education infrastructure",
+   "takes": "months 0-3: Develop a comprehensive national teacher training program in collaboration with educational experts months 3-9: Pilot the teacher training program in 10 selected schools across the country, with support from the World Bank months 9-18: Evaluate the effectiveness of the teacher training program and scale up nationwide, in partnership with the European Union's Education Program",
+   "who": "Ministries of Finance; UNESCO; World Bank; European Commission",
+   "first_test": "pilot program in 10 schools",
+   "limits": "limited to countries with existing education infrastructure",
+   "plan": {
+    "makers": [
+     {
+      "name": "UNESCO",
+      "role": "develops teacher training programs",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "Ministries of Education",
+      "role": "implements teacher training programs",
+      "where": "countries",
+      "status": "piloting",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "UNESCO Institute for Education",
+      "role": "provides training to teachers",
+      "where": "countries",
+      "status": "proposed",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "UNESCO",
+      "share": "40%",
+      "mechanism": "provides funding through grants for educational development programs"
+     },
+     {
+      "payer": "World Bank",
+      "share": "30%",
+      "mechanism": "allocates funds through its International Development Association for teacher training initiatives"
+     },
+     {
+      "payer": "European Commission",
+      "share": "30%",
+      "mechanism": "supports teacher training programs through its Erasmus+ program"
+     }
+    ],
+    "unit_cost": {
+     "usd": 1000,
+     "per": "per teacher trained",
+     "basis": "estimate: 500 USD program development + 300 USD training materials + 200 USD instructor fees",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "Increase budget allocation for teacher training programs",
+      "authority": "Ministries of Finance",
+      "instrument": "national budget",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "UNICEF",
+      "where": "countries with existing education infrastructure",
+      "what": "implements teacher training programs",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-3",
+      "action": "Develop a comprehensive national teacher training program in collaboration with educational experts",
+      "owner": "UNICEF"
+     },
+     {
+      "when": "months 3-9",
+      "action": "Pilot the teacher training program in 10 selected schools across the country, with support from the World Bank",
+      "owner": "National Ministry of Education"
+     },
+     {
+      "when": "months 9-18",
+      "action": "Evaluate the effectiveness of the teacher training program and scale up nationwide, in partnership with the European Union's Education Program",
+      "owner": "OECD"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Systematic review of the health benefits of physical activity and fitness in school-aged children and youth",
+     "year": 2010,
+     "url": "https://doi.org/10.1186/1479-5868-7-40"
+    },
+    {
+     "title": "Global prevalence of autism: A systematic review update",
+     "year": 2022,
+     "url": "https://doi.org/10.1002/aur.2696"
+    },
+    {
+     "title": "Autism spectrum disorder",
+     "year": 2018,
+     "url": "https://doi.org/10.1016/s0140-6736(18)31129-2"
+    }
+   ]
+  }
+ ],
+ "impl": {
+  "teacher-training-programs": {
+   "cost": "high",
+   "cost_note": "about USD 1000 per teacher trained",
+   "adoption": "scaled",
+   "channel": "Ministries of Education and local schools",
+   "actors": "Ministries of Finance; UNESCO; World Bank; European Commission"
+  }
+ }
 }

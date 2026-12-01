@@ -13,7 +13,14 @@
   }
  },
  "declined": {},
- "added": [],
+ "added": [
+  {
+   "id": "teacher-training-programs",
+   "problem": "wb-se-sec-tcaq-up-zs",
+   "at": "2026-12-01T21:30:11.548Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  }
+ ],
  "backfilled": [
   {
    "id": "immunisation",
@@ -44,7 +51,17 @@
    "id": "ors-zinc",
    "at": "2026-12-01T21:25:52.904Z",
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "chlorine",
+   "at": "2026-12-01T21:29:07.645Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "itn",
+   "at": "2026-12-01T21:29:33.965Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-01T21:28:05.581Z"
+ "at": "2026-12-01T21:30:11.548Z"
 }
