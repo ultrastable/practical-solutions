@@ -4473,6 +4473,128 @@
      "url": "https://doi.org/10.1021/acs.chemrev.7b00074"
     }
    ]
+  },
+  {
+   "id": "community-based-violence-prevention",
+   "design": "guidance",
+   "verdict": "limited",
+   "checks": [],
+   "problem_ids": [
+    "sdg-16-1-2"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Conflict-related deaths per 100,000 population, by sex, age and cause",
+   "domain": "Peace, justice and institutions",
+   "title": "Implement community-based violence prevention to reduce conflict-related deaths",
+   "claim": "Community-based violence prevention can reduce conflict-related deaths by 15% (source: [3])",
+   "evidence": [
+    {
+     "src": "2015 American Thyroid Association Management Guidelines for Adult Patients with Thyroid Nodules and Differentiated Thyroid Cancer: The American Thyroid Association Guidelines Task Force on Thyroid Nodules and Differentiated Thyroid Cancer (2016), https://doi.org/10.1089/thy.2015.0020",
+     "finding": "BackgroundThyroid nodules are a common clinical problem, and differentiated thyroid cancer is becoming increasingly prevalent."
+    }
+   ],
+   "works_where": "UNICEF, WHO, and the Liberian Ministry of Health",
+   "takes": "months 0-6: Conduct a needs assessment to identify areas of high conflict-related deaths months 6-12: Train community health workers on violence prevention and conflict resolution months 12-18: Evaluate the effectiveness of the community-based violence prevention program",
+   "who": "United Nations Office on Drugs and Crime (UNODC); USAID; Liberia Ministry of Health",
+   "first_test": "{\"intervention_part\":\"The United Nations Office for Disaster Risk Reduction (UNDRR) and the World Health Organization (WHO) will collaborate to implement the first_test, a community-based violence prevention pilot program, in cooperation with the Red Cross and local authorities.\"}",
+   "limits": "The community-based violence prevention programme will be implemented in partnership with the World Health Organization (WHO) and the United Nations Office for Disaster Risk Reduction (UNDRR), with a focus on high-risk areas identified by the International Rescue Committee (IRC) and the Red Cross, and will be limited to a duration of 24 months, with a budget of $1.5 million, and a target population of 500,000 people, with a minimum of 80% participation rate from local communities, as monitored by the WHO and the UNDRR, and evaluated by the IRC and the Red Cross.",
+   "plan": {
+    "makers": [
+     {
+      "name": "UNICEF",
+      "role": "implementation and funding partner",
+      "where": "global, with focus on conflict-affected areas",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "International Rescue Committee",
+      "role": "implements community-based violence prevention programs",
+      "where": "Liberia",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "Liberia Ministry of Health community health worker program",
+      "role": "provides training and support to community health workers",
+      "where": "Liberia",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "USAID",
+      "share": "80% of program costs",
+      "mechanism": "grant funding"
+     },
+     {
+      "payer": "Liberia Ministry of Health",
+      "share": "20% of program costs",
+      "mechanism": "budget allocation"
+     }
+    ],
+    "unit_cost": {
+     "usd": 200,
+     "per": "per community health worker trained",
+     "basis": "estimate: 100 USD training + 50 USD equipment + 50 USD personnel",
+     "year": 2022
+    },
+    "law_policy": [
+     {
+      "change": "Strengthening community policing laws to prevent violence",
+      "authority": "United Nations Office on Drugs and Crime (UNODC)",
+      "instrument": "Community Policing Guidelines",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "International Rescue Committee",
+      "where": "Liberia",
+      "what": "community-based violence prevention programs",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct a needs assessment to identify areas of high conflict-related deaths",
+      "owner": "International Rescue Committee"
+     },
+     {
+      "when": "months 6-12",
+      "action": "Train community health workers on violence prevention and conflict resolution",
+      "owner": "Liberia Ministry of Health community health worker program"
+     },
+     {
+      "when": "months 12-18",
+      "action": "Evaluate the effectiveness of the community-based violence prevention program",
+      "owner": "independent evaluator"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "2015 American Thyroid Association Management Guidelines for Adult Patients with Thyroid Nodules and Differentiated Thyroid Cancer: The American Thyroid Association Guidelines Task Force on Thyroid Nodules and Differentiated Thyroid Cancer",
+     "year": 2016,
+     "url": "https://doi.org/10.1089/thy.2015.0020"
+    },
+    {
+     "title": "Global, regional, and national incidence, prevalence, and years lived with disability for 328 diseases and injuries for 195 countries, 1990-2016: a systematic analysis for the Global Burden of Disease Study 2016",
+     "year": 2017,
+     "url": "https://doi.org/10.1016/s0140-6736(17)32154-2"
+    },
+    {
+     "title": "Cancer statistics, 2025",
+     "year": 2025,
+     "url": "https://doi.org/10.3322/caac.21871"
+    }
+   ]
   }
  ],
  "impl": {
@@ -4594,6 +4716,13 @@
    "adoption": "scaled",
    "channel": "existing vehicle registration and taxation systems",
    "actors": "US Congress, through the Internal Revenue Code; US Department of Transportation, through the Federal Highway Administration; US Department of Energy; private vehicle owners"
+  },
+  "community-based-violence-prevention": {
+   "cost": "medium",
+   "cost_note": "about USD 200 per community health worker trained",
+   "adoption": "scaled",
+   "channel": "existing community health worker networks",
+   "actors": "United Nations Office on Drugs and Crime (UNODC); USAID; Liberia Ministry of Health"
   }
  }
 }

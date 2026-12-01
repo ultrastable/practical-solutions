@@ -100,6 +100,16 @@
    "n": 1,
    "at": "2026-12-01T23:19:04.719Z",
    "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:teacher-training-programs-wb-se-sec-tcaq-lo-fe-z'"
+  },
+  "wb-sp-dyn-conu-zs": {
+   "n": 1,
+   "at": "2026-12-01T23:21:32.378Z",
+   "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:community-based-family-planning'"
+  },
+  "wb-en-ghg-co2-ip-mt-ce-ar5": {
+   "n": 1,
+   "at": "2026-12-01T23:22:00.011Z",
+   "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:carbon-capture-and-storage-wb-en-ghg-co2-ip-mt-c'"
   }
  },
  "declined": {},
@@ -204,6 +214,12 @@
    "id": "electric-vehicle-incentives",
    "problem": "wb-en-ghg-n2o-tr-mt-ce-ar5",
    "at": "2026-12-01T23:17:11.339Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "community-based-violence-prevention",
+   "problem": "sdg-16-1-2",
+   "at": "2026-12-01T23:20:49.182Z",
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
@@ -319,5 +335,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-01T23:19:28.231Z"
+ "at": "2026-12-01T23:22:45.191Z"
 }
