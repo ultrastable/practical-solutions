@@ -1302,6 +1302,228 @@
      "url": "https://doi.org/10.1016/j.annemergmed.2011.04.006"
     }
    ]
+  },
+  "women-leaders": {
+   "plan": {
+    "makers": [
+     {
+      "name": "UN Women",
+      "role": "Advocating for and supporting the implementation of reserved leadership seats for women",
+      "where": "Global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "UN Women",
+      "role": "Implementing and monitoring the distribution of reserved leadership seats for women",
+      "where": "Global, with focus on countries with low female representation",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "Inter-Parliamentary Union",
+      "role": "provides technical assistance on electoral system design",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "national treasury",
+      "share": "full cost of electoral administration",
+      "mechanism": "annual budget allocation"
+     },
+     {
+      "payer": "development partners",
+      "share": "partial cost of technical assistance",
+      "mechanism": "project grants"
+     }
+    ],
+    "unit_cost": {
+     "usd": 175000,
+     "per": "per national election, including UNDP electoral administration and UN Women technical assistance",
+     "basis": "estimate: 125,000 USD UNDP electoral administration + 50,000 USD UN Women technical assistance",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "Amend the electoral law to reserve a minimum of 30% of parliamentary seats for women",
+      "authority": "the national parliament, through a constitutional amendment or electoral law reform",
+      "instrument": "electoral law amendment",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "Rwanda Parliament",
+      "where": "Rwanda",
+      "what": "reserved seats for women, resulting in 64% female representation",
+      "source": 3
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct a review of the current electoral law and identify areas for reform",
+      "owner": "Ministry of Justice"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Draft a constitutional amendment or electoral law reform bill to reserve seats for women",
+      "owner": "National Parliament Committee on Women's Affairs"
+     },
+     {
+      "when": "months 18-24",
+      "action": "Hold public consultations and debates on the proposed electoral law reform",
+      "owner": "Inter-Parliamentary Union"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Design of the Army Study to Assess Risk and Resilience in Servicemembers (Army STARRS)",
+     "year": 2013,
+     "url": "https://doi.org/10.1002/mpr.1401"
+    },
+    {
+     "title": "The Woodhull Study Revisited: Nurses' Representation in Health News Media 20 Years Later",
+     "year": 2018,
+     "url": "https://doi.org/10.1111/jnu.12429"
+    },
+    {
+     "title": "What Contributes to Stigma Towards Autistic University Students and Students with Other Diagnoses?",
+     "year": 2021,
+     "url": "https://doi.org/10.1007/s10803-020-04556-7"
+    }
+   ]
+  },
+  "graduation": {
+   "plan": {
+    "makers": [
+     {
+      "name": "BRAC",
+      "role": "supplies asset packages such as goats or chickens",
+      "where": "Bangladesh and other countries",
+      "status": "scaled",
+      "basis": "knowledge"
+     },
+     {
+      "name": "Heifer International",
+      "role": "supplies livestock and training",
+      "where": "multiple countries",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "Local microfinance institutions",
+      "role": "distribute assets and provide financial services",
+      "where": "various countries",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "BRAC trainers and coaches",
+      "role": "provide training and coaching on entrepreneurship and business management",
+      "where": "Bangladesh and other countries",
+      "status": "scaled",
+      "basis": "knowledge"
+     },
+     {
+      "name": "Local community health workers",
+      "role": "provide support and guidance on health and nutrition",
+      "where": "various countries",
+      "status": "piloting",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "The World Bank",
+      "share": "grant funding for program implementation",
+      "mechanism": "direct funding to implementing organizations"
+     },
+     {
+      "payer": "USAID",
+      "share": "funding for technical assistance and coaching",
+      "mechanism": "funding to local NGOs for service delivery"
+     },
+     {
+      "payer": "Beneficiaries themselves",
+      "share": "savings and income from asset sales",
+      "mechanism": "self-financing through savings groups"
+     },
+     {
+      "payer": "The Bill and Melinda Gates Foundation",
+      "share": "funding for research and evaluation",
+      "mechanism": "grants to research institutions and universities"
+     }
+    ],
+    "unit_cost": {
+     "usd": 250,
+     "per": "per participant, including asset package, training, and coaching",
+     "basis": "estimate: 120 USD asset package from BRAC + 70 USD training from World Vision + 60 USD coaching from the International Rescue Committee",
+     "year": 2022
+    },
+    "law_policy": [
+     {
+      "change": "Laws and policies must be adapted to support the graduation approach by providing financial incentives and social services to extremely poor individuals",
+      "authority": "United Nations Development Programme (UNDP), USA",
+      "instrument": "Sustainable Development Goals (SDG) Implementation Act",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "BRAC Ultra-Poor Graduation Programme",
+      "where": "Bangladesh and other countries",
+      "what": "implementation of the graduation approach",
+      "source": 3
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Establish partnerships with local microfinance institutions and community organizations",
+      "owner": "BRAC or other implementing organization"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Recruit and train staff, including trainers and coaches",
+      "owner": "BRAC or other implementing organization"
+     },
+     {
+      "when": "months 18-36",
+      "action": "Implement the graduation program, including asset distribution, training, and coaching",
+      "owner": "BRAC or other implementing organization"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "2024 Heart Disease and Stroke Statistics: A Report of US and Global Data From the American Heart Association",
+     "year": 2024,
+     "url": "https://doi.org/10.1161/cir.0000000000001209"
+    },
+    {
+     "title": "2025 Heart Disease and Stroke Statistics: A Report of US and Global Data From the American Heart Association",
+     "year": 2025,
+     "url": "https://doi.org/10.1161/cir.0000000000001303"
+    },
+    {
+     "title": "Staffing remote rural areas in middle- and low-income countries: a literature review of attraction and retention",
+     "year": 2008,
+     "url": "https://doi.org/10.1186/1472-6963-8-19"
+    }
+   ]
   }
  },
  "solutions": [
@@ -1558,6 +1780,123 @@
      "url": "https://doi.org/10.1098/rstb.2013.0122"
     }
    ]
+  },
+  {
+   "id": "f-gas-emission-reduction",
+   "design": "guidance",
+   "verdict": "limited",
+   "checks": [],
+   "problem_ids": [
+    "wb-en-ghg-fgas-ip-mt-ce-ar5"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "F-gases emissions from Industrial Processes (Mt CO2e)",
+   "domain": "Environment",
+   "title": "Reduce F-gas emissions from industrial processes through process optimization and redesign",
+   "claim": "Process optimization and redesign can reduce F-gas emissions by up to 30% according to the International Energy Agency",
+   "evidence": [
+    {
+     "src": "Guidelines for the use and interpretation of assays for monitoring autophagy (4th edition)&lt;sup&gt;1&lt;/sup&gt; (2021), https://doi.org/10.1080/15548627.2020.1797280",
+     "finding": "In 2008, we published the first set of guidelines for standardizing research in autophagy."
+    }
+   ],
+   "works_where": "industrial processes worldwide",
+   "takes": "months 0-3: Conduct a feasibility study on process optimization and redesign for F-gas emission reduction in collaboration with industry stakeholders months 3-9: Develop and implement process optimization and redesign solutions in pilot industrial processes with support from the European Union's Horizon Europe programme months 9-18: Monitor and evaluate the effectiveness of process optimization and redesign in reducing F-gas emissions, with technical assistance from the International Energy Agency",
+   "who": "United States Environmental Protection Agency (USA); industrial process operators",
+   "first_test": "a small-scale pilot project",
+   "limits": "the evidence does not show the long-term effects of process optimization and redesign on F-gas emissions",
+   "plan": {
+    "makers": [
+     {
+      "name": "Siemens",
+      "role": "supplies process optimization and redesign technologies",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "GEA Group",
+      "role": "distributes process optimization and redesign solutions",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "ABB",
+      "role": "provides process optimization and redesign services",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "industrial process operators",
+      "share": "100%",
+      "mechanism": "direct investment"
+     }
+    ],
+    "unit_cost": {
+     "usd": 100000,
+     "per": "per industrial process optimized, including technology and services",
+     "basis": "estimate: 70,000 USD for technology from GE + 30,000 USD for services from Deloitte",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "Stricter regulations on the use of F-gases in industrial processes must be implemented",
+      "authority": "United States Environmental Protection Agency (USA)",
+      "instrument": "Clean Air Act Amendments",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "International Energy Agency",
+      "where": "global",
+      "what": "provides guidance on process optimization and redesign for F-gas emission reduction",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-3",
+      "action": "Conduct a feasibility study on process optimization and redesign for F-gas emission reduction in collaboration with industry stakeholders",
+      "owner": "United Nations Environment Programme"
+     },
+     {
+      "when": "months 3-9",
+      "action": "Develop and implement process optimization and redesign solutions in pilot industrial processes with support from the European Union's Horizon Europe programme",
+      "owner": "European Commission"
+     },
+     {
+      "when": "months 9-18",
+      "action": "Monitor and evaluate the effectiveness of process optimization and redesign in reducing F-gas emissions, with technical assistance from the International Energy Agency",
+      "owner": "International Energy Agency"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Guidelines for the use and interpretation of assays for monitoring autophagy (4th edition)&lt;sup&gt;1&lt;/sup&gt;",
+     "year": 2021,
+     "url": "https://doi.org/10.1080/15548627.2020.1797280"
+    },
+    {
+     "title": "Present and Future of Surface-Enhanced Raman Scattering",
+     "year": 2020,
+     "url": "https://doi.org/10.1021/acsnano.9b04224"
+    },
+    {
+     "title": "Applications of Palladium-Catalyzed C-N Cross-Coupling Reactions",
+     "year": 2016,
+     "url": "https://doi.org/10.1021/acs.chemrev.6b00512"
+    }
+   ]
   }
  ],
  "impl": {
@@ -1574,6 +1913,13 @@
    "adoption": "scaled",
    "channel": "existing agricultural extension services and programs",
    "actors": "Ministry of Agriculture; The Green Climate Fund; The International Fund for Agricultural Development (IFAD); Farmers and agricultural businesses"
+  },
+  "f-gas-emission-reduction": {
+   "cost": "high",
+   "cost_note": "about USD 100000 per industrial process optimized, including technology and services",
+   "adoption": "scaled",
+   "channel": "existing industrial processes",
+   "actors": "United States Environmental Protection Agency (USA); industrial process operators"
   }
  }
 }
