@@ -21,6 +21,7 @@ export const DATES = {
  "solution:reducing-newborn-deaths": "2026-11-25T20:54:35.274Z",
  "solution:rural-electrification": "2026-11-21T11:07:20+00:00",
  "solution:smartphones-for-women": "2026-11-21T11:07:20+00:00",
+ "solution:sustainable-agriculture-practices": "2026-12-01T22:05:51.258Z",
  "solution:tarl": "2026-11-21T11:07:20+00:00",
  "solution:tb-community-screening": "2026-11-21T11:07:20+00:00",
  "solution:teacher-training-programs": "2026-12-01T21:27:19.882Z",

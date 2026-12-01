@@ -24,6 +24,12 @@
    "problem": "wb-se-sec-tcaq-up-zs",
    "at": "2026-12-01T21:30:11.548Z",
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "sustainable-agriculture-practices",
+   "problem": "wb-en-ghg-n2o-zg-ar5",
+   "at": "2026-12-01T22:05:51.212Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
  "backfilled": [
@@ -76,7 +82,17 @@
    "id": "cash",
    "at": "2026-12-01T22:00:51.485Z",
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "friendship-bench",
+   "at": "2026-12-01T22:05:02.091Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "mobile-money",
+   "at": "2026-12-01T22:05:16.287Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-01T22:02:56.480Z"
+ "at": "2026-12-01T22:05:51.212Z"
 }

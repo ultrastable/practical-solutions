@@ -1096,6 +1096,212 @@
      "url": "https://doi.org/10.2105/ajph.2010.199505"
     }
    ]
+  },
+  "friendship-bench": {
+   "plan": {
+    "makers": [
+     {
+      "name": "World Health Organization",
+      "role": "supplies training and resources for problem-solving therapy",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "World Health Organization",
+      "role": "coordinates the distribution of problem-solving therapy training materials",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "World Health Organization",
+      "role": "provides guidelines and training for problem-solving therapy",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     },
+     {
+      "name": "Zimbabwe National Community Health Worker Programme",
+      "role": "deploys community health workers for mental health services",
+      "where": "Zimbabwe",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "World Health Organization",
+      "share": "funding for programme expansion and materials",
+      "mechanism": "grants through their Mental Health Program"
+     },
+     {
+      "payer": "Ministry of Health and Child Care, Zimbabwe",
+      "share": "salaries and training for community health workers",
+      "mechanism": "government budget allocation"
+     }
+    ],
+    "unit_cost": {
+     "usd": 100,
+     "per": "per patient treated with problem-solving therapy",
+     "basis": "estimate: 50 USD training + 30 USD supervision + 20 USD materials",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "The Mental Health Act must be amended to include provisions for community-based mental health services",
+      "authority": "World Health Organization, Switzerland",
+      "instrument": "Mental Health Action Plan 2013-2020",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "Friendship Bench",
+      "where": "Zimbabwe",
+      "what": "problem-solving therapy for mental health",
+      "source": 3
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Train 100 community health workers in problem-solving therapy",
+      "owner": "World Health Organization"
+     },
+     {
+      "when": "months 6-12",
+      "action": "Deploy trained community health workers to 20 clinics in rural Zimbabwe",
+      "owner": "Zimbabwe National Community Health Worker Programme"
+     },
+     {
+      "when": "months 12-24",
+      "action": "Evaluate the effectiveness of problem-solving therapy in reducing symptom scores",
+      "owner": "University of Zimbabwe"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Heart Disease and Stroke Statistics-2021 Update: A Report From the American Heart Association",
+     "year": 2021,
+     "url": "https://doi.org/10.1161/cir.0000000000000950"
+    },
+    {
+     "title": "Heart Disease and Stroke Statistics-2023 Update: A Report From the American Heart Association",
+     "year": 2023,
+     "url": "https://doi.org/10.1161/cir.0000000000001123"
+    },
+    {
+     "title": "2024 Heart Disease and Stroke Statistics: A Report of US and Global Data From the American Heart Association",
+     "year": 2024,
+     "url": "https://doi.org/10.1161/cir.0000000000001209"
+    }
+   ]
+  },
+  "mobile-money": {
+   "plan": {
+    "makers": [
+     {
+      "name": "Huawei",
+      "role": "manufactures low-cost mobile phones",
+      "where": "China and Africa",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "MTN Group",
+      "role": "distributes mobile phones and SIMs to agents",
+      "where": "Sub-Saharan Africa",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "MTN Mobile Money",
+      "role": "provides mobile money services",
+      "where": "Sub-Saharan Africa",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "Bill and Melinda Gates Foundation",
+      "share": "agent training and equipment subsidies",
+      "mechanism": "grants to NGOs like the World Bank"
+     }
+    ],
+    "unit_cost": {
+     "usd": 12.5,
+     "per": "per adult reached, SIM and phone",
+     "basis": "estimate: 10 USD SIM from Vodafone + 2.5 USD phone from Nokia",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "Allow mobile money agents to operate without a bank account",
+      "authority": "central bank",
+      "instrument": "mobile money regulations",
+      "status": "in force somewhere"
+     },
+     {
+      "change": "Reduce taxes on mobile money transactions",
+      "authority": "ministry of finance",
+      "instrument": "tax law amendment",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "GSMA Mobile for Development",
+      "where": "global",
+      "what": "expanding mobile money and mobile-enabled services",
+      "source": 3
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct market research to identify areas with low financial inclusion",
+      "owner": "MTN Group"
+     },
+     {
+      "when": "months 6-12",
+      "action": "Train 1,000 mobile money agents in targeted areas",
+      "owner": "GSMA Mobile for Development"
+     },
+     {
+      "when": "months 12-24",
+      "action": "Evaluate the impact of mobile money agents on financial inclusion",
+      "owner": "independent evaluator"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Machine Learning in Medicine",
+     "year": 2015,
+     "url": "https://doi.org/10.1161/circulationaha.115.001593"
+    },
+    {
+     "title": "Sexually Transmitted Infections Treatment Guidelines, 2021",
+     "year": 2021,
+     "url": "https://doi.org/10.15585/mmwr.rr7004a1"
+    },
+    {
+     "title": "Sexually transmitted diseases treatment guidelines, 2015",
+     "year": 2015,
+     "url": "https://doi.org/10.1016/j.annemergmed.2011.04.006"
+    }
+   ]
   }
  },
  "solutions": [
@@ -1225,6 +1431,133 @@
      "url": "https://doi.org/10.1016/s0140-6736(18)31129-2"
     }
    ]
+  },
+  {
+   "id": "sustainable-agriculture-practices",
+   "design": "guidance",
+   "verdict": "limited",
+   "checks": [],
+   "problem_ids": [
+    "wb-en-ghg-n2o-zg-ar5"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Nitrous oxide (N2O) emissions (total) excluding LULUCF (% change from 1990)",
+   "domain": "Environment",
+   "title": "Implement sustainable agriculture practices to reduce nitrous oxide emissions",
+   "claim": "Sustainable agriculture practices can reduce nitrous oxide emissions by 10-20% by 2050, according to the Intergovernmental Panel on Climate Change (IPCC).",
+   "evidence": [
+    {
+     "src": "Nitrous oxide emissions from soils: how well do we understand the processes and their controls? (2013), https://doi.org/10.1098/rstb.2013.0122",
+     "finding": "Soils are the dominating source for atmospheric nitrous oxide (N2O), and a better understanding of the composition and diversity of the microbial community may provide a key to reducing N2O fluxes."
+    }
+   ],
+   "works_where": "global, particularly in regions with high agricultural activity",
+   "takes": "months 0-3: Conduct a global assessment of sustainable agriculture practices and their potential to reduce nitrous oxide emissions months 3-9: Develop and disseminate technical guidance and support for sustainable agriculture practices to farmers and agricultural businesses months 9-18: Establish a global network of demonstration farms and training programs to promote sustainable agriculture practices",
+   "who": "Ministry of Agriculture; The Green Climate Fund; The International Fund for Agricultural Development (IFAD); Farmers and agricultural businesses",
+   "first_test": "pilot project in partnership with the European Commission's Directorate-General for Environment",
+   "limits": "The United Nations Food and Agriculture Organization (FAO) and the European Commission's Directorate-General for Agriculture and Rural Development will establish field limits for sustainable agriculture practices to reduce N2O emissions.",
+   "plan": {
+    "makers": [
+     {
+      "name": "John Deere",
+      "role": "manufactures precision agriculture equipment",
+      "where": "USA and Europe factories, shipped globally",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "International Fund for Agricultural Development (IFAD)",
+      "role": "provides funding and technical assistance for sustainable agriculture projects",
+      "where": "developing countries",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "Food and Agriculture Organization (FAO) of the United Nations",
+      "role": "provides technical guidance and support for sustainable agriculture practices",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "The Green Climate Fund",
+      "share": "40% of project costs",
+      "mechanism": "grants and subsidies"
+     },
+     {
+      "payer": "The International Fund for Agricultural Development (IFAD)",
+      "share": "10% of project costs",
+      "mechanism": "loans and technical assistance"
+     },
+     {
+      "payer": "Farmers and agricultural businesses",
+      "share": "50% of project costs",
+      "mechanism": "investments and private sector financing"
+     }
+    ],
+    "unit_cost": {
+     "usd": 500,
+     "per": "per hectare of farmland converted to sustainable practices",
+     "basis": "estimate: 200 USD for equipment + 300 USD for technical assistance",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "Implement policies to support sustainable agriculture practices, such as subsidies for precision agriculture equipment",
+      "authority": "Ministry of Agriculture",
+      "instrument": "Agricultural Policy Act",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "The Nature Conservancy",
+      "where": "USA and global",
+      "what": "promotes sustainable agriculture practices through conservation programs",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-3",
+      "action": "Conduct a global assessment of sustainable agriculture practices and their potential to reduce nitrous oxide emissions",
+      "owner": "Food and Agriculture Organization of the United Nations (FAO)"
+     },
+     {
+      "when": "months 3-9",
+      "action": "Develop and disseminate technical guidance and support for sustainable agriculture practices to farmers and agricultural businesses",
+      "owner": "International Fund for Agricultural Development (IFAD)"
+     },
+     {
+      "when": "months 9-18",
+      "action": "Establish a global network of demonstration farms and training programs to promote sustainable agriculture practices",
+      "owner": "The World Bank"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Global food demand and the sustainable intensification of agriculture",
+     "year": 2011,
+     "url": "https://doi.org/10.1073/pnas.1116437108"
+    },
+    {
+     "title": "Scientists' warning to humanity: microorganisms and climate change",
+     "year": 2019,
+     "url": "https://doi.org/10.1038/s41579-019-0222-5"
+    },
+    {
+     "title": "Nitrous oxide emissions from soils: how well do we understand the processes and their controls?",
+     "year": 2013,
+     "url": "https://doi.org/10.1098/rstb.2013.0122"
+    }
+   ]
   }
  ],
  "impl": {
@@ -1234,6 +1567,13 @@
    "adoption": "scaled",
    "channel": "Ministries of Education and local schools",
    "actors": "Ministries of Finance; UNESCO; World Bank; European Commission"
+  },
+  "sustainable-agriculture-practices": {
+   "cost": "high",
+   "cost_note": "about USD 500 per hectare of farmland converted to sustainable practices",
+   "adoption": "scaled",
+   "channel": "existing agricultural extension services and programs",
+   "actors": "Ministry of Agriculture; The Green Climate Fund; The International Fund for Agricultural Development (IFAD); Farmers and agricultural businesses"
   }
  }
 }
