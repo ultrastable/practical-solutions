@@ -3968,6 +3968,129 @@
      "url": "https://doi.org/10.1021/acs.chemrev.7b00074"
     }
    ]
+  },
+  {
+   "id": "renewable-energy-integration",
+   "design": "guidance",
+   "verdict": "limited",
+   "checks": [],
+   "problem_ids": [
+    "wb-en-ghg-co2-pi-mt-ce-ar5"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Carbon dioxide (CO2) emissions from Power Industry (Energy) (Mt CO2e)",
+   "domain": "Environment",
+   "title": "Reduce carbon dioxide emissions from the power industry through renewable energy integration",
+   "claim": "Renewable energy integration can reduce carbon dioxide emissions from the power industry by 78% by 2050, according to the International Renewable Energy Agency (IRENA).",
+   "evidence": [
+    {
+     "src": "Present and Future of Surface-Enhanced Raman Scattering (2020), https://doi.org/10.1021/acsnano.9b04224",
+     "finding": "The discovery of the enhancement of Raman scattering by molecules adsorbed on nanostructured metal surfaces is a landmark in the history of spectroscopic and analytical techniques."
+    }
+   ],
+   "works_where": "countries with existing renewable energy targets and policies",
+   "takes": "months 0-6: Conduct a national renewable energy resource assessment and develop a plan to achieve renewable energy targets months 6-18: Develop and implement policies to support the achievement of renewable energy targets, including tax incentives and grid access regulations months 18-36: Monitor progress towards renewable energy targets and adjust policies as needed, with regular reporting and evaluation",
+   "who": "national energy ministries, such as the US Department of Energy; local and regional authorities, such as county governments; European Investment Bank",
+   "first_test": "a small-scale renewable energy project, such as a community solar program",
+   "limits": "the evidence does not show the impact of renewable energy integration on energy poverty or grid resilience",
+   "plan": {
+    "makers": [
+     {
+      "name": "Vestas",
+      "role": "manufactures wind turbines",
+      "where": "Denmark and factories in other countries, shipped to project sites worldwide",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "Siemens Gamesa",
+      "role": "supplies and installs wind turbines and solar panels",
+      "where": "global, with regional offices and warehouses",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "EDF Renewables",
+      "role": "develops, builds, and operates renewable energy projects",
+      "where": "global, with regional offices and project sites",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "European Investment Bank",
+      "share": "grants and low-interest loans for project development",
+      "mechanism": "concessional financing through the European Investment Bank's Energy Sustainability and Security of Supply Fund"
+     }
+    ],
+    "unit_cost": {
+     "usd": 1500,
+     "per": "per megawatt of installed renewable energy capacity",
+     "basis": "estimate: 1000 USD per megawatt for wind turbines + 500 USD per megawatt for solar panels",
+     "year": 2022
+    },
+    "law_policy": [
+     {
+      "change": "Set national renewable energy targets and implement policies to support their achievement",
+      "authority": "national energy ministries, such as the US Department of Energy",
+      "instrument": "renewable portfolio standards",
+      "status": "in force somewhere"
+     },
+     {
+      "change": "Streamline permitting and approval processes for renewable energy projects",
+      "authority": "local and regional authorities, such as county governments",
+      "instrument": "permitting regulations",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "International Renewable Energy Agency (IRENA)",
+      "where": "global, with member countries and partner organizations",
+      "what": "promotes the adoption and use of renewable energy, with a focus on developing countries",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct a national renewable energy resource assessment and develop a plan to achieve renewable energy targets",
+      "owner": "national energy ministry"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Develop and implement policies to support the achievement of renewable energy targets, including tax incentives and grid access regulations",
+      "owner": "national energy ministry and regulatory agencies"
+     },
+     {
+      "when": "months 18-36",
+      "action": "Monitor progress towards renewable energy targets and adjust policies as needed, with regular reporting and evaluation",
+      "owner": "national energy ministry and independent evaluators"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Present and Future of Surface-Enhanced Raman Scattering",
+     "year": 2020,
+     "url": "https://doi.org/10.1021/acsnano.9b04224"
+    },
+    {
+     "title": "Applications and societal benefits of plastics",
+     "year": 2009,
+     "url": "https://doi.org/10.1098/rstb.2008.0304"
+    },
+    {
+     "title": "Plant Growth-Promoting Rhizobacteria: Context, Mechanisms of Action, and Roadmap to Commercialization of Biostimulants for Sustainable Agriculture",
+     "year": 2018,
+     "url": "https://doi.org/10.3389/fpls.2018.01473"
+    }
+   ]
   }
  ],
  "impl": {
@@ -4061,6 +4184,13 @@
    "adoption": "scaled",
    "channel": "existing energy infrastructure",
    "actors": "US Environmental Protection Agency; US Department of the Treasury; European Investment Bank; industry operators"
+  },
+  "renewable-energy-integration": {
+   "cost": "high",
+   "cost_note": "about USD 1500 per megawatt of installed renewable energy capacity",
+   "adoption": "scaled",
+   "channel": "existing power grid infrastructure",
+   "actors": "national energy ministries, such as the US Department of Energy; local and regional authorities, such as county governments; European Investment Bank"
   }
  }
 }

@@ -75,6 +75,16 @@
    "n": 1,
    "at": "2026-12-01T23:08:15.702Z",
    "why": "held back by the test suite: not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:community-based-health-insurance-who-finprotecti'"
+  },
+  "who-finprotection-imp-prel-level-sh": {
+   "n": 1,
+   "at": "2026-12-01T23:11:59.706Z",
+   "why": "held back by the test suite: not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:community-based-health-insurance-who-finprotecti'"
+  },
+  "wb-se-sec-tcaq-zs": {
+   "n": 1,
+   "at": "2026-12-01T23:12:34.620Z",
+   "why": "held back by the test suite: not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:teacher-training-programs-wb-se-sec-tcaq-zs'"
   }
  },
  "declined": {},
@@ -155,6 +165,12 @@
    "id": "carbon-capture-and-storage",
    "problem": "wb-en-ghg-co2-fe-mt-ce-ar5",
    "at": "2026-12-01T23:07:27.931Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "renewable-energy-integration",
+   "problem": "wb-en-ghg-co2-pi-mt-ce-ar5",
+   "at": "2026-12-01T23:10:45.374Z",
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
@@ -270,5 +286,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-01T23:09:30.069Z"
+ "at": "2026-12-01T23:12:52.159Z"
 }
