@@ -54,7 +54,7 @@ async function draft(problem, cand, hits, ids, backfill = false) {
     const r = checkPlan(JSON.stringify(j), { problem, hits, ids, backfill }); if (r.ok) return { ...r, model, repairs: i };
     why = r.why; const sec = sectionOf(why); if (!sec || i === REPAIRS || !left() || (seen[sec] = (seen[sec] || 0) + 1) > 3) break;
     const a = await ask(buildRepairPrompt(problem, cand, sec, sec.startsWith('plan.') ? (j.plan || {})[sec.slice(5)] : j[sec], why), 1200); if (!a) break;
-    if (!applyRepair(j, sec, parseJson(a.text))) break;
+    if (!applyRepair(j, sec, parseJson(a.text), a.text)) break;
   }
   return { ok: false, why };
 }
@@ -100,7 +100,7 @@ if (!flag('--backfill-only') && done < MAX && left()) {
 }
 save();
 if (!dry && done) {
-  try { sh('node', ['--no-warnings', 'tools/content_dates.mjs']); sh('npm', ['test']); }
-  catch (e) { sh('git', ['checkout', '--', 'data/plans.json']); console.log(JSON.stringify({ plan: 'reverted', why: String(e.stdout || e.message).split('\n').filter(l => /not ok|error|expected|actual/i.test(l)).slice(0, 8).join(' | ') })); process.exit(1); }
+  try { sh('node', ['--no-warnings', 'tools/content_dates.mjs']); sh('node', ['--no-warnings', 'tools/connections.mjs', '--links-only']); sh('npm', ['test']); }
+  catch (e) { sh('git', ['checkout', '--', 'data/plans.json', 'worker/src']); for (const r of results) fail(r.added || r.backfilled, 'kept back: the test suite failed with this run\'s plans in place'); led.added = led.added.filter(a => !results.some(r => r.added === a.id)); led.backfilled = led.backfilled.filter(a => !results.some(r => r.backfilled === a.id)); led.at = new Date().toISOString(); writeFileSync(LEDGER, JSON.stringify(led, null, 1) + '\n'); console.log(JSON.stringify({ plan: 'reverted', why: String(e.stdout || e.message).split('\n').filter(l => /not ok|error|expected|actual/i.test(l)).slice(0, 8).join(' | ') })); process.exit(1); }
 }
 console.log(JSON.stringify({ plan: 'run', done, results, failed: Object.keys(led.failed).length, pending_backfill: pending.length }));

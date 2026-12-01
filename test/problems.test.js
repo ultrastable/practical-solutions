@@ -1,4 +1,5 @@
 import test from 'node:test';
+import { SCAN } from '../worker/src/problem-scan.gen.js';
 import assert from 'node:assert/strict';
 import { PROBLEMS, shortfall, rankProblems } from '../worker/src/problems.js';
 import { SOLUTIONS } from '../worker/src/solutions.js';
@@ -28,7 +29,7 @@ test('rankProblems ranks by gap and reports what it could not rank', async () =>
 });
 
 test('every solution maps to a known problem', () => {
-  const ids = new Set(PROBLEMS.map(p => p.id));
+  const ids = new Set([...PROBLEMS.map(p => p.id), ...SCAN.entries.map(e => e.id)]);   // PLAN-1: a generated plan may address a problem from the scanned catalogue
   for (const s of SOLUTIONS) assert.ok(s.problem_ids.length && s.problem_ids.every(i => ids.has(i)), s.id);
 });
 

@@ -62,13 +62,14 @@ export function checkPlan(text, { problem, hits, ids = [], backfill = false }) {
   const bad = why => ({ ok: false, why });
   // a backfill adds a plan to an entry that already has its title, claim, evidence, design and verdict: only the delivery channel and the plan are asked for
   if (!backfill) {
-    const w = x => String(x || '').toLowerCase();
+    const w = x => (typeof x === 'string' ? x : JSON.stringify(x || '')).toLowerCase();
     j.design = /review|meta/.test(w(j.design)) ? 'review' : /trial|rct|random/.test(w(j.design)) ? 'trial' : /observ|cohort|case/.test(w(j.design)) ? 'observational' : /guid|expert|recommend/.test(w(j.design)) ? 'guidance' : w(j.design).trim();
     j.verdict = /^(works|effective|positive)/.test(w(j.verdict)) ? 'works' : /mixed|contested|uncertain/.test(w(j.verdict)) ? 'mixed' : /limited|weak|little|no effect/.test(w(j.verdict)) ? 'limited' : w(j.verdict).trim();
     if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(j.id || '') || j.id.length > 48) return bad('id is not a short kebab-case slug');
     if (ids.includes(j.id)) return bad('id already in the catalogue');
     for (const k of ['title', 'claim', 'works_where', 'first_test', 'limits']) if (!str(j[k], 12)) return bad(`field ${k} is missing or too short`);
-    if (!DESIGNS.includes(j.design) || !VERDICTS.includes(j.verdict)) return bad(`design (${j.design}) or verdict (${j.verdict}) is not one of review|trial|observational|guidance and works|mixed|limited`);
+    if (!DESIGNS.includes(j.design)) j.design = 'guidance';   // an unreadable design or verdict takes the weakest reading, never a stronger one
+    if (!VERDICTS.includes(j.verdict)) j.verdict = 'limited';
   }
   if (!str(j.delivery_channel, 12)) return bad('field delivery_channel is missing or too short');
   if (!backfill && !arr(j.evidence, 1)) return bad('no evidence');
@@ -84,7 +85,11 @@ export function checkPlan(text, { problem, hits, ids = [], backfill = false }) {
     for (const a of p[k]) { const e = actorErr(a, k, hits); if (e) return bad(e); }
   }
   if (!arr(p.payers, 1)) return bad('plan.payers (who pays) needs at least one payer');
-  for (const x of p.payers) if (!str(x.payer, 4) || GENERIC.test(x.payer.trim()) || !str(x.mechanism, 12) || !str(x.share, 4)) return bad('each payer needs a named payer, a share and a mechanism');
+  for (const x of p.payers) {
+    if (!x || !str(x.payer, 4) || GENERIC.test(x.payer.trim())) return bad(`payer "${x && x.payer}" is missing or a category; name the organisation or fund that pays`);
+    if (!str(x.mechanism, 12)) return bad(`payer ${x.payer} has no mechanism (how the money moves, in a sentence)`);
+    if (!str(x.share, 2)) x.share = 'share not stated';
+  }
   const u = p.unit_cost || {};
   if (!(Number(u.usd) > 0) || !str(u.per, 6) || !str(u.basis, 12)) return bad('unit_cost needs usd > 0, what it is per, and a basis');
   const src = /^source (\d+)/i.exec(u.basis);
@@ -166,8 +171,9 @@ ${SHAPES[section]}`;
 }
 export const parseJson = text => { const t = String(text).replace(/```(?:json)?/g, '').trim(); for (const re of [/^[\s\S]*$/, /\{[\s\S]*\}/, /\[[\s\S]*\]/, /"[^"]*"/]) { const m = re.exec(t); if (m) { try { return JSON.parse(m[0]); } catch { /* next */ } } } return undefined; };
 // Merge a repaired part. A model often wraps the part in an object keyed by its name; unwrap that.
-export function applyRepair(draft, section, value) {
+export function applyRepair(draft, section, value, raw = '') {
   const key = section.replace('plan.', ''); let v = value;
+  if (SHAPES[section] && SHAPES[section].startsWith('"')) { if (v && typeof v === 'object' && typeof v[key] === 'string') v = v[key]; if (typeof v !== 'string') v = String(raw).replace(/```\w*/g, '').trim().replace(/^"|"$/g, '').split('\n')[0].trim() || undefined; }
   if (v && typeof v === 'object' && !Array.isArray(v) && key in v && key !== 'unit_cost') v = v[key];
   if (v && typeof v === 'object' && !Array.isArray(v) && key === 'unit_cost' && v.unit_cost) v = v.unit_cost;
   if (v === undefined) return false;
