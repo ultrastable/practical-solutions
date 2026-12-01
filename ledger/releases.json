@@ -85,11 +85,15 @@
    "chlorine:8904c3b380",
    "chlorine:b0d53d2b67",
    "chlorine:f9f09b8488",
+   "clean-cooking:23cb03f434",
    "clean-cooking:2b4622d94e",
    "clean-cooking:6132f34c63",
    "clean-cooking:77cedc4244",
    "clean-cooking:9638373a5a",
+   "clean-cooking:a8aa636e93",
    "clean-cooking:bba6791153",
+   "clean-cooking:ce5179d964",
+   "clean-cooking:dfc056c139",
    "cytisine:07c680f429",
    "cytisine:246a204161",
    "cytisine:25f1e2cd5e",
@@ -97,8 +101,11 @@
    "cytisine:9b632674e7",
    "cytisine:ec93bc6821",
    "cytisine:fbe19058ac",
+   "deworming:1141b80c48",
    "deworming:22478d2146",
+   "deworming:2ba9c85653",
    "deworming:30350ce59b",
+   "deworming:4b5301311a",
    "deworming:67e1ddb922",
    "deworming:7277e09ef0",
    "deworming:96086ace59",
@@ -110,12 +117,16 @@
    "emissions-market:504216822a",
    "emissions-market:72b194d10a",
    "emissions-market:7f7a033ddc",
+   "emissions-market:b0fe748bd6",
    "emissions-market:b3aa5175cc",
+   "emissions-market:bac6fcc1c5",
+   "emissions-market:cf4e53be7f",
    "emissions-market:e9dbcda3db",
    "emissions-market:edced219da",
    "friendship-bench:0dd5fcf1d1",
    "friendship-bench:534e491249",
    "friendship-bench:a831819d48",
+   "friendship-bench:b0db5d622a",
    "friendship-bench:d5c38cabf6",
    "friendship-bench:e4a79b8811",
    "friendship-bench:fffbb553a2",
@@ -1712,6 +1723,111 @@
      }
     ],
     "features": []
+   },
+   "totals": {
+    "problems": 21,
+    "solutions": 26,
+    "syntheses": 3,
+    "insights": 99
+   }
+  },
+  {
+   "version": "2026.12.01",
+   "date": "2026-12-01",
+   "first": false,
+   "through": "2026-12-01T21:06:51Z",
+   "added": {
+    "problems": [],
+    "solutions": [],
+    "syntheses": [],
+    "insights": [
+     {
+      "id": "clean-cooking:23cb03f434",
+      "title": "clean-cooking: Methodological flaws in the trial"
+     },
+     {
+      "id": "clean-cooking:a8aa636e93",
+      "title": "clean-cooking: Assuming health benefits are certain"
+     },
+     {
+      "id": "clean-cooking:ce5179d964",
+      "title": "clean-cooking: Vulnerable populations not benefiting from LPG stoves"
+     },
+     {
+      "id": "clean-cooking:dfc056c139",
+      "title": "clean-cooking: Assuming consistent LPG stove use"
+     },
+     {
+      "id": "deworming:1141b80c48",
+      "title": "deworming: Potential harm to children with adverse reactions"
+     },
+     {
+      "id": "deworming:2ba9c85653",
+      "title": "deworming: Inadequate consideration of confounding variables"
+     },
+     {
+      "id": "deworming:4b5301311a",
+      "title": "deworming: Assumption of high worm infection rates"
+     },
+     {
+      "id": "emissions-market:b0fe748bd6",
+      "title": "emissions-market: Local communities experience adverse health effects due to ineffective emissions reduction"
+     },
+     {
+      "id": "emissions-market:bac6fcc1c5",
+      "title": "emissions-market: Assuming continuous monitoring is always effective and accurate"
+     },
+     {
+      "id": "emissions-market:cf4e53be7f",
+      "title": "emissions-market: Inadequate enforcement or loopholes in the cap-and-trade system"
+     },
+     {
+      "id": "friendship-bench:b0db5d622a",
+      "title": "friendship-bench: Vulnerable Populations"
+     }
+    ],
+    "features": [
+     {
+      "id": "4e57d70",
+      "pr": 280,
+      "title": "Agent: Ensemble update: immunisation claim"
+     },
+     {
+      "id": "f486d3c",
+      "pr": 278,
+      "title": "Entries become implementation plans; gated plan loop"
+     },
+     {
+      "id": "ce67aca",
+      "pr": 283,
+      "title": "Serve live outcome metrics at /api/outcomes"
+     },
+     {
+      "id": "fbe9cb1",
+      "pr": 284,
+      "title": "Backfill asks only for the plan"
+     },
+     {
+      "id": "effe623",
+      "pr": 285,
+      "title": "Prompt lists every required field"
+     },
+     {
+      "id": "7d2ad7f",
+      "pr": 286,
+      "title": "One slot per run for unsolved problems; hourly"
+     },
+     {
+      "id": "f81e479",
+      "pr": 287,
+      "title": "Deploy after the plan loop pushes"
+     },
+     {
+      "id": "fc3fdb6",
+      "pr": 288,
+      "title": "Part-by-part repair of refused drafts; three triggers for the plan loop"
+     }
+    ]
    },
    "totals": {
     "problems": 21,

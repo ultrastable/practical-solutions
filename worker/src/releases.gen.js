@@ -5,8 +5,120 @@ export const RELEASES = {
  "schema": "ps-releases/1",
  "min_days": 1,
  "max_gap_days": 7,
- "count": 11,
+ "count": 12,
  "releases": [
+  {
+   "version": "2026.12.01",
+   "date": "2026-12-01",
+   "first": false,
+   "through": "2026-12-01T21:06:51Z",
+   "added": {
+    "problems": [],
+    "solutions": [],
+    "syntheses": [],
+    "insights": [
+     {
+      "id": "clean-cooking:23cb03f434",
+      "title": "clean-cooking: Methodological flaws in the trial"
+     },
+     {
+      "id": "clean-cooking:a8aa636e93",
+      "title": "clean-cooking: Assuming health benefits are certain"
+     },
+     {
+      "id": "clean-cooking:ce5179d964",
+      "title": "clean-cooking: Vulnerable populations not benefiting from LPG stoves"
+     },
+     {
+      "id": "clean-cooking:dfc056c139",
+      "title": "clean-cooking: Assuming consistent LPG stove use"
+     },
+     {
+      "id": "deworming:1141b80c48",
+      "title": "deworming: Potential harm to children with adverse reactions"
+     },
+     {
+      "id": "deworming:2ba9c85653",
+      "title": "deworming: Inadequate consideration of confounding variables"
+     },
+     {
+      "id": "deworming:4b5301311a",
+      "title": "deworming: Assumption of high worm infection rates"
+     },
+     {
+      "id": "emissions-market:b0fe748bd6",
+      "title": "emissions-market: Local communities experience adverse health effects due to ineffective emissions reduction"
+     },
+     {
+      "id": "emissions-market:bac6fcc1c5",
+      "title": "emissions-market: Assuming continuous monitoring is always effective and accurate"
+     },
+     {
+      "id": "emissions-market:cf4e53be7f",
+      "title": "emissions-market: Inadequate enforcement or loopholes in the cap-and-trade system"
+     },
+     {
+      "id": "friendship-bench:b0db5d622a",
+      "title": "friendship-bench: Vulnerable Populations"
+     }
+    ],
+    "features": [
+     {
+      "id": "4e57d70",
+      "pr": 280,
+      "title": "Agent: Ensemble update: immunisation claim"
+     },
+     {
+      "id": "f486d3c",
+      "pr": 278,
+      "title": "Entries become implementation plans; gated plan loop"
+     },
+     {
+      "id": "ce67aca",
+      "pr": 283,
+      "title": "Serve live outcome metrics at /api/outcomes"
+     },
+     {
+      "id": "fbe9cb1",
+      "pr": 284,
+      "title": "Backfill asks only for the plan"
+     },
+     {
+      "id": "effe623",
+      "pr": 285,
+      "title": "Prompt lists every required field"
+     },
+     {
+      "id": "7d2ad7f",
+      "pr": 286,
+      "title": "One slot per run for unsolved problems; hourly"
+     },
+     {
+      "id": "f81e479",
+      "pr": 287,
+      "title": "Deploy after the plan loop pushes"
+     },
+     {
+      "id": "fc3fdb6",
+      "pr": 288,
+      "title": "Part-by-part repair of refused drafts; three triggers for the plan loop"
+     }
+    ]
+   },
+   "totals": {
+    "problems": 21,
+    "solutions": 26,
+    "syntheses": 3,
+    "insights": 99
+   },
+   "counts": {
+    "problems": 0,
+    "solutions": 0,
+    "syntheses": 0,
+    "insights": 11,
+    "features": 8
+   }
+  },
   {
    "version": "2026.11.30",
    "date": "2026-11-30",
