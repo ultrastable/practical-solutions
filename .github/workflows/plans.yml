@@ -27,16 +27,22 @@ jobs:
         with: { node-version: 22 }
       - name: write plans (drafts that fail the gate are recorded with their reason and retried after a cool-down)
         run: |
+          set -o pipefail
           args="--max ${{ inputs.max || 3 }} --seconds 600"
           [ -n "${{ inputs.problem }}" ] && args="$args --problem ${{ inputs.problem }}"
           node --no-warnings tools/growplan.mjs $args | tee plans.out
       - name: commit
+        if: always()
         run: |
           git config user.name practical-solutions-bot
           git config user.email bot@users.noreply.github.com
-          git add data/plans.json ledger/plans.json
+          msg="plans: $(tail -1 plans.out 2>/dev/null | cut -c1-200)"
+          git add data/plans.json ledger/plans.json worker/src/content-dates.gen.js worker/src/links.gen.js
+          git checkout -- . && git clean -fdq   # anything else a tool touched would block the rebase below (it did on 2026-12-01)
           if git diff --cached --quiet; then echo "no change"; exit 0; fi
-          git commit -m "plans: $(tail -1 plans.out | cut -c1-200)"
+          served=$(git diff --cached --quiet -- data/plans.json && echo no || echo yes)
+          git commit -m "$msg"
           for i in 1 2 3; do git pull --rebase -q -X theirs origin main && git push && break; sleep $((i*5)); done
           # a push made with the run's own token starts no workflow, so deploy-tenant never saw these commits (plans sat on main, unserved): start it here
-          gh workflow run deploy-tenant.yml
+          # only when what the site serves changed: a ledger-only commit must not start a deploy, or deploy and this workflow would call each other with nothing new
+          [ "$served" = yes ] && gh workflow run deploy-tenant.yml || echo "nothing new to serve"

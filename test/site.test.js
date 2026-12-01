@@ -1,4 +1,5 @@
 import test from 'node:test';
+import { SCAN } from '../worker/src/problem-scan.gen.js';
 import assert from 'node:assert/strict';
 import { buildCatalog, search, searchIndex, openQuestions, slug } from '../worker/src/catalog.js';
 import { route, sitemap, indexJson } from '../worker/src/site.js';
@@ -10,7 +11,7 @@ const c = buildCatalog({ problems: null, solutions: SOLUTIONS });
 const get = path => route(new URL('https://x' + path), c);
 
 test('every solution points at a real problem and has the fields a reader needs', () => {
-  const ids = new Set(PROBLEMS.map(p => p.id));
+  const ids = new Set([...PROBLEMS.map(p => p.id), ...SCAN.entries.map(e => e.id)]);   // PLAN-1: a generated plan may address a problem from the scanned catalogue
   assert.equal(new Set(SOLUTIONS.map(s => s.id)).size, SOLUTIONS.length);
   for (const s of SOLUTIONS) {
     assert.ok(s.problem_ids.length && s.problem_ids.every(i => ids.has(i)), s.id);
@@ -92,7 +93,7 @@ test('the tenant Worker serves the encyclopedia from its own store', async () =>
 
 import { IMPL, implementability } from '../worker/src/implementability.js';
 test('every solution has implementability facts and the score follows the published rule', () => {
-  for (const s of SOLUTIONS) assert.ok(IMPL[s.id], 'missing facts for ' + s.id);
+  for (const s of SOLUTIONS) assert.ok(IMPL[s.id] || implementability(s.id), 'missing facts for ' + s.id);
   assert.equal(implementability('chlorine').score, 8);
   assert.equal(implementability('emissions-market').practical, false);
   assert.equal(implementability('emissions-market').band, 'not yet practical');

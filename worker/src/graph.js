@@ -4,6 +4,7 @@
 // The graph generates work: a problem with no solution, and a solution with no confirmed implementer, each become a question the loop works on.
 // Agency nodes and solution -> agency edges come from the outreach interface (/agencies.json). They are matches, so they are loaded as proposed
 // edges (leads); only a recorded implementation signal may confirm one. Core is tenant-agnostic; every PS-specific word lives in this file.
+import { SCAN } from './problem-scan.gen.js';
 import { createGraph } from '../../vendor/ultrastable/core/kgraph/index.js';
 import { PROBLEMS } from './problems.js';
 
@@ -21,12 +22,15 @@ export async function buildGraph({ solutions, agencies = null, problems = PROBLE
   const g = createGraph({ store: memStore() });
   for (const p of problems) await g.addNode({ id: 'problem:' + p.id, kind: 'problem', label: p.title, props: { domain: p.domain, indicator: p.ind }, provenance: { source: 'World Bank indicator ' + p.ind, url: 'https://data.worldbank.org/indicator/' + p.ind } });
   for (const l of LEVELS) await g.addNode({ id: 'level:' + l.id, kind: 'level', label: l.name, props: {}, provenance: { source: l.note, url: 'https://datahelpdesk.worldbank.org/knowledgebase/articles/906519' } });
+  // PLAN-1: a generated solution may address a problem from the scanned catalogue; that problem becomes a node with the scan's own provenance
+  const known = new Set(problems.map(p => p.id));
+  for (const s of solutions) for (const pid of s.problem_ids || []) { const e = !known.has(pid) && SCAN.entries.find(x => x.id === pid); if (e) { known.add(pid); await g.addNode({ id: 'problem:' + pid, kind: 'problem', label: e.title, props: { domain: e.domain, indicator: e.code }, provenance: { source: ((SCAN.sources || {})[e.source] || {}).name || e.source, url: e.page } }); } }
   for (const s of solutions) {
     const src = (s.evidence && s.evidence[0]) || null;
     const prov = src ? { source: src.src, url: 'https://europepmc.org/search?query=' + encodeURIComponent(String(src.src).replace(/\(.*?\)/g, '').slice(0, 160)) } : null;
     await g.addNode({ id: 'solution:' + s.id, kind: 'solution', label: s.title, props: { design: s.design || null, label: s.label || null }, provenance: prov });
     for (const lv of fitFor(s.id).levels) if (prov) await g.addEdge({ src: 'solution:' + s.id, rel: 'fits_level', dst: 'level:' + lv, why: fitFor(s.id).why, provenance: prov });
-    for (const pid of s.problem_ids || []) if (prov) await g.addEdge({ src: 'solution:' + s.id, rel: 'addresses', dst: 'problem:' + pid, why: src.finding, provenance: prov });
+    for (const pid of s.problem_ids || []) if (prov && known.has(pid)) await g.addEdge({ src: 'solution:' + s.id, rel: 'addresses', dst: 'problem:' + pid, why: src.finding, provenance: prov });
   }
   if (agencies) {
     for (const a of agencies.nodes || []) await g.addNode({ id: a.id, kind: 'agency', label: a.name, props: { country: a.country, sectors: a.sectors, level: a.level }, provenance: { source: a.source || 'official public site', url: a.url } });
