@@ -20,7 +20,7 @@ test('a plan with named actors, unit cost, law and dated steps is accepted and d
   const r = checkPlan(good(), ctx); assert.ok(r.ok, r.why); assert.equal(r.impl.cost, 'medium'); assert.equal(r.impl.adoption, 'scaled'); assert.equal(r.entry.plan.steps.length, 3);
 });
 test('categories of actor are not names', () => {
-  for (const n of ['governments', 'The relevant ministries', 'NGOs', 'local communities', 'private sector', 'health workers']) assert.match(n, GENERIC, n);
+  for (const n of ['governments', 'The relevant ministries', 'NGOs', 'local communities', 'private sector', 'health workers', 'Ministries of Education', 'host country government', 'National governments and international donors']) assert.match(n, GENERIC, n);
   for (const n of ['Safaricom', 'GSMA Connected Women', 'Kenya Revenue Authority', 'Ministry of Health of Rwanda', 'Tanzania Communications Regulatory Authority (TCRA)']) assert.doesNotMatch(n, GENERIC, n);
   const r = checkPlan(planWith({ makers: [a('manufacturers')] }), ctx); assert.equal(r.ok, false); assert.match(r.why, /category/);
 });
