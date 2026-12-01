@@ -1,7 +1,7 @@
 {
  "tenant-ps-core": {
-  "sha256": "4a34ac8b90f0fcd12fe433f6d8262fa970302d85a71c90afda4eea1532219387",
-  "sha": "f486d3cd6278cfd72b883bfdb14156da9c527212"
+  "sha256": "462aa68221460eb1226608c5e86cfb8e75b80e231f58d75a410a8078bb041fb4",
+  "sha": "ee15e1243ad47eff1e5260d1a3f99753e3ecae81"
  },
  "tenant-ps-llm": {
   "sha256": "6f2b7904513fd79a00c698ed3086cb75eac79041e15c2ee6675dfc74668a908a",
