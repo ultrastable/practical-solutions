@@ -57,7 +57,7 @@ const results = [];
 // (1) backfill: an existing entry with evidence but no plan. Its own cited findings are source material beside whatever the search adds.
 const pending = SOLUTIONS.filter(s => !s.plan && !data.plans[s.id]).filter(s => (led.failed[s.id] || { n: 0 }).n < 3 && !(led.failed[s.id] && Date.now() - Date.parse(led.failed[s.id].at) < 20 * 36e5));
 for (const s of val('--problem', null) ? [] : pending) {
-  if (done >= MAX || !left()) break;
+  if (done >= (flag('--backfill-only') ? MAX : Math.max(1, MAX - 1)) || !left()) break;   // one slot per run stays free for a problem with no solution, so the homepage count of solutions moves while the backfill runs
   const pr = probOf((s.problem_ids || [])[0]) || { id: (s.problem_ids || ['x'])[0], title: s.problem, domain: '' };
   const own = (s.evidence || []).map(e => ({ title: e.src, year: null, url: (/https?:\/\/\S+/.exec(e.src) || [''])[0] || 'https://europepmc.org/search?query=' + encodeURIComponent(String(e.src).slice(0, 100)), abstract: e.finding }));
   const found = await sources(String(s.title).replace(/\([^)]*\)/g, ' ').replace(/[^A-Za-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim().split(' ').slice(0, 7).join(' '));
@@ -69,7 +69,7 @@ for (const s of val('--problem', null) ? [] : pending) {
 }
 
 // (2) problems with no solution at all
-if (!flag('--backfill-only') && done < MAX) {
+if (!flag('--backfill-only') && done < MAX && left()) {
   const solved = new Set([...SOLUTIONS, ...data.solutions].flatMap(s => s.problem_ids || []));
   const failed = { ...led.failed }; for (const k of Object.keys(led.declined)) failed[k] = { n: 99, at: led.declined[k].at };
   const todo = val('--problem', null) ? [probOf(val('--problem'))].filter(Boolean) : order(SCAN.entries, { failed, solved });
