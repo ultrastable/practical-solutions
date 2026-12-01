@@ -99,8 +99,25 @@ if (!flag('--backfill-only') && done < MAX && left()) {
   }
 }
 save();
-if (!dry && done) {
-  try { sh('node', ['--no-warnings', 'tools/content_dates.mjs']); sh('node', ['--no-warnings', 'tools/connections.mjs', '--links-only']); sh('npm', ['test']); }
-  catch (e) { sh('git', ['checkout', '--', 'data/plans.json', 'worker/src']); for (const r of results) fail(r.added || r.backfilled, 'kept back: the test suite failed with this run\'s plans in place'); led.added = led.added.filter(a => !results.some(r => r.added === a.id)); led.backfilled = led.backfilled.filter(a => !results.some(r => r.backfilled === a.id)); led.at = new Date().toISOString(); writeFileSync(LEDGER, JSON.stringify(led, null, 1) + '\n'); console.log(JSON.stringify({ plan: 'reverted', why: String(e.stdout || e.message).split('\n').filter(l => /not ok|error|expected|actual/i.test(l)).slice(0, 8).join(' | ') })); process.exit(1); }
+// The suite judges what the site would serve. If it fails with the whole run in place, each plan is tried on its own: those that pass are kept, the one
+// that breaks a test is held back with the failing test's name, so one bad draft never costs the run's other plans.
+const suite = () => { try { sh('node', ['--no-warnings', 'tools/content_dates.mjs']); sh('node', ['--no-warnings', 'tools/connections.mjs', '--links-only']); sh('npm', ['test']); return null; }
+  catch (e) { const L = String(e.stdout || e.message).split('\n'); return L.flatMap((l, k) => /^not ok /.test(l) ? [l.trim(), ...L.slice(k + 1, k + 12).filter(x => /^\s+(error|message):/.test(x)).map(x => x.trim())] : []).slice(0, 6).join(' | ').slice(0, 500) || 'the suite failed with no test named'; } };
+let kept = done;
+if (!dry && done && suite()) {
+  const full = JSON.parse(JSON.stringify(data)), base = JSON.parse(readFileSync(DATA, 'utf8'));
+  sh('git', ['checkout', '--', 'data/plans.json', 'worker/src']); const good = JSON.parse(readFileSync(DATA, 'utf8'));
+  for (const r of results) {
+    const id = r.added || r.backfilled, trial = JSON.parse(JSON.stringify(good));
+    if (r.added) { trial.solutions.push(full.solutions.find(x => x.id === id)); trial.impl[id] = full.impl[id]; } else trial.plans[id] = full.plans[id];
+    writeFileSync(DATA, JSON.stringify(trial, null, 1) + '\n'); const why = suite();
+    if (!why) { Object.assign(good, trial); continue; }
+    kept--; r.held = why; fail(r.problem || id, 'held back by the test suite: ' + why);
+    led.added = led.added.filter(a => a.id !== id); led.backfilled = led.backfilled.filter(a => a.id !== id);
+  }
+  writeFileSync(DATA, JSON.stringify(good, null, 1) + '\n'); const last = kept ? suite() : null;
+  if (last) { sh('git', ['checkout', '--', 'data/plans.json', 'worker/src']); kept = 0; console.log(JSON.stringify({ plan: 'reverted', why: last })); }
+  led.at = new Date().toISOString(); writeFileSync(LEDGER, JSON.stringify(led, null, 1) + '\n'); void base;
 }
-console.log(JSON.stringify({ plan: 'run', done, results, failed: Object.keys(led.failed).length, pending_backfill: pending.length }));
+console.log(JSON.stringify({ plan: 'run', done, kept, results, failed: Object.keys(led.failed).length, pending_backfill: pending.length }));
+if (!dry && done && !kept) process.exit(1);   // every plan of the run was held back: the run is red so the stall is visible to the watchers
