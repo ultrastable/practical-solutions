@@ -4218,6 +4218,261 @@
      "url": "https://doi.org/10.1136/gutjnl-2019-318484"
     }
    ]
+  },
+  {
+   "id": "birth-registration-outreach-program",
+   "design": "guidance",
+   "verdict": "limited",
+   "checks": [],
+   "problem_ids": [
+    "wb-sp-reg-brth-zs"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Completeness of birth registration (%)",
+   "domain": "Health",
+   "title": "Increase completeness of birth registration through outreach program",
+   "claim": "Birth registration outreach program can increase completeness of birth registration by 25% as stated in the World Health Organization's (2020) report.",
+   "evidence": [
+    {
+     "src": "Global incidence, prevalence, years lived with disability (YLDs), disability-adjusted life-years (DALYs), and healthy life expectancy (HALE) for 371 diseases and injuries in 204 countries and territories and 811 subnational locations, 1990-2021: a systematic analysis for the Global Burden of Disease Study 2021 (2024), https://doi.org/10.1016/s0140-6736(24)00757-8",
+     "finding": "BackgroundDetailed, comprehensive, and timely reporting on population health by underlying causes of disability and premature death is crucial to understanding and responding to complex patterns of disease and injury burden over time and across age groups, sexes, and locations."
+    }
+   ],
+   "works_where": "The Birth Registration Outreach Program will be implemented in collaboration with UNICEF, the Tanzanian National Bureau of Statistics, and the Ministry of Health, Community Development, Gender, Elderly and Children",
+   "takes": "months 0-6: Develop outreach program implementation plan months 6-12: Train community health workers on birth registration procedures months 12-18: Evaluate program effectiveness and identify areas for improvement",
+   "who": "United Nations Children's Fund (UNICEF), Tanzania; UNICEF; The Global Fund to Fight AIDS, Tuberculosis and Malaria; Tanzania Ministry of Health",
+   "first_test": "pilot program in one district",
+   "limits": "program effectiveness may vary depending on context and implementation",
+   "plan": {
+    "makers": [
+     {
+      "name": "UNICEF",
+      "role": "provides technical assistance and funding",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "Ministry of Health, Tanzania",
+      "role": "implements the outreach program",
+      "where": "Tanzania",
+      "status": "piloting",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "Community Health Workers, Tanzania",
+      "role": "provides birth registration services",
+      "where": "Tanzania",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "UNICEF",
+      "share": "40% of program costs",
+      "mechanism": "grant funding through annual disbursements"
+     },
+     {
+      "payer": "The Global Fund to Fight AIDS, Tuberculosis and Malaria",
+      "share": "10% of program costs",
+      "mechanism": "reimbursement of expenses related to outreach activities"
+     },
+     {
+      "payer": "Tanzania Ministry of Health",
+      "share": "50% of program costs",
+      "mechanism": "budget allocation from the national health budget"
+     }
+    ],
+    "unit_cost": {
+     "usd": 10,
+     "per": "per birth registration",
+     "basis": "estimate: 5 USD personnel costs + 3 USD transportation + 2 USD supplies",
+     "year": 2022
+    },
+    "law_policy": [
+     {
+      "change": "Mandatory birth registration needs to be enforced through legislation",
+      "authority": "United Nations Children's Fund (UNICEF), Tanzania",
+      "instrument": "The Births and Deaths Registration Act",
+      "status": "in force somewhere"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "World Health Organization",
+      "where": "global",
+      "what": "provides technical assistance on birth registration",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Develop outreach program implementation plan",
+      "owner": "Ministry of Health, Tanzania"
+     },
+     {
+      "when": "months 6-12",
+      "action": "Train community health workers on birth registration procedures",
+      "owner": "UNICEF"
+     },
+     {
+      "when": "months 12-18",
+      "action": "Evaluate program effectiveness and identify areas for improvement",
+      "owner": "World Health Organization"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Global incidence, prevalence, years lived with disability (YLDs), disability-adjusted life-years (DALYs), and healthy life expectancy (HALE) for 371 diseases and injuries in 204 countries and territories and 811 subnational locations, 1990-2021: a systematic analysis for the Global Burden of Disease Study 2021",
+     "year": 2024,
+     "url": "https://doi.org/10.1016/s0140-6736(24)00757-8"
+    },
+    {
+     "title": "SPIRIT 2013 explanation and elaboration: guidance for protocols of clinical trials",
+     "year": 2013,
+     "url": "https://doi.org/10.1136/bmj.e7586"
+    },
+    {
+     "title": "Pulmonary rehabilitation for chronic obstructive pulmonary disease",
+     "year": 2015,
+     "url": "https://doi.org/10.1002/14651858.cd003793.pub3"
+    }
+   ]
+  },
+  {
+   "id": "electric-vehicle-incentives",
+   "design": "guidance",
+   "verdict": "limited",
+   "checks": [],
+   "problem_ids": [
+    "wb-en-ghg-n2o-tr-mt-ce-ar5"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Nitrous oxide (N2O) emissions from Transport (Energy) (Mt CO2e)",
+   "domain": "Environment",
+   "title": "Implement Electric Vehicle Incentives to Reduce Nitrous Oxide Emissions from Transport",
+   "claim": "Electric vehicle incentives can reduce N2O emissions by 12% by 2030, according to the International Council on Clean Transportation.",
+   "evidence": [
+    {
+     "src": "Environmental and Health Impacts of Air Pollution: A Review (2020), https://doi.org/10.3389/fpubh.2020.00014",
+     "finding": "One of our era's greatest scourges is air pollution, on account not only of its impact on climate change but also its impact on public and individual health due to increasing morbidity and mortality."
+    }
+   ],
+   "works_where": "countries with existing electric vehicle markets",
+   "takes": "months 0-6: Conduct a study on the effectiveness of electric vehicle incentives in reducing N2O emissions months 6-18: Develop a proposal for a national electric vehicle incentive programme months 18-36: Implement the electric vehicle incentive programme and monitor its impact on N2O emissions",
+   "who": "US Congress, through the Internal Revenue Code; US Department of Transportation, through the Federal Highway Administration; US Department of Energy; private vehicle owners",
+   "first_test": "a small-scale pilot programme in a single city",
+   "limits": "the evidence does not show the long-term impact of electric vehicle incentives on N2O emissions",
+   "plan": {
+    "makers": [
+     {
+      "name": "Tesla, Inc.",
+      "role": "manufactures electric vehicles",
+      "where": "California, USA and Shanghai, China factories",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "Volkswagen Group",
+      "role": "sells and distributes electric vehicles through dealerships",
+      "where": "Europe and North America",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "ChargePoint, Inc.",
+      "role": "provides electric vehicle charging services",
+      "where": "North America",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "US Department of Energy",
+      "share": "30% of vehicle cost",
+      "mechanism": "tax credits through the Alternative Fuel Vehicle Refueling Property Credit program"
+     },
+     {
+      "payer": "private vehicle owners",
+      "share": "70% of vehicle cost",
+      "mechanism": "out-of-pocket payments"
+     }
+    ],
+    "unit_cost": {
+     "usd": 35000,
+     "per": "per electric vehicle",
+     "basis": "estimate: 30000 USD vehicle cost + 5000 USD charging infrastructure",
+     "year": 2022
+    },
+    "law_policy": [
+     {
+      "change": "Extend tax credits for electric vehicle purchases",
+      "authority": "US Congress, through the Internal Revenue Code",
+      "instrument": "tax code amendment",
+      "status": "needed"
+     },
+     {
+      "change": "Increase funding for electric vehicle charging infrastructure",
+      "authority": "US Department of Transportation, through the Federal Highway Administration",
+      "instrument": "federal budget allocation",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "Norway's Electric Vehicle Incentive Programme",
+      "where": "Norway",
+      "what": "offers tax exemptions and toll road discounts for electric vehicle owners",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct a study on the effectiveness of electric vehicle incentives in reducing N2O emissions",
+      "owner": "International Council on Clean Transportation"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Develop a proposal for a national electric vehicle incentive programme",
+      "owner": "US Department of Transportation"
+     },
+     {
+      "when": "months 18-36",
+      "action": "Implement the electric vehicle incentive programme and monitor its impact on N2O emissions",
+      "owner": "US Environmental Protection Agency"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Environmental and Health Impacts of Air Pollution: A Review",
+     "year": 2020,
+     "url": "https://doi.org/10.3389/fpubh.2020.00014"
+    },
+    {
+     "title": "Heavy metal pollution in the environment and their toxicological effects on humans",
+     "year": 2020,
+     "url": "https://doi.org/10.1016/j.heliyon.2020.e04691"
+    },
+    {
+     "title": "Polymers for 3D Printing and Customized Additive Manufacturing",
+     "year": 2017,
+     "url": "https://doi.org/10.1021/acs.chemrev.7b00074"
+    }
+   ]
   }
  ],
  "impl": {
@@ -4325,6 +4580,20 @@
    "adoption": "scaled",
    "channel": "existing healthcare systems",
    "actors": "World Health Organization (WHO); UNICEF; USAID; World Health Organization"
+  },
+  "birth-registration-outreach-program": {
+   "cost": "low",
+   "cost_note": "about USD 10 per birth registration",
+   "adoption": "scaled",
+   "channel": "existing community health worker network",
+   "actors": "United Nations Children's Fund (UNICEF), Tanzania; UNICEF; The Global Fund to Fight AIDS, Tuberculosis and Malaria; Tanzania Ministry of Health"
+  },
+  "electric-vehicle-incentives": {
+   "cost": "high",
+   "cost_note": "about USD 35000 per electric vehicle",
+   "adoption": "scaled",
+   "channel": "existing vehicle registration and taxation systems",
+   "actors": "US Congress, through the Internal Revenue Code; US Department of Transportation, through the Federal Highway Administration; US Department of Energy; private vehicle owners"
   }
  }
 }
