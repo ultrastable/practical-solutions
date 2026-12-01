@@ -45,4 +45,9 @@ jobs:
           for i in 1 2 3; do git pull --rebase -q -X theirs origin main && git push && break; sleep $((i*5)); done
           # a push made with the run's own token starts no workflow, so deploy-tenant never saw these commits (plans sat on main, unserved): start it here
           # only when what the site serves changed: a ledger-only commit must not start a deploy, or deploy and this workflow would call each other with nothing new
-          [ "$served" = yes ] && gh workflow run deploy-tenant.yml || echo "nothing new to serve"
+          if [ "$served" = yes ]; then
+            gh workflow run deploy-tenant.yml
+            # a run started with the run's own token fires no workflow_run event (the deploy of 21:30 on 2026-12-01 started nothing), and the schedule skips hours:
+            # while a pass publishes something, it starts the next pass itself. A pass that publishes nothing ends the chain; the schedule and impact-loop restart it.
+            gh workflow run plans.yml
+          else echo "nothing new to serve"; fi
