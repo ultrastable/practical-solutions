@@ -20,6 +20,16 @@
    "n": 1,
    "at": "2026-12-01T22:13:38.601Z",
    "why": "held back by the test suite: not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:carbon-capture-and-storage-for-power-industry'"
+  },
+  "pph-bundle": {
+   "n": 1,
+   "at": "2026-12-01T22:18:12.395Z",
+   "why": "held back by the test suite: not ok 101 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow'"
+  },
+  "wb-se-pre-tcaq-fe-zs": {
+   "n": 1,
+   "at": "2026-12-01T22:18:35.524Z",
+   "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:teacher-training-programs-wb-se-pre-tcaq-fe-zs'"
   }
  },
  "declined": {},
@@ -123,7 +133,12 @@
    "id": "clean-cooking",
    "at": "2026-12-01T22:11:28.432Z",
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "emissions-market",
+   "at": "2026-12-01T22:15:50.118Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-01T22:14:00.991Z"
+ "at": "2026-12-01T22:19:01.997Z"
 }

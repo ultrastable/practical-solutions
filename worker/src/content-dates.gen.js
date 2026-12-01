@@ -27,6 +27,7 @@ export const DATES = {
  "solution:tarl": "2026-11-21T11:07:20+00:00",
  "solution:tb-community-screening": "2026-11-21T11:07:20+00:00",
  "solution:teacher-training-programs": "2026-12-01T21:27:19.882Z",
+ "solution:teacher-training-programs-wb-se-pre-tcaq-fe-zs": "2026-12-01T22:18:12.455Z",
  "solution:tuberculosis-intervention": "2026-11-25T20:05:42.769Z",
  "solution:unfccc-rice-cultivation-management": "2026-12-01T22:02:20.478Z",
  "solution:vita": "2026-11-21T11:07:20+00:00",

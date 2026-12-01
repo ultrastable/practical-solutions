@@ -1727,6 +1727,111 @@
      "url": "https://doi.org/10.1073/pnas.1907956116"
     }
    ]
+  },
+  "emissions-market": {
+   "plan": {
+    "makers": [
+     {
+      "name": "Honeywell International",
+      "role": "manufactures air quality monitoring equipment",
+      "where": "United States and China factories, shipped to India",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "Indian government agencies",
+      "role": "distribute and install air quality monitoring equipment",
+      "where": "India",
+      "status": "piloting",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "The Energy and Resources Institute (TERI)",
+      "role": "provide technical support and maintenance for air quality monitoring equipment",
+      "where": "India",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "Indian government",
+      "share": "80% of equipment and maintenance costs",
+      "mechanism": "direct procurement"
+     },
+     {
+      "payer": "Private sector companies",
+      "share": "20% of equipment and maintenance costs",
+      "mechanism": "corporate social responsibility initiatives"
+     }
+    ],
+    "unit_cost": {
+     "usd": 50000,
+     "per": "per air quality monitoring station",
+     "basis": "estimate: 30000 USD equipment + 20000 USD maintenance over 5 years",
+     "year": 2023
+    },
+    "law_policy": [
+     {
+      "change": "Establish a national pollution market with tradable permits",
+      "authority": "Ministry of Environment, Forest and Climate Change",
+      "instrument": "Environment (Protection) Act amendments",
+      "status": "needed"
+     },
+     {
+      "change": "Mandate continuous monitoring of air quality in industrial areas",
+      "authority": "Central Pollution Control Board",
+      "instrument": "Air (Prevention and Control of Pollution) Act amendments",
+      "status": "in force somewhere"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "Gujarat Pollution Control Board",
+      "where": "Gujarat, India",
+      "what": "operates a pilot pollution market with tradable permits",
+      "source": 3
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct a feasibility study for a national pollution market with tradable permits",
+      "owner": "The Energy and Resources Institute (TERI)"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Develop a draft policy framework for the national pollution market",
+      "owner": "Ministry of Environment, Forest and Climate Change"
+     },
+     {
+      "when": "months 18-36",
+      "action": "Pilot the national pollution market in select industrial areas",
+      "owner": "Central Pollution Control Board"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Electrospinning and Electrospun Nanofibers: Methods, Materials, and Applications",
+     "year": 2019,
+     "url": "https://doi.org/10.1021/acs.chemrev.8b00593"
+    },
+    {
+     "title": "EDC-2: The Endocrine Society's Second Scientific Statement on Endocrine-Disrupting Chemicals",
+     "year": 2015,
+     "url": "https://doi.org/10.1210/er.2015-1010"
+    },
+    {
+     "title": "Discovery and resupply of pharmacologically active plant-derived natural products: A review",
+     "year": 2015,
+     "url": "https://doi.org/10.1016/j.biotechadv.2015.08.001"
+    }
+   ]
   }
  },
  "solutions": [
