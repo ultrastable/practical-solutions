@@ -70,6 +70,11 @@
    "n": 1,
    "at": "2026-12-01T23:05:50.860Z",
    "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:teacher-training-programs-wb-se-sec-tcaq-up-ma-z'"
+  },
+  "who-finprotection-imp-np-rel-level-sh": {
+   "n": 1,
+   "at": "2026-12-01T23:08:15.702Z",
+   "why": "held back by the test suite: not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:community-based-health-insurance-who-finprotecti'"
   }
  },
  "declined": {},
@@ -138,6 +143,18 @@
    "id": "landfill-methane-capture",
    "problem": "wb-en-ghg-n2o-wa-mt-ce-ar5",
    "at": "2026-12-01T23:04:21.186Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "migrant-rescue-operations",
+   "problem": "sdg-10-7-3",
+   "at": "2026-12-01T23:07:08.013Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "carbon-capture-and-storage",
+   "problem": "wb-en-ghg-co2-fe-mt-ce-ar5",
+   "at": "2026-12-01T23:07:27.931Z",
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
@@ -253,5 +270,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-01T23:06:08.218Z"
+ "at": "2026-12-01T23:09:30.069Z"
 }

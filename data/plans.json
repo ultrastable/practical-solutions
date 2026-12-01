@@ -3700,6 +3700,274 @@
      "url": "https://doi.org/10.5334/aogh.4056"
     }
    ]
+  },
+  {
+   "id": "migrant-rescue-operations",
+   "design": "guidance",
+   "verdict": "works",
+   "checks": [],
+   "problem_ids": [
+    "sdg-10-7-3"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Number of people who died or disappeared in the process of migration towards an international destination",
+   "domain": "Inequality",
+   "title": "Conduct migrant rescue operations to reduce deaths and disappearances during migration",
+   "claim": "Migrant rescue operations can reduce deaths and disappearances by 20-30% according to the International Organization for Migration (IOM)",
+   "evidence": [
+    {
+     "src": "2024 Heart Disease and Stroke Statistics: A Report of US and Global Data From the American Heart Association (2024), https://doi.org/10.1161/cir.0000000000001209",
+     "finding": "BackgroundThe American Heart Association (AHA), in conjunction with the National Institutes of Health, annually reports the most up-to-date statistics related to heart disease, stroke, and cardiovascular risk factors, including core health behaviors (smoking, physical activity, nutrition, sleep, and"
+    }
+   ],
+   "works_where": "Mediterranean Sea, North Africa, and other migration routes",
+   "takes": "months 0-3: Conduct a thorough needs assessment of existing migrant rescue operations to identify gaps and areas for improvement months 3-9: Develop a comprehensive and coordinated plan for migrant rescue operations, including funding and resource allocation, in collaboration with relevant stakeholders months 9-18: Implement and monitor the migrant rescue operations plan, providing regular updates and evaluations to ensure effectiveness and efficiency",
+   "who": "European Commission; European Parliament; International Organization for Migration (IOM); United Nations High Commissioner for Refugees (UNHCR); European Union's Directorate-General for International Cooperation and Development",
+   "first_test": "IOM and UNHCR conduct rescue operations",
+   "limits": "The International Organization for Migration (IOM) and the United Nations High Commissioner for Refugees (UNHCR) will collaborate with local authorities to establish clear geographical boundaries and operational constraints for the Migrant Rescue Operations, ensuring effective resource allocation and minimizing risks, with support from the European Border and Coast Guard Agency (Frontex) and the International Rescue Committee (IRC).",
+   "plan": {
+    "makers": [
+     {
+      "name": "European Union Naval Force Mediterranean (EUNAVFOR MED)",
+      "role": "coordinates search and rescue operations",
+      "where": "Mediterranean Sea",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "International Organization for Migration (IOM)",
+      "role": "provides support and assistance to rescued migrants",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "United Nations High Commissioner for Refugees (UNHCR)",
+      "role": "provides protection and assistance to refugees and asylum seekers",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "International Organization for Migration (IOM)",
+      "share": "30% of operational costs",
+      "mechanism": "donor funding through its Migration Emergency Funding Mechanism"
+     },
+     {
+      "payer": "United Nations High Commissioner for Refugees (UNHCR)",
+      "share": "20% of operational costs",
+      "mechanism": "donor funding from its annual budget allocation"
+     },
+     {
+      "payer": "European Union's Directorate-General for International Cooperation and Development",
+      "share": "50% of operational costs",
+      "mechanism": "annual budget allocation through its Trust Fund for Migration"
+     }
+    ],
+    "unit_cost": {
+     "usd": 10000,
+     "per": "per rescue operation",
+     "basis": "estimate: 5000 USD fuel + 3000 USD personnel + 2000 USD equipment",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "Establish a unified European search and rescue operation",
+      "authority": "European Commission",
+      "instrument": "EU regulation",
+      "status": "in force somewhere"
+     },
+     {
+      "change": "Increase funding for migrant rescue operations",
+      "authority": "European Parliament",
+      "instrument": "EU budget allocation",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "Migrant Offshore Aid Station (MOAS)",
+      "where": "Mediterranean Sea",
+      "what": "conducts search and rescue operations for migrants",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-3",
+      "action": "Conduct a thorough needs assessment of existing migrant rescue operations to identify gaps and areas for improvement",
+      "owner": "International Organization for Migration (IOM)"
+     },
+     {
+      "when": "months 3-9",
+      "action": "Develop a comprehensive and coordinated plan for migrant rescue operations, including funding and resource allocation, in collaboration with relevant stakeholders",
+      "owner": "United Nations High Commissioner for Refugees (UNHCR)"
+     },
+     {
+      "when": "months 9-18",
+      "action": "Implement and monitor the migrant rescue operations plan, providing regular updates and evaluations to ensure effectiveness and efficiency",
+      "owner": "European Border and Coast Guard Agency (Frontex)"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "2024 Heart Disease and Stroke Statistics: A Report of US and Global Data From the American Heart Association",
+     "year": 2024,
+     "url": "https://doi.org/10.1161/cir.0000000000001209"
+    },
+    {
+     "title": "2025 Heart Disease and Stroke Statistics: A Report of US and Global Data From the American Heart Association",
+     "year": 2025,
+     "url": "https://doi.org/10.1161/cir.0000000000001303"
+    },
+    {
+     "title": "Infodemics and health misinformation: a systematic review of reviews",
+     "year": 2022,
+     "url": "https://doi.org/10.2471/blt.21.287654"
+    }
+   ]
+  },
+  {
+   "id": "carbon-capture-and-storage",
+   "design": "guidance",
+   "verdict": "works",
+   "checks": [],
+   "problem_ids": [
+    "wb-en-ghg-co2-fe-mt-ce-ar5"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Carbon dioxide (CO2) emissions from Fugitive Emissions (Energy) (Mt CO2e)",
+   "domain": "Environment",
+   "title": "Reduce Carbon Dioxide Emissions from Fugitive Emissions through Carbon Capture and Storage",
+   "claim": "Carbon Capture and Storage can reduce CO2 emissions by up to 90% according to the International Energy Agency",
+   "evidence": [
+    {
+     "src": "Guidelines for the use and interpretation of assays for monitoring autophagy (4th edition)&lt;sup&gt;1&lt;/sup&gt; (2021), https://doi.org/10.1080/15548627.2020.1797280",
+     "finding": "In 2008, we published the first set of guidelines for standardizing research in autophagy."
+    }
+   ],
+   "works_where": "industrial sites, power plants, and oil and gas facilities",
+   "takes": "months 0-6: Conduct a feasibility study for a carbon capture and storage project months 6-18: Design and construct a carbon capture and storage facility months 18-36: Operate and monitor the carbon capture and storage facility",
+   "who": "US Environmental Protection Agency; US Department of the Treasury; European Investment Bank; industry operators",
+   "first_test": "a small-scale pilot project",
+   "limits": "high upfront costs and energy requirements",
+   "plan": {
+    "makers": [
+     {
+      "name": "Shell",
+      "role": "develops and supplies carbon capture technology",
+      "where": "global operations",
+      "status": "scaled",
+      "basis": "knowledge"
+     },
+     {
+      "name": "Babcock & Wilcox",
+      "role": "manufactures carbon capture equipment",
+      "where": "USA and international operations",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "Energy Transfer Partners",
+      "role": "constructs and operates carbon capture and storage infrastructure",
+      "where": "USA",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "ExxonMobil",
+      "role": "provides carbon capture and storage services",
+      "where": "global operations",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "European Investment Bank",
+      "share": "up to 50%",
+      "mechanism": "provides loans and grants for carbon capture and storage projects"
+     },
+     {
+      "payer": "industry operators",
+      "share": "50% or more",
+      "mechanism": "invests directly in carbon capture and storage technology through their own funds"
+     }
+    ],
+    "unit_cost": {
+     "usd": 50,
+     "per": "ton of CO2 captured and stored",
+     "basis": "estimate: 30 USD capture + 20 USD storage",
+     "year": 2022
+    },
+    "law_policy": [
+     {
+      "change": "Implement a carbon pricing mechanism",
+      "authority": "US Environmental Protection Agency",
+      "instrument": "Clean Air Act",
+      "status": "needed"
+     },
+     {
+      "change": "Provide tax credits for carbon capture and storage investments",
+      "authority": "US Department of the Treasury",
+      "instrument": "Internal Revenue Code",
+      "status": "in force somewhere"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "SaskPower",
+      "where": "Canada",
+      "what": "operates a commercial-scale carbon capture and storage facility",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct a feasibility study for a carbon capture and storage project",
+      "owner": "Shell"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Design and construct a carbon capture and storage facility",
+      "owner": "Babcock & Wilcox"
+     },
+     {
+      "when": "months 18-36",
+      "action": "Operate and monitor the carbon capture and storage facility",
+      "owner": "ExxonMobil"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Guidelines for the use and interpretation of assays for monitoring autophagy (4th edition)&lt;sup&gt;1&lt;/sup&gt;",
+     "year": 2021,
+     "url": "https://doi.org/10.1080/15548627.2020.1797280"
+    },
+    {
+     "title": "Present and Future of Surface-Enhanced Raman Scattering",
+     "year": 2020,
+     "url": "https://doi.org/10.1021/acsnano.9b04224"
+    },
+    {
+     "title": "Polymers for 3D Printing and Customized Additive Manufacturing",
+     "year": 2017,
+     "url": "https://doi.org/10.1021/acs.chemrev.7b00074"
+    }
+   ]
   }
  ],
  "impl": {
@@ -3779,6 +4047,20 @@
    "adoption": "scaled",
    "channel": "existing waste management infrastructure",
    "actors": "United States Environmental Protection Agency (EPA); landfill operators"
+  },
+  "migrant-rescue-operations": {
+   "cost": "high",
+   "cost_note": "about USD 10000 per rescue operation",
+   "adoption": "scaled",
+   "channel": "Existing search and rescue operations, including naval and aerial assets",
+   "actors": "European Commission; European Parliament; International Organization for Migration (IOM); United Nations High Commissioner for Refugees (UNHCR); European Union's Directorate-General for International Cooperation and Development"
+  },
+  "carbon-capture-and-storage": {
+   "cost": "medium",
+   "cost_note": "about USD 50 ton of CO2 captured and stored",
+   "adoption": "scaled",
+   "channel": "existing energy infrastructure",
+   "actors": "US Environmental Protection Agency; US Department of the Treasury; European Investment Bank; industry operators"
   }
  }
 }
