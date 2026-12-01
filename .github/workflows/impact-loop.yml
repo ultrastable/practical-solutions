@@ -27,6 +27,8 @@ jobs:
       - name: find real sources for the solutions that are not yet ready (Europe PMC, DOI resolved at Crossref)
         run: node --no-warnings tools/implevidence.mjs
       - run: node --no-warnings tools/impactloop.mjs
+      - name: start the plan loop now (third route beside its own schedule and the deploy trigger)
+        run: gh workflow run plans.yml || echo "plans dispatch failed; its schedule and deploy trigger remain"
       - name: start the code agent now (a schedule alone can skip hours)
         run: gh workflow run agent.yml || echo "agent dispatch failed; its own 2-hour schedule is the second route"
       - name: commit ledger

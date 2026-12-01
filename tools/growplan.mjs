@@ -12,9 +12,11 @@ import { SOLUTIONS } from '../worker/src/solutions.js';
 import { SCAN } from '../worker/src/problem-scan.gen.js';
 import { PROBLEMS } from '../worker/src/problems.js';
 import { complete } from '../ps/llm.js';
-import { buildCandidatePrompt, buildPlanPrompt, checkPlan, order } from '../ps/plan.js';
+import { buildCandidatePrompt, buildPlanPrompt, checkPlan, order, sectionOf, buildRepairPrompt, applyRepair, parseJson, mendEvidence } from '../ps/plan.js';
 const root = new URL('..', import.meta.url).pathname, env = process.env, args = process.argv.slice(2), flag = n => args.includes(n), val = (n, d) => (args.includes(n) ? args[args.indexOf(n) + 1] : d);
 const MAX = Number(val('--max', 3)), SECONDS = Number(val('--seconds', 420)), dry = flag('--dry'), started = Date.now();
+// a refused problem is retried after COOL_H hours, at most MAX_FAILS times in a row; each success clears its count
+const COOL_H = 6, MAX_FAILS = 6;
 const DATA = root + 'data/plans.json', LEDGER = root + 'ledger/plans.json';
 const data = JSON.parse(readFileSync(DATA, 'utf8')); data.plans ||= {}; data.solutions ||= []; data.impl ||= {};
 const led = existsSync(LEDGER) ? JSON.parse(readFileSync(LEDGER, 'utf8')) : { schema: 'ps-plans-ledger/1', failed: {}, declined: {}, added: [], backfilled: [] };
@@ -39,13 +41,20 @@ export async function sources(q) {
   return hits;
 }
 const ask = async (prompt, maxTokens) => { const r = await complete({ secrets, prompt, maxTokens }); return r.ok ? r : null; };
-// One draft plus one retry that carries the refusal reason.
+// One full draft, then the refused part is mended by a small call and the whole draft is judged again by the same gate (ps/plan.js), up to REPAIRS times.
+const REPAIRS = 6;
 async function draft(problem, cand, hits, ids, backfill = false) {
-  let p = buildPlanPrompt(problem, cand, hits, backfill), why = 'no model route answered';
-  for (let i = 0; i < 2; i++) {
-    const a = await ask(p, 3500); if (!a) return { ok: false, why };
-    const r = checkPlan(a.text, { problem, hits, ids, backfill }); if (r.ok) return { ...r, model: a.model };
-    why = r.why; p += `\n\nYour previous answer was rejected: ${why}. Answer again with the full corrected JSON object.`;
+  let j, model, why = 'no model route answered';
+  for (let i = 0; i < 2 && !j; i++) { const a = await ask(buildPlanPrompt(problem, cand, hits, backfill), 3500); if (!a) return { ok: false, why }; model = a.model; const v = parseJson(a.text); if (v && typeof v === 'object' && !Array.isArray(v)) j = v; else why = 'the answer was not JSON'; }
+  if (!j) return { ok: false, why };
+  const seen = {};
+  for (let i = 0; i <= REPAIRS; i++) {
+    if (!backfill) mendEvidence(j, hits); else mendEvidence({ ...j, evidence: [] }, hits);
+    if (!backfill && ids.includes(j.id)) j.id = `${j.id}-${problem.id}`.slice(0, 48).replace(/-$/, '');
+    const r = checkPlan(JSON.stringify(j), { problem, hits, ids, backfill }); if (r.ok) return { ...r, model, repairs: i };
+    why = r.why; const sec = sectionOf(why); if (!sec || i === REPAIRS || !left() || (seen[sec] = (seen[sec] || 0) + 1) > 3) break;
+    const a = await ask(buildRepairPrompt(problem, cand, sec, sec.startsWith('plan.') ? (j.plan || {})[sec.slice(5)] : j[sec], why), 1200); if (!a) break;
+    if (!applyRepair(j, sec, parseJson(a.text))) break;
   }
   return { ok: false, why };
 }
@@ -55,7 +64,7 @@ let done = 0;
 const results = [];
 
 // (1) backfill: an existing entry with evidence but no plan. Its own cited findings are source material beside whatever the search adds.
-const pending = SOLUTIONS.filter(s => !s.plan && !data.plans[s.id]).filter(s => (led.failed[s.id] || { n: 0 }).n < 3 && !(led.failed[s.id] && Date.now() - Date.parse(led.failed[s.id].at) < 20 * 36e5));
+const pending = SOLUTIONS.filter(s => !s.plan && !data.plans[s.id]).filter(s => (led.failed[s.id] || { n: 0 }).n < MAX_FAILS && !(led.failed[s.id] && Date.now() - Date.parse(led.failed[s.id].at) < COOL_H * 36e5));
 for (const s of val('--problem', null) ? [] : pending) {
   if (done >= (flag('--backfill-only') ? MAX : Math.max(1, MAX - 1)) || !left()) break;   // one slot per run stays free for a problem with no solution, so the homepage count of solutions moves while the backfill runs
   const pr = probOf((s.problem_ids || [])[0]) || { id: (s.problem_ids || ['x'])[0], title: s.problem, domain: '' };
@@ -72,11 +81,11 @@ for (const s of val('--problem', null) ? [] : pending) {
 if (!flag('--backfill-only') && done < MAX && left()) {
   const solved = new Set([...SOLUTIONS, ...data.solutions].flatMap(s => s.problem_ids || []));
   const failed = { ...led.failed }; for (const k of Object.keys(led.declined)) failed[k] = { n: 99, at: led.declined[k].at };
-  const todo = val('--problem', null) ? [probOf(val('--problem'))].filter(Boolean) : order(SCAN.entries, { failed, solved });
+  const todo = val('--problem', null) ? [probOf(val('--problem'))].filter(Boolean) : order(SCAN.entries, { failed, solved, coolHours: COOL_H, maxFails: MAX_FAILS });
   for (const e of todo) {
     if (done >= MAX || !left()) break;
     const c = await ask(buildCandidatePrompt(e), 700); if (!c) { fail(e.id, 'no model route answered'); continue; }
-    let j; try { j = JSON.parse((/\{[\s\S]*\}/.exec(c.text) || [''])[0]); } catch { fail(e.id, 'candidate answer was not JSON'); continue; }
+    const j = parseJson(c.text); if (!j || typeof j !== 'object') { fail(e.id, 'candidate answer was not JSON'); continue; }
     if (j.tractable === false) { led.declined[e.id] = { at: new Date().toISOString(), why: String(j.why_not || 'not tractable').slice(0, 200) }; console.log(JSON.stringify({ plan: 'declined', id: e.id })); continue; }
     let ok = null, last = 'no candidate had usable sources';
     for (const cand of (j.candidates || []).slice(0, 3)) {

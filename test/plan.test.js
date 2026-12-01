@@ -2,7 +2,7 @@
 // Copyright (c) 2026 Rowan Brad Quni-Gudzinas. Non-commercial use free; commercial use requires a license. See LICENSE.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { checkPlan, order, GENERIC, FLUFF, bucket } from '../ps/plan.js';
+import { checkPlan, order, GENERIC, FLUFF, bucket, sectionOf, applyRepair, parseJson, mendEvidence, buildRepairPrompt, SHAPES } from '../ps/plan.js';
 import { buildCatalog } from '../worker/src/catalog.js';
 import { SOLUTIONS } from '../worker/src/solutions.js';
 import { solutionPage } from '../worker/src/pages.js';
@@ -59,4 +59,21 @@ test('a backfill needs only the channel and the plan; design words are normalise
   const r = checkPlan(slim, { ...ctx, backfill: true }); assert.ok(r.ok, r.why); assert.equal(r.entry.plan.steps.length, 3);
   assert.equal(checkPlan(JSON.stringify({ delivery_channel: full.delivery_channel, plan: { ...full.plan, steps: [] } }), { ...ctx, backfill: true }).ok, false);
   assert.ok(checkPlan(merge({ design: 'Randomised controlled trial', verdict: 'Works' }), ctx).ok);
+});
+test('a refused draft is mended one part at a time and judged again by the same gate', () => {
+  const j = JSON.parse(planWith({ unit_cost: { usd: 0 }, service: [a('Local health workers')] }));
+  let r = checkPlan(JSON.stringify(j), ctx); assert.equal(r.ok, false); assert.equal(sectionOf(r.why), 'plan.service');
+  assert.match(buildRepairPrompt(ctx.problem, { intervention: 'x' }, 'plan.service', j.plan.service, r.why), /category/);
+  assert.ok(applyRepair(j, 'plan.service', parseJson('Here you go: ```json\n{"service":[{"name":"M-Pesa agents","role":"activation and data bundles","where":"Kenya","status":"scaled","basis":"knowledge"}]}\n```')));
+  r = checkPlan(JSON.stringify(j), ctx); assert.equal(sectionOf(r.why), 'plan.unit_cost');
+  assert.ok(applyRepair(j, 'plan.unit_cost', parseJson('{"usd":55,"per":"per woman reached","basis":"estimate: 40 USD handset + 15 USD data","year":2024}')));
+  assert.ok(checkPlan(JSON.stringify(j), ctx).ok);
+  for (const [w, sec] of [['each payer needs a named payer, a share and a mechanism', 'plan.payers'], ['each law_policy entry needs a change', 'plan.law_policy'], ['plan.steps needs at least three dated steps', 'plan.steps'], ['field works_where is missing or too short', 'works_where'], ['padding phrase "holistic" carries no action', null]]) assert.equal(sectionOf(w), sec, w);
+  for (const k of Object.keys(SHAPES)) assert.ok(SHAPES[k]);
+  assert.equal(applyRepair(j, 'plan.steps', parseJson('sorry')), false);
+});
+test('evidence is mended in code: a figure the abstract lacks is dropped, and the abstract is quoted when nothing is left', () => {
+  const j = mendEvidence({ evidence: [{ source: 0, finding: 'Spending rose by 57% everywhere.' }, { source: 4, finding: 'not a given source at all' }], plan: { already_doing: [{ source: 9 }], makers: [{ basis: 7 }] } }, hits);
+  assert.equal(j.evidence.length, 1); assert.ok(hits[0].abstract.startsWith(j.evidence[0].finding)); assert.equal(j.plan.already_doing[0].source, null); assert.equal(j.plan.makers[0].basis, 'knowledge');
+  assert.equal(mendEvidence({ evidence: [{ source: 0, finding: 'Women spent 20% more with a handset.' }] }, hits).evidence[0].finding, 'Women spent 20% more with a handset.');
 });
