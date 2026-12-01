@@ -36,8 +36,8 @@ const EXAMPLE = `{"id":"subsidised-handsets-for-women","title":"Make a first pho
 "steps":[{"when":"months 0-3","action":"Ask the regulator to confirm the universal service fund may subsidise handsets","owner":"operator regulatory team"},{"when":"months 3-9","action":"Pilot handset credit in 40 agent shops in two counties, women only, repayment through airtime","owner":"operator product team"},{"when":"months 9-18","action":"Compare 12-month ownership and use against matched shops; extend where retention beats 60%","owner":"independent evaluator"}]},
 "first_test":"a small first test","limits":"what the evidence does not show"}`;
 
-export function buildPlanPrompt(problem, candidate, hits) {
-  return `You write ONE implementation plan for a catalogue that implementers (governments, funders, operators, NGOs) will act on. Problem: "${problem.title}" (${problem.domain || 'unspecified'}). Intervention: "${candidate.intervention}".
+export function buildPlanPrompt(problem, candidate, hits, backfill = false) {
+  return `${backfill ? 'The entry already has its title, claim and evidence; write only its plan. Leave out id, title, claim, design, verdict, evidence, works_where, first_test and limits: answer {"delivery_channel":...,"plan":{...}}.\n' : ''}You write ONE implementation plan for a catalogue that implementers (governments, funders, operators, NGOs) will act on. Problem: "${problem.title}" (${problem.domain || 'unspecified'}). Intervention: "${candidate.intervention}".
 An implementer must be able to see: who makes or supplies it, who distributes it, who provides the service, who pays and the unit cost in US dollars, which law or policy must change and which named office changes it, who already does this, and the first steps with an owner and a time.
 Rules. Name real organisations, programmes, laws or offices; never a category such as "governments", "NGOs" or "stakeholders". Effect figures (deaths averted, percent change) may come ONLY from the SOURCES and must appear in the abstract of the source you name. Operating facts the sources do not carry (who manufactures, usual prices, which law) you may give from your own knowledge with "basis":"knowledge"; use "basis":N for a source index. If you do not know a real name, leave that list out rather than invent one. State a legal change as "needed", "in force somewhere" or "none needed" with the named authority. No padding: no awareness-raising, capacity-building, holistic or stakeholder-engagement sentences.
 Answer with one JSON object and nothing else, in this shape (example, for a different problem):
@@ -56,16 +56,23 @@ const actorErr = (a, k, hits) => {
 };
 
 // Returns { ok, plan, why }. The plan is the cleaned object stored in data/plans.json.
-export function checkPlan(text, { problem, hits, ids = [] }) {
+export function checkPlan(text, { problem, hits, ids = [], backfill = false }) {
   let j; try { j = JSON.parse((/\{[\s\S]*\}/.exec(String(text).replace(/^```(?:json)?|```$/gm, '')) || [''])[0]); } catch { return { ok: false, why: 'the answer was not JSON' }; }
   const bad = why => ({ ok: false, why });
-  if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(j.id || '') || j.id.length > 48) return bad('id is not a short kebab-case slug');
-  if (ids.includes(j.id)) return bad('id already in the catalogue');
-  for (const k of ['title', 'claim', 'works_where', 'first_test', 'limits', 'delivery_channel']) if (!str(j[k], 12)) return bad(`field ${k} is missing or too short`);
-  if (!DESIGNS.includes(j.design) || !VERDICTS.includes(j.verdict)) return bad('design or verdict is not one of the allowed words');
-  if (!arr(j.evidence, 1)) return bad('no evidence');
+  // a backfill adds a plan to an entry that already has its title, claim, evidence, design and verdict: only the delivery channel and the plan are asked for
+  if (!backfill) {
+    const w = x => String(x || '').toLowerCase();
+    j.design = /review|meta/.test(w(j.design)) ? 'review' : /trial|rct|random/.test(w(j.design)) ? 'trial' : /observ|cohort|case/.test(w(j.design)) ? 'observational' : /guid|expert|recommend/.test(w(j.design)) ? 'guidance' : w(j.design).trim();
+    j.verdict = /^(works|effective|positive)/.test(w(j.verdict)) ? 'works' : /mixed|contested|uncertain/.test(w(j.verdict)) ? 'mixed' : /limited|weak|little|no effect/.test(w(j.verdict)) ? 'limited' : w(j.verdict).trim();
+    if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(j.id || '') || j.id.length > 48) return bad('id is not a short kebab-case slug');
+    if (ids.includes(j.id)) return bad('id already in the catalogue');
+    for (const k of ['title', 'claim', 'works_where', 'first_test', 'limits']) if (!str(j[k], 12)) return bad(`field ${k} is missing or too short`);
+    if (!DESIGNS.includes(j.design) || !VERDICTS.includes(j.verdict)) return bad(`design (${j.design}) or verdict (${j.verdict}) is not one of review|trial|observational|guidance and works|mixed|limited`);
+  }
+  if (!str(j.delivery_channel, 12)) return bad('field delivery_channel is missing or too short');
+  if (!backfill && !arr(j.evidence, 1)) return bad('no evidence');
   const evidence = [];
-  for (const e of j.evidence) {
+  for (const e of backfill ? [] : j.evidence) {
     const h = hits[Number(e && e.source)]; if (!h || !str(e.finding, 12)) return bad('evidence names a source that was not given');
     const miss = nums(e.finding).filter(n => !nums(h.abstract).includes(n)); if (miss.length) return bad(`figure(s) ${miss.join(', ')} are not in the abstract of source ${e.source}`);
     evidence.push({ src: `${h.title} (${h.year || 'n.d.'}), ${h.url}`, finding: e.finding.trim() });
@@ -109,6 +116,7 @@ export function checkPlan(text, { problem, hits, ids = [] }) {
     law_policy: p.law_policy.map(l => ({ change: l.change.trim(), authority: l.authority.trim(), instrument: l.instrument.trim(), status: l.status })),
     already_doing: p.already_doing.map(a => ({ name: a.name.trim(), where: a.where.trim(), what: a.what.trim(), source: a.source == null ? null : Number(a.source) })),
     steps: p.steps.map(s => ({ when: s.when.trim(), action: s.action.trim(), owner: s.owner.trim() })) };
+  if (backfill) return { ok: true, plan, impl, entry: { plan, plan_sources: hits.filter(h => h.doi).map(h => ({ title: h.title, year: h.year, url: h.url })) } };
   const entry = { id: j.id, design: j.design, verdict: j.verdict, checks: [], problem_ids: [problem.id], verified: 'not yet checked against the source', problem: problem.title, domain: problem.domain || null, title: j.title.trim(), claim: j.claim.trim(),
     evidence, works_where: j.works_where.trim(), takes: plan.steps.map(s => `${s.when}: ${s.action}`).join(' '), who: [...new Set([...plan.law_policy.map(l => l.authority), ...plan.payers.map(x => x.payer)])].join('; '), first_test: j.first_test.trim(), limits: j.limits.trim(), plan, plan_sources: hits.map(h => ({ title: h.title, year: h.year, url: h.url })) };
   return { ok: true, entry, impl };

@@ -40,11 +40,11 @@ export async function sources(q) {
 }
 const ask = async (prompt, maxTokens) => { const r = await complete({ secrets, prompt, maxTokens }); return r.ok ? r : null; };
 // One draft plus one retry that carries the refusal reason.
-async function draft(problem, cand, hits, ids) {
-  let p = buildPlanPrompt(problem, cand, hits), why = 'no model route answered';
+async function draft(problem, cand, hits, ids, backfill = false) {
+  let p = buildPlanPrompt(problem, cand, hits, backfill), why = 'no model route answered';
   for (let i = 0; i < 2; i++) {
     const a = await ask(p, 3500); if (!a) return { ok: false, why };
-    const r = checkPlan(a.text, { problem, hits, ids }); if (r.ok) return { ...r, model: a.model };
+    const r = checkPlan(a.text, { problem, hits, ids, backfill }); if (r.ok) return { ...r, model: a.model };
     why = r.why; p += `\n\nYour previous answer was rejected: ${why}. Answer again with the full corrected JSON object.`;
   }
   return { ok: false, why };
@@ -61,8 +61,8 @@ for (const s of val('--problem', null) ? [] : pending) {
   const pr = probOf((s.problem_ids || [])[0]) || { id: (s.problem_ids || ['x'])[0], title: s.problem, domain: '' };
   const own = (s.evidence || []).map(e => ({ title: e.src, year: null, url: (/https?:\/\/\S+/.exec(e.src) || [''])[0] || 'https://europepmc.org/search?query=' + encodeURIComponent(String(e.src).slice(0, 100)), abstract: e.finding }));
   const found = await sources(String(s.title).replace(/\([^)]*\)/g, ' ').replace(/[^A-Za-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim().split(' ').slice(0, 7).join(' '));
-  const hits = [...own, ...found].slice(0, 5);
-  const r = await draft({ ...pr, id: pr.id }, { intervention: s.title }, hits, []);
+  const hits = [...found, ...own].slice(0, 5);
+  const r = await draft({ ...pr, id: pr.id }, { intervention: s.title }, hits, [], true);
   if (!r.ok) { fail(s.id, 'backfill refused: ' + r.why); continue; }
   data.plans[s.id] = { plan: r.entry.plan, plan_sources: r.entry.plan_sources };
   led.backfilled.push({ id: s.id, at: new Date().toISOString(), model: r.model }); delete led.failed[s.id]; done++; results.push({ backfilled: s.id });

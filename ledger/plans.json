@@ -1,67 +1,6 @@
 {
  "schema": "ps-plans-ledger/1",
- "failed": {
-  "kmc": {
-   "n": 1,
-   "at": "2026-12-01T17:43:25.521Z",
-   "why": "backfill refused: design or verdict is not one of the allowed words"
-  },
-  "ors-zinc": {
-   "n": 1,
-   "at": "2026-12-01T17:44:19.251Z",
-   "why": "backfill refused: design or verdict is not one of the allowed words"
-  },
-  "chlorine": {
-   "n": 1,
-   "at": "2026-12-01T17:45:05.000Z",
-   "why": "backfill refused: design or verdict is not one of the allowed words"
-  },
-  "itn": {
-   "n": 1,
-   "at": "2026-12-01T17:45:25.674Z",
-   "why": "backfill refused: design or verdict is not one of the allowed words"
-  },
-  "tarl": {
-   "n": 1,
-   "at": "2026-12-01T17:46:29.886Z",
-   "why": "backfill refused: design or verdict is not one of the allowed words"
-  },
-  "immunisation": {
-   "n": 1,
-   "at": "2026-12-01T17:47:14.828Z",
-   "why": "backfill refused: design or verdict is not one of the allowed words"
-  },
-  "vita": {
-   "n": 1,
-   "at": "2026-12-01T17:47:47.951Z",
-   "why": "backfill refused: design or verdict is not one of the allowed words"
-  },
-  "cash": {
-   "n": 1,
-   "at": "2026-12-01T17:48:37.917Z",
-   "why": "backfill refused: design or verdict is not one of the allowed words"
-  },
-  "hypertension": {
-   "n": 1,
-   "at": "2026-12-01T17:48:58.561Z",
-   "why": "backfill refused: design or verdict is not one of the allowed words"
-  },
-  "friendship-bench": {
-   "n": 1,
-   "at": "2026-12-01T17:49:27.202Z",
-   "why": "backfill refused: design or verdict is not one of the allowed words"
-  },
-  "helmets": {
-   "n": 1,
-   "at": "2026-12-01T17:49:46.855Z",
-   "why": "backfill refused: field works_where is missing or too short"
-  },
-  "rural-electrification": {
-   "n": 1,
-   "at": "2026-12-01T17:50:21.614Z",
-   "why": "backfill refused: figure(s) 35 are not in the abstract of source 0"
-  }
- },
+ "failed": {},
  "declined": {},
  "added": [],
  "backfilled": [],
