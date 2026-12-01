@@ -5,6 +5,7 @@ export const DATES = {
  "solution:cash-birth-certificate": "2026-11-21T11:07:20+00:00",
  "solution:chlorine": "2026-11-21T11:07:20+00:00",
  "solution:clean-cooking": "2026-11-21T11:07:20+00:00",
+ "solution:community-based-health-insurance": "2026-12-01T22:23:52.716Z",
  "solution:cytisine": "2026-11-21T11:07:20+00:00",
  "solution:deworming": "2026-11-21T11:07:20+00:00",
  "solution:emissions-market": "2026-11-21T11:07:20+00:00",

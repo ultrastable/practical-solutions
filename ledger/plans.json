@@ -51,6 +51,12 @@
    "problem": "wb-en-ghg-fgas-ip-mt-ce-ar5",
    "at": "2026-12-01T22:09:35.212Z",
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "community-based-health-insurance",
+   "problem": "who-finprotection-imp-np-rel-level-million",
+   "at": "2026-12-01T22:23:52.685Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
  "backfilled": [
@@ -138,7 +144,17 @@
    "id": "emissions-market",
    "at": "2026-12-01T22:15:50.118Z",
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "tb-community-screening",
+   "at": "2026-12-01T22:23:14.916Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "cytisine",
+   "at": "2026-12-01T22:23:33.886Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-01T22:19:01.997Z"
+ "at": "2026-12-01T22:23:52.686Z"
 }

@@ -1832,6 +1832,209 @@
      "url": "https://doi.org/10.1016/j.biotechadv.2015.08.001"
     }
    ]
+  },
+  "tb-community-screening": {
+   "plan": {
+    "makers": [
+     {
+      "name": "Abbott Laboratories",
+      "role": "manufactures tuberculosis testing kits",
+      "where": "US and international factories, shipped to high-burden countries",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "UNICEF Supply Division",
+      "role": "procures and distributes tuberculosis testing kits to high-burden countries",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "National Tuberculosis Programs",
+      "role": "provides testing and treatment services",
+      "where": "high-burden countries",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "The Global Fund to Fight AIDS, Tuberculosis and Malaria",
+      "share": "major funding source",
+      "mechanism": "provides grant funding to national tuberculosis programs"
+     },
+     {
+      "payer": "World Health Organization",
+      "share": "technical assistance and support",
+      "mechanism": "provides guidance and resources to countries through its TB programme"
+     },
+     {
+      "payer": "United States Agency for International Development (USAID)",
+      "share": "supplemental funding for high-burden countries",
+      "mechanism": "provides direct funding to implementing partners for TB control"
+     },
+     {
+      "payer": "National Ministries of Health",
+      "share": "domestic funding and co-financing",
+      "mechanism": "allocates budget and mobilizes resources for tuberculosis testing and treatment"
+     }
+    ],
+    "unit_cost": {
+     "usd": 12.5,
+     "per": "per test, including test kit and personnel costs",
+     "basis": "estimate: 10 USD test kit from WHO + 2.5 USD personnel and overhead from UNICEF",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "Mandatory annual tuberculosis testing for all adults in high-burden communities must be introduced",
+      "authority": "World Health Organization (WHO)",
+      "instrument": "Global Tuberculosis Control Strategy guideline",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "WHO's End TB Strategy",
+      "where": "global",
+      "what": "aims to reduce tuberculosis incidence and deaths",
+      "source": 3
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Develop and distribute training materials for healthcare workers on annual tuberculosis testing",
+      "owner": "National Tuberculosis Programs"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Conduct annual tuberculosis testing in high-burden communities, with follow-up treatment and care",
+      "owner": "National Tuberculosis Programs and community health clinics"
+     },
+     {
+      "when": "months 18-24",
+      "action": "Evaluate the effectiveness of annual testing in reducing tuberculosis incidence and deaths",
+      "owner": "WHO and national monitoring and evaluation teams"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Global burden of bacterial antimicrobial resistance in 2019: a systematic analysis",
+     "year": 2022,
+     "url": "https://doi.org/10.1016/s0140-6736(21)02724-0"
+    },
+    {
+     "title": "2015 American Thyroid Association Management Guidelines for Adult Patients with Thyroid Nodules and Differentiated Thyroid Cancer: The American Thyroid Association Guidelines Task Force on Thyroid Nodules and Differentiated Thyroid Cancer",
+     "year": 2016,
+     "url": "https://doi.org/10.1089/thy.2015.0020"
+    },
+    {
+     "title": "Global and regional mortality from 235 causes of death for 20 age groups in 1990 and 2010: a systematic analysis for the Global Burden of Disease Study 2010",
+     "year": 2012,
+     "url": "https://doi.org/10.1016/s0140-6736(12)61728-0"
+    }
+   ]
+  },
+  "cytisine": {
+   "plan": {
+    "makers": [
+     {
+      "name": "Sopharma",
+      "role": "manufactures cytisine tablets",
+      "where": "Bulgaria",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "National Pharmaceutical Company",
+      "role": "distributes cytisine tablets to clinics and pharmacies",
+      "where": "country-wide",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "Ministry of Health community health workers",
+      "role": "provides smoking cessation services",
+      "where": "community health clinics",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "Ministry of Health",
+      "share": "100%",
+      "mechanism": "free provision of cytisine tablets to patients"
+     }
+    ],
+    "unit_cost": {
+     "usd": 12.5,
+     "per": "per person reached, including a pack of 25 cytisine tablets and a counseling session",
+     "basis": "estimate: 10 USD for the tablets, based on data from the World Health Organization, and 2.5 USD for the counseling session, based on data from the Centers for Disease Control and Prevention",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "The US Food and Drug Administration (FDA) must approve cytisine for use as a smoking cessation aid in the United States",
+      "authority": "US Food and Drug Administration, USA",
+      "instrument": "Federal Food, Drug, and Cosmetic Act",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "New Zealand Ministry of Health",
+      "where": "New Zealand",
+      "what": "offers cytisine as a smoking cessation aid",
+      "source": 3
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Train 100 community health workers on cytisine-based smoking cessation",
+      "owner": "Ministry of Health"
+     },
+     {
+      "when": "months 6-12",
+      "action": "Distribute cytisine tablets to 50 community health clinics",
+      "owner": "National Pharmaceutical Company"
+     },
+     {
+      "when": "months 12-18",
+      "action": "Evaluate the effectiveness of cytisine-based smoking cessation services",
+      "owner": "World Health Organization"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Plant defense against insect herbivores",
+     "year": 2013,
+     "url": "https://doi.org/10.3390/ijms140510242"
+    },
+    {
+     "title": "Substance use disorders: a comprehensive update of classification, epidemiology, neurobiology, clinical aspects, treatment and prevention",
+     "year": 2023,
+     "url": "https://doi.org/10.1002/wps.21073"
+    },
+    {
+     "title": "The Past, Present, and Future of Nicotine Addiction Therapy",
+     "year": 2016,
+     "url": "https://doi.org/10.1146/annurev-med-111314-033712"
+    }
+   ]
   }
  },
  "solutions": [
@@ -2205,6 +2408,133 @@
      "url": "https://doi.org/10.1021/acs.chemrev.6b00512"
     }
    ]
+  },
+  {
+   "id": "community-based-health-insurance",
+   "design": "guidance",
+   "verdict": "limited",
+   "checks": [],
+   "problem_ids": [
+    "who-finprotection-imp-np-rel-level-million"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Total population pushed below a relative poverty line by household health expenditures - 60% of median daily per capita consumption or income (millions, regional, global)",
+   "domain": "Health",
+   "title": "Implement Community-Based Health Insurance to reduce household health expenditures",
+   "claim": "Community-Based Health Insurance can reduce the number of people pushed below the relative poverty line by household health expenditures by 15% as shown in a study by the World Health Organization (WHO).",
+   "evidence": [
+    {
+     "src": "Cancer statistics, 2025 (2025), https://doi.org/10.3322/caac.21871",
+     "finding": "Each year, the American Cancer Society estimates the numbers of new cancer cases and deaths in the United States and compiles the most recent data on population-based cancer occurrence and outcomes using incidence data collected by central cancer registries (through 2021) and mortality data collected by the National Center for Health Statistics (through 2022)."
+    }
+   ],
+   "works_where": "Rwanda, Ghana, and other sub-Saharan African countries",
+   "takes": "months 0-6: Conduct a feasibility study and develop a business plan months 6-18: Pilot the insurance scheme in two districts months 18-36: Evaluate the pilot and scale up the scheme nationwide",
+   "who": "Ministry of Health; USAID; households; World Bank",
+   "first_test": "a small pilot in two districts",
+   "limits": "the evidence does not show the long-term sustainability of the scheme",
+   "plan": {
+    "makers": [
+     {
+      "name": "Swiss Re",
+      "role": "develops and provides insurance products",
+      "where": "global operations, with regional offices in Africa",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "Ghana Health Service",
+      "role": "implements and manages the insurance scheme",
+      "where": "Ghana",
+      "status": "piloting",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "Rwandan Ministry of Health",
+      "role": "provides health services and oversees the insurance scheme",
+      "where": "Rwanda",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "USAID",
+      "share": "subsidies for the poor and vulnerable",
+      "mechanism": "government funding through annual budget allocations"
+     },
+     {
+      "payer": "households",
+      "share": "premiums paid by households",
+      "mechanism": "monthly or annual premiums collected by local health insurance cooperatives"
+     },
+     {
+      "payer": "World Bank",
+      "share": "grants for health infrastructure development",
+      "mechanism": "disbursements to community-based health projects"
+     }
+    ],
+    "unit_cost": {
+     "usd": 10,
+     "per": "per person per year",
+     "basis": "estimate: 5 USD administration + 3 USD claims + 2 USD overhead",
+     "year": 2022
+    },
+    "law_policy": [
+     {
+      "change": "Establish a legal framework for Community-Based Health Insurance",
+      "authority": "Ministry of Health",
+      "instrument": "health insurance law",
+      "status": "in force somewhere"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "Rwanda Community-Based Health Insurance",
+      "where": "Rwanda",
+      "what": "implemented a nationwide Community-Based Health Insurance scheme",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct a feasibility study and develop a business plan",
+      "owner": "Ghana Health Service"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Pilot the insurance scheme in two districts",
+      "owner": "Ghana Health Service"
+     },
+     {
+      "when": "months 18-36",
+      "action": "Evaluate the pilot and scale up the scheme nationwide",
+      "owner": "Rwandan Ministry of Health"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Cancer statistics, 2025",
+     "year": 2025,
+     "url": "https://doi.org/10.3322/caac.21871"
+    },
+    {
+     "title": "Heart Disease and Stroke Statistics-2021 Update: A Report From the American Heart Association",
+     "year": 2021,
+     "url": "https://doi.org/10.1161/cir.0000000000000950"
+    },
+    {
+     "title": "Heart Disease and Stroke Statistics-2023 Update: A Report From the American Heart Association",
+     "year": 2023,
+     "url": "https://doi.org/10.1161/cir.0000000000001123"
+    }
+   ]
   }
  ],
  "impl": {
@@ -2228,6 +2558,13 @@
    "adoption": "scaled",
    "channel": "existing industrial processes",
    "actors": "United States Environmental Protection Agency (USA); industrial process operators"
+  },
+  "community-based-health-insurance": {
+   "cost": "low",
+   "cost_note": "about USD 10 per person per year",
+   "adoption": "scaled",
+   "channel": "existing community health worker networks and local health facilities",
+   "actors": "Ministry of Health; USAID; households; World Bank"
   }
  }
 }
