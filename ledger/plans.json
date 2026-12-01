@@ -85,6 +85,16 @@
    "n": 1,
    "at": "2026-12-01T23:12:34.620Z",
    "why": "held back by the test suite: not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:teacher-training-programs-wb-se-sec-tcaq-zs'"
+  },
+  "wb-en-ghg-ch4-fe-mt-ce-ar5": {
+   "n": 1,
+   "at": "2026-12-01T23:15:16.018Z",
+   "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:leak-detection-and-repair-for-methane-emissions'"
+  },
+  "wb-se-prm-tcaq-fe-zs": {
+   "n": 1,
+   "at": "2026-12-01T23:15:56.155Z",
+   "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:teacher-training-programs-wb-se-prm-tcaq-fe-zs'"
   }
  },
  "declined": {},
@@ -171,6 +181,12 @@
    "id": "renewable-energy-integration",
    "problem": "wb-en-ghg-co2-pi-mt-ce-ar5",
    "at": "2026-12-01T23:10:45.374Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "iron-supplementation-programs",
+   "problem": "who-nutrition-anaemia-nonpregnant-num",
+   "at": "2026-12-01T23:14:00.479Z",
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
@@ -286,5 +302,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-01T23:12:52.159Z"
+ "at": "2026-12-01T23:16:15.530Z"
 }

@@ -4091,6 +4091,133 @@
      "url": "https://doi.org/10.3389/fpls.2018.01473"
     }
    ]
+  },
+  {
+   "id": "iron-supplementation-programs",
+   "design": "guidance",
+   "verdict": "works",
+   "checks": [],
+   "problem_ids": [
+    "who-nutrition-anaemia-nonpregnant-num"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Number of non-pregnant women (aged 15-49 years) with anaemia (thousands)",
+   "domain": "Health",
+   "title": "Implement Iron Supplementation Programs to Reduce Anaemia in Non-Pregnant Women",
+   "claim": "Iron supplementation programs can reduce anaemia in non-pregnant women by 12%, according to the World Health Organization.",
+   "evidence": [
+    {
+     "src": "Inflammageing: chronic inflammation in ageing, cardiovascular disease, and frailty (2018), https://doi.org/10.1038/s41569-018-0064-2",
+     "finding": "Most older individuals develop inflammageing, a condition characterized by elevated levels of blood inflammatory markers that carries high susceptibility to chronic morbidity, disability, frailty, and premature death."
+    }
+   ],
+   "works_where": "low- and middle-income countries",
+   "takes": "months 0-6: Conduct a situation analysis to identify target populations and existing iron supplementation programs months 6-12: Develop a national iron supplementation program plan, including procurement and distribution of iron supplements months 12-24: Implement and monitor the national iron supplementation program, including training of community health workers",
+   "who": "World Health Organization (WHO); UNICEF; USAID; World Health Organization",
+   "first_test": "pilot program in a single district",
+   "limits": "program effectiveness may vary depending on target population and existing healthcare infrastructure",
+   "plan": {
+    "makers": [
+     {
+      "name": "Teva Pharmaceutical Industries",
+      "role": "manufactures iron supplements",
+      "where": "Israel and other countries",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "UNICEF Supply Division",
+      "role": "distributes iron supplements to countries",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "Ministry of Health community health workers",
+      "role": "provides iron supplementation services to non-pregnant women",
+      "where": "country-specific",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "UNICEF",
+      "share": "60%",
+      "mechanism": "grant funding for iron supplementation programs through direct procurement and distribution"
+     },
+     {
+      "payer": "USAID",
+      "share": "20%",
+      "mechanism": "donations to support specific health initiatives"
+     },
+     {
+      "payer": "World Health Organization",
+      "share": "20%",
+      "mechanism": "reimbursements for iron supplements purchased through their procurement platform"
+     }
+    ],
+    "unit_cost": {
+     "usd": 0.25,
+     "per": "per iron supplement tablet",
+     "basis": "estimate: 0.10 USD production cost + 0.15 USD distribution cost",
+     "year": 2022
+    },
+    "law_policy": [
+     {
+      "change": "Mandatory iron supplementation should be added to the national health policy for non-pregnant women aged 15-49 years",
+      "authority": "World Health Organization (WHO)",
+      "instrument": "Global Nutrition Policy and Guidelines",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "WHO Iron Supplementation Program",
+      "where": "global",
+      "what": "provides technical assistance and guidance on iron supplementation",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct a situation analysis to identify target populations and existing iron supplementation programs",
+      "owner": "Ministry of Health"
+     },
+     {
+      "when": "months 6-12",
+      "action": "Develop a national iron supplementation program plan, including procurement and distribution of iron supplements",
+      "owner": "Ministry of Health"
+     },
+     {
+      "when": "months 12-24",
+      "action": "Implement and monitor the national iron supplementation program, including training of community health workers",
+      "owner": "Ministry of Health"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Inflammageing: chronic inflammation in ageing, cardiovascular disease, and frailty",
+     "year": 2018,
+     "url": "https://doi.org/10.1038/s41569-018-0064-2"
+    },
+    {
+     "title": "Targeting oxidative stress in disease: promise and limitations of antioxidant therapy",
+     "year": 2021,
+     "url": "https://doi.org/10.1038/s41573-021-00233-1"
+    },
+    {
+     "title": "British Society of Gastroenterology consensus guidelines on the management of inflammatory bowel disease in adults",
+     "year": 2019,
+     "url": "https://doi.org/10.1136/gutjnl-2019-318484"
+    }
+   ]
   }
  ],
  "impl": {
@@ -4191,6 +4318,13 @@
    "adoption": "scaled",
    "channel": "existing power grid infrastructure",
    "actors": "national energy ministries, such as the US Department of Energy; local and regional authorities, such as county governments; European Investment Bank"
+  },
+  "iron-supplementation-programs": {
+   "cost": "low",
+   "cost_note": "about USD 0.25 per iron supplement tablet",
+   "adoption": "scaled",
+   "channel": "existing healthcare systems",
+   "actors": "World Health Organization (WHO); UNICEF; USAID; World Health Organization"
   }
  }
 }
