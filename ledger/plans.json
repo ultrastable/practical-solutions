@@ -1,6 +1,17 @@
 {
  "schema": "ps-plans-ledger/1",
- "failed": {},
+ "failed": {
+  "kmc": {
+   "n": 1,
+   "at": "2026-12-01T21:26:56.879Z",
+   "why": "held back by the test suite: not ok 355 - every user story passes against the rendered site | error: |-"
+  },
+  "wb-se-sec-tcaq-up-fe-zs": {
+   "n": 1,
+   "at": "2026-12-01T21:27:42.801Z",
+   "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:teacher-training-programs'"
+  }
+ },
  "declined": {},
  "added": [],
  "backfilled": [
@@ -28,7 +39,12 @@
    "id": "rural-electrification",
    "at": "2026-12-01T18:22:44.978Z",
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "ors-zinc",
+   "at": "2026-12-01T21:25:52.904Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-01T21:20:45.418Z"
+ "at": "2026-12-01T21:28:05.581Z"
 }

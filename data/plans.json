@@ -599,6 +599,112 @@
     ]
    },
    "plan_sources": []
+  },
+  "ors-zinc": {
+   "plan": {
+    "makers": [
+     {
+      "name": "Jiangsu Jieneng Pharmaceutical Co., Ltd.",
+      "role": "manufactures oral rehydration salts",
+      "where": "China",
+      "status": "scaled",
+      "basis": "knowledge"
+     },
+     {
+      "name": "Zinc Alliance for Child Health",
+      "role": "supplies zinc tablets",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "UNICEF Supply Division",
+      "role": "distributes oral rehydration salts and zinc tablets to countries",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "National community health worker programmes (e.g. Ethiopia's Health Extension Worker programme)",
+      "role": "provides oral rehydration salts and zinc tablets to children",
+      "where": "countries with existing programmes",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "governments and donors (e.g. USAID, DFID)",
+      "share": "majority of costs",
+      "mechanism": "procurement and supply chain financing"
+     },
+     {
+      "payer": "households",
+      "share": "out-of-pocket expenses for treatment",
+      "mechanism": "private purchase"
+     }
+    ],
+    "unit_cost": {
+     "usd": 0.5,
+     "per": "treatment course (oral rehydration salts and zinc tablets)",
+     "basis": "estimate: 20 USD per 1000 oral rehydration salts packets + 10 USD per 1000 zinc tablets, assuming 4 packets and 10 tablets per course",
+     "year": 2022
+    },
+    "law_policy": [
+     {
+      "change": "Mandatory inclusion of zinc supplements alongside oral rehydration salts in national treatment protocols for diarrhea is required",
+      "authority": "World Health Organization (WHO)",
+      "instrument": "Guideline for the management of diarrhea in children",
+      "status": "in force somewhere"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "WHO and UNICEF",
+      "where": "globally",
+      "what": "recommended oral rehydration salts and zinc as the standard treatment for acute diarrhoea",
+      "source": 3
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct a situation analysis of existing community health worker programmes and diarrhoea treatment protocols",
+      "owner": "WHO country offices"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Develop and implement training programmes for community health workers on oral rehydration salts and zinc treatment",
+      "owner": "National community health worker programmes"
+     },
+     {
+      "when": "months 18-24",
+      "action": "Monitor and evaluate the effectiveness of oral rehydration salts and zinc treatment in reducing child mortality",
+      "owner": "UNICEF and WHO country offices"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Stress Physiology of Lactic Acid Bacteria",
+     "year": 2016,
+     "url": "https://doi.org/10.1128/mmbr.00076-15"
+    },
+    {
+     "title": "Guidelines for the management of gastroenteropancreatic neuroendocrine (including carcinoid) tumours (NETs)",
+     "year": 2012,
+     "url": "https://doi.org/10.1136/gutjnl-2011-300831"
+    },
+    {
+     "title": "Countdown to 2015: a decade of tracking progress for maternal, newborn, and child survival",
+     "year": 2016,
+     "url": "https://doi.org/10.1016/s0140-6736(15)00519-x"
+    }
+   ]
   }
  },
  "solutions": [],
