@@ -1,6 +1,37 @@
 {
  "schema": "ps-plans-ledger/1",
- "failed": {},
+ "failed": {
+  "kmc": {
+   "n": 1,
+   "at": "2026-12-01T21:20:45.417Z",
+   "why": "kept back: the test suite failed with this run's plans in place"
+  },
+  "ors-zinc": {
+   "n": 1,
+   "at": "2026-12-01T21:20:45.417Z",
+   "why": "kept back: the test suite failed with this run's plans in place"
+  },
+  "chlorine": {
+   "n": 1,
+   "at": "2026-12-01T21:20:45.417Z",
+   "why": "kept back: the test suite failed with this run's plans in place"
+  },
+  "itn": {
+   "n": 1,
+   "at": "2026-12-01T21:20:45.417Z",
+   "why": "kept back: the test suite failed with this run's plans in place"
+  },
+  "vita": {
+   "n": 1,
+   "at": "2026-12-01T21:20:45.417Z",
+   "why": "kept back: the test suite failed with this run's plans in place"
+  },
+  "teacher-training-programs": {
+   "n": 1,
+   "at": "2026-12-01T21:20:45.417Z",
+   "why": "kept back: the test suite failed with this run's plans in place"
+  }
+ },
  "declined": {},
  "added": [],
  "backfilled": [
@@ -30,5 +61,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-01T18:27:14.415Z"
+ "at": "2026-12-01T21:20:45.418Z"
 }
