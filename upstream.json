@@ -4,6 +4,7 @@
     "repo": "ultrastable/ultrastable"
   },
   "keep": {
+    "worker/src/outcomes.js": "tenant-specific: Practical Solutions' own goal metrics for the core outcome managers (the core loop is foundation/outcomewatch.py)",
     ".github/workflows/behaviour.yml": "weekly trigger for the behaviour audit of this catalogue",
     ".github/workflows/bootstrap.yml": "boots the tenant's own organisation",
     ".github/workflows/branch-cleanup.yml": "the repository standard's branch cleanup (REPO-STANDARD-1), copied from the core kit seed/.github/workflows/branch-cleanup.yml; the core is its source, so there is nothing to lift",
