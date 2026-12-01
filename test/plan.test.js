@@ -54,3 +54,9 @@ test('an entry with no plan says so instead of showing padding', () => {
   const cat = buildCatalog({ problems: null, solutions: SOLUTIONS }), s = cat.sols.find(x => !x.plan);
   assert.match(solutionPage(s, cat, 'https://x.test'), /No implementation plan yet/);
 });
+test('a backfill needs only the channel and the plan; design words are normalised, not refused', () => {
+  const full = JSON.parse(good()), slim = JSON.stringify({ delivery_channel: full.delivery_channel, plan: full.plan });
+  const r = checkPlan(slim, { ...ctx, backfill: true }); assert.ok(r.ok, r.why); assert.equal(r.entry.plan.steps.length, 3);
+  assert.equal(checkPlan(JSON.stringify({ delivery_channel: full.delivery_channel, plan: { ...full.plan, steps: [] } }), { ...ctx, backfill: true }).ok, false);
+  assert.ok(checkPlan(merge({ design: 'Randomised controlled trial', verdict: 'Works' }), ctx).ok);
+});
