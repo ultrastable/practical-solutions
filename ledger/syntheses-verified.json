@@ -1,6 +1,6 @@
 {
  "schema": "ps-syntheses-verified/1",
- "at": "2026-11-30T14:26:07.699Z",
+ "at": "2026-12-01T21:57:04.916Z",
  "entries": {
   "barbershop-hearts": {
    "status": "verified",
@@ -48,9 +48,84 @@
      "reason": "matched"
     }
    },
-   "novelty": [],
-   "novelty_error": "https://api.openalex.org/works -> HTTP 429",
-   "checked_at": "2026-11-30T14:22:26.920Z"
+   "novelty": [
+    {
+     "label": "barbershop and hypertension, Africa or Asia",
+     "total": 19,
+     "closest": [
+      {
+       "title": "Global epidemiology, health burden and effective interventions for elevated blood pressure and hypertension",
+       "year": 2021,
+       "url": "https://doi.org/10.1038/s41569-021-00559-8",
+       "hit": false
+      },
+      {
+       "title": "Addressing global disparities in blood pressure control: perspectives of the International Society of Hypertension",
+       "year": 2022,
+       "url": "https://doi.org/10.1093/cvr/cvac130",
+       "hit": false
+      },
+      {
+       "title": "Prevalence and associated factors of hypertension among Africans",
+       "year": 2026,
+       "url": "https://openalex.org/W7224141463",
+       "hit": false
+      },
+      {
+       "title": "Hypertension in Sub-Saharan Africa: Burden, Barriers and Priorities for Improving Treatment Outcomes",
+       "year": 2025,
+       "url": "https://doi.org/10.1161/circresaha.124.323889",
+       "hit": false
+      },
+      {
+       "title": "World Heart Federation Roadmap for Hypertension – A 2021 Update",
+       "year": 2021,
+       "url": "https://doi.org/10.5334/gh.1066",
+       "hit": false
+      }
+     ],
+     "possible_prior_work": false
+    },
+    {
+     "label": "hair salon and blood pressure",
+     "total": 68,
+     "closest": [
+      {
+       "title": "A Literature Synthesis of Health Promotion Research in Salons and Barbershops",
+       "year": 2014,
+       "url": "https://doi.org/10.1016/j.amepre.2014.02.007",
+       "hit": true
+      },
+      {
+       "title": "Formative Development of a Culturally Appropriate Mammography Screening Campaign for Low-Income African-American Women.",
+       "year": 2012,
+       "url": "https://openalex.org/W166737179",
+       "hit": false
+      },
+      {
+       "title": "A pilot study to examine the feasibility of involving urban beauty salons and stylists in a social marketing campaign aimed at improving calcium consumption among low income, African-American and Hispanic children",
+       "year": 2008,
+       "url": "https://doi.org/10.7282/t3v1254t",
+       "hit": true
+      },
+      {
+       "title": "Reckoning Time in the Barber Shop:A Qualitative Study of a Barber Navigating Time, Temporality, and Rhythm",
+       "year": 2014,
+       "url": "https://openalex.org/W2243527285",
+       "hit": true
+      },
+      {
+       "title": "Stay Beautiful -- Stay Alive: Assessing the Receptivity of African American Beauty Salon Owners to the Integration of Breast Cancer Intervention Programs into Salon Operations",
+       "year": 2013,
+       "url": "https://openalex.org/W45837067",
+       "hit": true
+      }
+     ],
+     "possible_prior_work": true
+    }
+   ],
+   "novelty_error": null,
+   "checked_at": "2026-12-01T21:55:33.803Z"
   },
   "expectation-framing-hearts": {
    "status": "verified",
@@ -147,15 +222,15 @@
        "hit": false
       },
       {
-       "title": "Assessing implementation outcomes from studies addressing medication adherence for hypertension management in Sub-Saharan Africa: a systematic review",
-       "year": 2025,
-       "url": "https://doi.org/10.1186/s12889-025-24438-w",
-       "hit": false
-      },
-      {
        "title": "Diabetes in sub-Saharan Africa: from clinical care to health policy",
        "year": 2017,
        "url": "https://doi.org/10.1016/s2213-8587(17)30181-x",
+       "hit": false
+      },
+      {
+       "title": "Assessing implementation outcomes from studies addressing medication adherence for hypertension management in Sub-Saharan Africa: a systematic review",
+       "year": 2025,
+       "url": "https://doi.org/10.1186/s12889-025-24438-w",
        "hit": false
       },
       {
@@ -175,7 +250,7 @@
     }
    ],
    "novelty_error": null,
-   "checked_at": "2026-11-30T14:25:19.286Z"
+   "checked_at": "2026-12-01T21:56:00.187Z"
   },
   "elder-teaching-at-the-right-level": {
    "status": "verified",
@@ -229,7 +304,7 @@
    "novelty": [
     {
      "label": "older adult volunteers delivering foundational learning in low-income countries",
-     "total": 681,
+     "total": 682,
      "closest": [
       {
        "title": "Literacy and numeracy support for homeless adults",
@@ -266,7 +341,7 @@
     },
     {
      "label": "Teaching at the Right Level and older volunteers",
-     "total": 46978,
+     "total": 47068,
      "closest": [
       {
        "title": "Self-growth, wellbeing and volunteering - Implications for social prescribing: A qualitative study",
@@ -303,7 +378,7 @@
     }
    ],
    "novelty_error": null,
-   "checked_at": "2026-11-30T14:25:53.854Z"
+   "checked_at": "2026-12-01T21:56:24.385Z"
   },
   "kmc-ors-zinc": {
    "status": "failed",
@@ -369,7 +444,7 @@
     }
    ],
    "novelty_error": null,
-   "checked_at": "2026-11-30T14:25:59.269Z"
+   "checked_at": "2026-12-01T21:56:40.197Z"
   },
   "itn-tarl": {
    "status": "failed",
@@ -439,7 +514,7 @@
     }
    ],
    "novelty_error": null,
-   "checked_at": "2026-11-30T14:26:07.699Z"
+   "checked_at": "2026-12-01T21:57:04.916Z"
   }
  },
  "errors": []
