@@ -4,7 +4,7 @@
   "tenant-ps-web": {
    "script": "tenant-ps-web",
    "found": true,
-   "sha256": "dfc4b887840744d938f45561cd00c0f879c3a8134796a68f447b1df0f753a706",
+   "sha256": "8cb7a6b692ec7e9d91853d423cac650b0d74812336f0d572b3b174f40741ac0d",
    "bindings": [
     {
      "type": "ai",
@@ -37,8 +37,8 @@
    "compat_date": "2026-10-01",
    "compat_flags": [],
    "deployment": {
-    "id": "ea630ae7-6eef-44ee-a881-1e1426c0a10c",
-    "created_on": "2026-12-01T17:33:14.147565Z"
+    "id": "79f0661d-a8fb-495b-8ce5-731827f9819a",
+    "created_on": "2026-12-01T18:26:47.069787Z"
    },
    "read_errors": []
   },
