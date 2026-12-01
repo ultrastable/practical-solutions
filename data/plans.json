@@ -129,6 +129,111 @@
      "url": "https://doi.org/none"
     }
    ]
+  },
+  "immunisation": {
+   "plan": {
+    "makers": [
+     {
+      "name": "Sanofi Pasteur",
+      "role": "manufactures vaccines",
+      "where": "France and USA factories, shipped to India",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "Indian government medical stores",
+      "role": "stores and distributes vaccines to states",
+      "where": "India",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "Indian government community health workers",
+      "role": "runs immunisation camps",
+      "where": "India",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "Indian government",
+      "share": "full cost of vaccines and camps",
+      "mechanism": "budget allocation"
+     },
+     {
+      "payer": "parents",
+      "share": "small incentive cost",
+      "mechanism": "in-kind provision of food or household items"
+     }
+    ],
+    "unit_cost": {
+     "usd": 15,
+     "per": "per child immunised",
+     "basis": "estimate: 10 USD vaccine cost + 5 USD camp and incentive cost",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "Allow non-financial incentives for immunisation",
+      "authority": "Ministry of Health and Family Welfare",
+      "instrument": "Immunisation Programme Guidelines",
+      "status": "in force somewhere"
+     },
+     {
+      "change": "Increase budget allocation for immunisation programmes",
+      "authority": "Finance Ministry",
+      "instrument": "Annual Budget Act",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "WHO Expanded Programme on Immunization",
+      "where": "multiple countries",
+      "what": "supports immunisation programmes",
+      "source": 1
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-3",
+      "action": "Identify areas with low immunisation coverage",
+      "owner": "Indian government health department"
+     },
+     {
+      "when": "months 3-6",
+      "action": "Train community health workers on immunisation camp management",
+      "owner": "Indian government health department"
+     },
+     {
+      "when": "months 6-12",
+      "action": "Pilot immunisation camps with incentives in selected areas",
+      "owner": "Indian government health department"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Interventions for preventing obesity in children",
+     "year": 2019,
+     "url": "https://doi.org/10.1002/14651858.cd001871.pub4"
+    },
+    {
+     "title": "Improving immunisation coverage in rural India: clustered randomised controlled evaluation of immunisation campaigns with and without incentives",
+     "year": 2010,
+     "url": "https://doi.org/10.1136/bmj.c2220"
+    },
+    {
+     "title": "Implementation strategies for health systems in low-income countries: an overview of systematic reviews",
+     "year": 2017,
+     "url": "https://doi.org/10.1002/14651858.cd011086.pub2"
+    }
+   ]
   }
  },
  "solutions": [],
