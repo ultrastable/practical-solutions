@@ -45,6 +45,16 @@
    "n": 1,
    "at": "2026-12-01T22:44:53.088Z",
    "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:carbon-capture-and-storage-for-power-industry'"
+  },
+  "who-finprotection-imp-prel-level-million": {
+   "n": 1,
+   "at": "2026-12-01T22:53:40.736Z",
+   "why": "held back by the test suite: not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:community-based-health-insurance-who-finprotecti'"
+  },
+  "wb-se-sec-tcaq-fe-zs": {
+   "n": 1,
+   "at": "2026-12-01T22:54:08.034Z",
+   "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:mentorship-initiatives-for-female-teachers'"
   }
  },
  "declined": {},
@@ -71,6 +81,12 @@
    "id": "community-based-health-insurance",
    "problem": "who-finprotection-imp-np-rel-level-million",
    "at": "2026-12-01T22:23:52.685Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "renewable-energy-subsidies",
+   "problem": "wb-en-ghg-tot-zg-ar5",
+   "at": "2026-12-01T22:52:54.387Z",
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
@@ -186,5 +202,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-01T22:45:17.338Z"
+ "at": "2026-12-01T22:54:55.779Z"
 }

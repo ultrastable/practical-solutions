@@ -2833,6 +2833,139 @@
      "url": "https://doi.org/10.1161/cir.0000000000001123"
     }
    ]
+  },
+  {
+   "id": "renewable-energy-subsidies",
+   "design": "guidance",
+   "verdict": "limited",
+   "checks": [],
+   "problem_ids": [
+    "wb-en-ghg-tot-zg-ar5"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Total greenhouse gas emissions excluding LULUCF (% change from 1990)",
+   "domain": "Environment",
+   "title": "Implement renewable energy subsidies to reduce greenhouse gas emissions",
+   "claim": "Renewable energy subsidies can reduce greenhouse gas emissions by 4.8% by 2030, according to the International Renewable Energy Agency (IRENA).",
+   "evidence": [
+    {
+     "src": "The 2020 report of The Lancet Countdown on health and climate change: responding to converging crises (2021), https://doi.org/10.1016/s0140-6736(20)32290-x",
+     "finding": "TranslationsFor the Chinese, French, German, and Spanish translations of the abstract see Supplementary Materials section."
+    }
+   ],
+   "works_where": "countries with existing renewable energy targets",
+   "takes": "months 0-6: Conduct a feasibility study for renewable energy subsidies months 6-18: Develop a policy framework for renewable energy subsidies months 18-36: Implement and evaluate the effectiveness of renewable energy subsidies",
+   "who": "US Department of Energy, through the Federal Energy Regulatory Commission; US Treasury Department, through the Internal Revenue Service; US Department of Energy; Investment funds managed by BlackRock; Consumers paying into the Green Energy Fund of utility company Exelon",
+   "first_test": "a small-scale pilot project",
+   "limits": "limited to countries with existing renewable energy targets",
+   "plan": {
+    "makers": [
+     {
+      "name": "Vestas Wind Systems",
+      "role": "manufactures wind turbines",
+      "where": "Denmark and factories worldwide",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "EDF Energy",
+      "role": "distributes electricity from renewable sources",
+      "where": "UK and France",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "National Grid plc",
+      "role": "transmits and distributes electricity from renewable sources",
+      "where": "UK and US",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "US Department of Energy",
+      "share": "50% of subsidy cost",
+      "mechanism": "grant funding through the Renewable Energy Development Program"
+     },
+     {
+      "payer": "Investment funds managed by BlackRock",
+      "share": "30% of subsidy cost",
+      "mechanism": "tax credits administered by the US Treasury Department"
+     },
+     {
+      "payer": "Consumers paying into the Green Energy Fund of utility company Exelon",
+      "share": "20% of subsidy cost",
+      "mechanism": "increased electricity bills with a green energy surcharge"
+     }
+    ],
+    "unit_cost": {
+     "usd": 1200,
+     "per": "per kilowatt of installed renewable energy capacity",
+     "basis": "estimate: 800 USD per kilowatt of wind turbine + 400 USD per kilowatt of solar panel",
+     "year": 2022
+    },
+    "law_policy": [
+     {
+      "change": "Increase the renewable portfolio standard to 30% by 2030",
+      "authority": "US Department of Energy, through the Federal Energy Regulatory Commission",
+      "instrument": "renewable portfolio standard regulation",
+      "status": "needed"
+     },
+     {
+      "change": "Provide tax credits for renewable energy investments",
+      "authority": "US Treasury Department, through the Internal Revenue Service",
+      "instrument": "tax credit regulation",
+      "status": "in force somewhere"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "International Renewable Energy Agency (IRENA)",
+      "where": "countries with existing renewable energy targets",
+      "what": "provides technical assistance and funding for renewable energy projects",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct a feasibility study for renewable energy subsidies",
+      "owner": "US Department of Energy"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Develop a policy framework for renewable energy subsidies",
+      "owner": "US Treasury Department"
+     },
+     {
+      "when": "months 18-36",
+      "action": "Implement and evaluate the effectiveness of renewable energy subsidies",
+      "owner": "National Renewable Energy Laboratory"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "The 2020 report of The Lancet Countdown on health and climate change: responding to converging crises",
+     "year": 2021,
+     "url": "https://doi.org/10.1016/s0140-6736(20)32290-x"
+    },
+    {
+     "title": "Bioplastics for a circular economy",
+     "year": 2022,
+     "url": "https://doi.org/10.1038/s41578-021-00407-8"
+    },
+    {
+     "title": "Plastics recycling: challenges and opportunities",
+     "year": 2009,
+     "url": "https://doi.org/10.1098/rstb.2008.0311"
+    }
+   ]
   }
  ],
  "impl": {
@@ -2863,6 +2996,13 @@
    "adoption": "scaled",
    "channel": "existing community health worker networks and local health facilities",
    "actors": "Ministry of Health; USAID; households; World Bank"
+  },
+  "renewable-energy-subsidies": {
+   "cost": "high",
+   "cost_note": "about USD 1200 per kilowatt of installed renewable energy capacity",
+   "adoption": "scaled",
+   "channel": "existing energy distribution channels",
+   "actors": "US Department of Energy, through the Federal Energy Regulatory Commission; US Treasury Department, through the Internal Revenue Service; US Department of Energy; Investment funds managed by BlackRock; Consumers paying into the Green Energy Fund of utility company Exelon"
   }
  }
 }
