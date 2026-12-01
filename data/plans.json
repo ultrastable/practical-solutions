@@ -417,6 +417,188 @@
      "url": "https://doi.org/10.1136/bmj.b2700"
     }
    ]
+  },
+  "helmets": {
+   "plan": {
+    "makers": [
+     {
+      "name": "Shoei Co. Ltd.",
+      "role": "manufactures helmets",
+      "where": "Japan and US factories, shipped worldwide",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "Honda motorcycle dealerships",
+      "role": "sells helmets to motorcyclists",
+      "where": "worldwide, through local dealers",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "Local traffic police",
+      "role": "enforces helmet law",
+      "where": "worldwide, through local police departments",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "Motorcyclists",
+      "share": "100%",
+      "mechanism": "out-of-pocket purchase"
+     },
+     {
+      "payer": "USAID",
+      "share": "50% subsidy for low-income motorcyclists",
+      "mechanism": "voucher programme"
+     }
+    ],
+    "unit_cost": {
+     "usd": 25,
+     "per": "per helmet",
+     "basis": "estimate: 15 USD manufacturing cost + 10 USD distribution and retail",
+     "year": 2022
+    },
+    "law_policy": [
+     {
+      "change": "Mandatory helmet law",
+      "authority": "Department of Transportation",
+      "instrument": "Federal Motor Vehicle Safety Standard",
+      "status": "in force somewhere"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "National Highway Traffic Safety Administration (NHTSA)",
+      "where": "United States",
+      "what": "enforces federal helmet standards",
+      "source": 3
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Meet with Department of Transportation to discuss mandatory helmet law",
+      "owner": "National Highway Traffic Safety Administration (NHTSA)"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Conduct public awareness campaign on importance of helmets",
+      "owner": "Centers for Disease Control and Prevention (CDC)"
+     },
+     {
+      "when": "months 18-24",
+      "action": "Evaluate effectiveness of helmet law and awareness campaign",
+      "owner": "World Health Organization (WHO)"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "The e-merging e-pidemic of e-scooters",
+     "year": 2019,
+     "url": "https://doi.org/10.1136/tsaco-2019-000337"
+    },
+    {
+     "title": "The relationships between democratic experience, adult health, and cause-specific mortality in 170 countries between 1980 and 2016: an observational analysis",
+     "year": 2019,
+     "url": "https://doi.org/10.1016/s0140-6736(19)30235-1"
+    },
+    {
+     "title": "Injury prevention and the attainment of child and adolescent health",
+     "year": 2009,
+     "url": "https://doi.org/10.2471/blt.08.059808"
+    }
+   ]
+  },
+  "rural-electrification": {
+   "plan": {
+    "makers": [
+     {
+      "name": "ABB Ltd",
+      "role": "supplies electrical grid equipment",
+      "where": "factories in Europe and Asia, shipped to Africa",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "Rural Electrification Agency (REA)",
+      "role": "implements rural electrification projects",
+      "where": "Tanzania",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "Tanzania Electric Supply Company (TANESCO)",
+      "role": "provides electricity distribution services",
+      "where": "Tanzania",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "household beneficiaries",
+      "share": "connection costs spread over 5 years",
+      "mechanism": "subsidized connection fees"
+     },
+     {
+      "payer": "World Bank energy access fund",
+      "share": "50% of connection costs",
+      "mechanism": "grant financing for rural electrification"
+     }
+    ],
+    "unit_cost": {
+     "usd": 500,
+     "per": "per rural household connection",
+     "basis": "estimate: 300 USD grid extension + 200 USD connection materials",
+     "year": 2022
+    },
+    "law_policy": [
+     {
+      "change": "Streamline permitting process for rural electrification projects",
+      "authority": "Ministry of Energy and Minerals",
+      "instrument": "Energy Act amendment",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "World Bank Energy Access Program",
+      "where": "Sub-Saharan Africa",
+      "what": "provides funding for energy access projects",
+      "source": 0
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct feasibility studies for rural electrification projects",
+      "owner": "Rural Electrification Agency (REA)"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Implement subsidized connection programme for 1000 rural households",
+      "owner": "TANESCO"
+     },
+     {
+      "when": "months 18-24",
+      "action": "Evaluate programme impact on household income and energy access",
+      "owner": "World Bank energy access team"
+     }
+    ]
+   },
+   "plan_sources": []
   }
  },
  "solutions": [],

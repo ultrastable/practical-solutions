@@ -30,6 +30,26 @@
    "n": 1,
    "at": "2026-12-01T18:13:55.241Z",
    "why": "backfill refused: unit_cost needs usd > 0, what it is per, and a basis"
+  },
+  "friendship-bench": {
+   "n": 1,
+   "at": "2026-12-01T18:20:13.239Z",
+   "why": "backfill refused: each law_policy entry needs a change, a named authority, an instrument and a status of needed / in force somewhere / none needed"
+  },
+  "wb-se-sec-tcaq-up-fe-zs": {
+   "n": 1,
+   "at": "2026-12-01T18:24:43.232Z",
+   "why": "each payer needs a named payer, a share and a mechanism"
+  },
+  "wb-en-ghg-ch4-zg-ar5": {
+   "n": 1,
+   "at": "2026-12-01T18:26:20.571Z",
+   "why": "the answer was not JSON"
+  },
+  "who-finprotection-imp-np-rel-level-million": {
+   "n": 1,
+   "at": "2026-12-01T18:27:14.415Z",
+   "why": "evidence names a source that was not given"
   }
  },
  "declined": {},
@@ -49,7 +69,17 @@
    "id": "hypertension",
    "at": "2026-12-01T18:14:50.682Z",
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "helmets",
+   "at": "2026-12-01T18:21:26.043Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "rural-electrification",
+   "at": "2026-12-01T18:22:44.978Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-01T18:14:50.683Z"
+ "at": "2026-12-01T18:27:14.415Z"
 }
