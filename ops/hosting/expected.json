@@ -1,14 +1,14 @@
 {
  "tenant-ps-core": {
-  "sha256": "4a34ac8b90f0fcd12fe433f6d8262fa970302d85a71c90afda4eea1532219387",
-  "sha": "f486d3cd6278cfd72b883bfdb14156da9c527212"
+  "sha256": "5bf73eb076f902a38637da4b2f05aabd19fa083e024ac2c3d4ef1e8a267d3c3b",
+  "sha": "40fcc2a29446976825784cffb8e4b373c91f4467"
  },
  "tenant-ps-llm": {
   "sha256": "6f2b7904513fd79a00c698ed3086cb75eac79041e15c2ee6675dfc74668a908a",
   "sha": "0007f80f7131413bcebe66d283daa7cfaa345e72"
  },
  "tenant-ps-web": {
-  "sha256": "87adbd5bb330b541c795a5b1b02dcd9bce6f2ac7c1cf6ab51c068feb73009554",
-  "sha": "f5dcfa8117135f20df2d69e6d661ac3131a72bcb"
+  "sha256": "dfc4b887840744d938f45561cd00c0f879c3a8134796a68f447b1df0f753a706",
+  "sha": "f486d3cd6278cfd72b883bfdb14156da9c527212"
  }
 }
