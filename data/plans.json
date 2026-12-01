@@ -2228,6 +2228,111 @@
      "url": "https://doi.org/10.1161/cir.0000000000001123"
     }
    ]
+  },
+  "reducing-newborn-deaths": {
+   "plan": {
+    "makers": [
+     {
+      "name": "UNICEF Supply Division",
+      "role": "procures and supplies newborn care equipment",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "WHO logistics team",
+      "role": "distributes newborn care equipment to countries",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "Ministry of Health community health worker programme",
+      "role": "provides newborn care services",
+      "where": "countries with high newborn mortality",
+      "status": "piloting",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "USAID",
+      "share": "major donor",
+      "mechanism": "grant funding"
+     },
+     {
+      "payer": "GAVI, the Vaccine Alliance",
+      "share": "vaccine and equipment funding",
+      "mechanism": "co-financing with governments"
+     }
+    ],
+    "unit_cost": {
+     "usd": 15,
+     "per": "per newborn care kit",
+     "basis": "estimate: 10 USD equipment + 5 USD training",
+     "year": 2023
+    },
+    "law_policy": [
+     {
+      "change": "Increase funding for newborn care in national budgets",
+      "authority": "Ministry of Finance",
+      "instrument": "annual budget allocation",
+      "status": "needed"
+     },
+     {
+      "change": "Implement policies to support community health worker programmes",
+      "authority": "Ministry of Health",
+      "instrument": "health policy guidelines",
+      "status": "in force somewhere"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "Save the Children",
+      "where": "countries with high newborn mortality",
+      "what": "newborn care programmes",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct a situational analysis of newborn care services in target countries",
+      "owner": "UNICEF country offices"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Develop and implement a newborn care training programme for community health workers",
+      "owner": "WHO and Ministry of Health"
+     },
+     {
+      "when": "months 18-24",
+      "action": "Monitor and evaluate the effectiveness of the newborn care programme",
+      "owner": "independent evaluator"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Global burden of 369 diseases and injuries in 204 countries and territories, 1990-2019: a systematic analysis for the Global Burden of Disease Study 2019",
+     "year": 2020,
+     "url": "https://doi.org/10.1016/s0140-6736(20)30925-9"
+    },
+    {
+     "title": "Global burden of bacterial antimicrobial resistance in 2019: a systematic analysis",
+     "year": 2022,
+     "url": "https://doi.org/10.1016/s0140-6736(21)02724-0"
+    },
+    {
+     "title": "Global and regional mortality from 235 causes of death for 20 age groups in 1990 and 2010: a systematic analysis for the Global Burden of Disease Study 2010",
+     "year": 2012,
+     "url": "https://doi.org/10.1016/s0140-6736(12)61728-0"
+    }
+   ]
   }
  },
  "solutions": [
