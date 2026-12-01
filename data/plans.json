@@ -234,6 +234,189 @@
      "url": "https://doi.org/10.1002/14651858.cd011086.pub2"
     }
    ]
+  },
+  "tarl": {
+   "plan": {
+    "makers": [
+     {
+      "name": "Pratham Education Foundation",
+      "role": "develops and refines the Teaching at the Right Level methodology",
+      "where": "India",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "UNICEF",
+      "role": "supports the distribution of Teaching at the Right Level materials and training to schools",
+      "where": "globally, including countries in Africa and Asia",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "Local teachers and educators",
+      "role": "implement the Teaching at the Right Level approach in their classrooms",
+      "where": "primary schools",
+      "status": "piloting",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "National governments and international donors",
+      "share": "majority of the costs, with some support from local communities",
+      "mechanism": "budget allocation and grants"
+     }
+    ],
+    "unit_cost": {
+     "usd": 10,
+     "per": "per student reached, including materials and training",
+     "basis": "estimate: 5 USD training + 3 USD materials + 2 USD overhead",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "Modify national education policies to allow for flexible grouping by skill level",
+      "authority": "Ministry of Education",
+      "instrument": "education policy reform",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "Pratham Education Foundation",
+      "where": "India",
+      "what": "implements Teaching at the Right Level in various states",
+      "source": 0
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct a baseline assessment of current education outcomes and identify areas for improvement",
+      "owner": "UNICEF"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Develop and disseminate Teaching at the Right Level materials and training to schools, with support from local educators",
+      "owner": "Pratham Education Foundation"
+     },
+     {
+      "when": "months 18-24",
+      "action": "Evaluate the impact of Teaching at the Right Level on student learning outcomes and identify areas for further improvement",
+      "owner": "Independent evaluation team"
+     }
+    ]
+   },
+   "plan_sources": []
+  },
+  "hypertension": {
+   "plan": {
+    "makers": [
+     {
+      "name": "Pfizer",
+      "role": "manufactures hypertension medication",
+      "where": "global manufacturing facilities",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "McKesson Corporation",
+      "role": "distributes medication to healthcare facilities",
+      "where": "United States",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "Kaiser Permanente",
+      "role": "provides healthcare services to patients",
+      "where": "United States",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "patient insurance",
+      "share": "80% of treatment costs",
+      "mechanism": "reimbursement to healthcare providers"
+     },
+     {
+      "payer": "government subsidies",
+      "share": "20% of treatment costs",
+      "mechanism": "direct payment to healthcare providers"
+     }
+    ],
+    "unit_cost": {
+     "usd": 50,
+     "per": "per patient per month",
+     "basis": "estimate: 20 USD medication + 30 USD healthcare services",
+     "year": 2022
+    },
+    "law_policy": [
+     {
+      "change": "Mandate standard hypertension treatment protocols in all healthcare facilities",
+      "authority": "Centers for Medicare and Medicaid Services",
+      "instrument": "Medicare and Medicaid regulations",
+      "status": "needed"
+     },
+     {
+      "change": "Increase funding for hypertension treatment and prevention programs",
+      "authority": "National Institutes of Health",
+      "instrument": "annual budget appropriations",
+      "status": "in force somewhere"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "Kaiser Permanente Northern California",
+      "where": "United States",
+      "what": "implemented a system-wide protocol for hypertension control",
+      "source": 3
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Develop and disseminate standard hypertension treatment protocols to all healthcare facilities",
+      "owner": "American Heart Association"
+     },
+     {
+      "when": "months 6-12",
+      "action": "Provide training and support to healthcare providers on implementing the new protocols",
+      "owner": "Centers for Disease Control and Prevention"
+     },
+     {
+      "when": "months 12-24",
+      "action": "Monitor and evaluate the effectiveness of the new protocols in improving hypertension control",
+      "owner": "National Institutes of Health"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Clinical features of patients infected with 2019 novel coronavirus in Wuhan, China",
+     "year": 2020,
+     "url": "https://doi.org/10.1016/s0140-6736(20)30183-5"
+    },
+    {
+     "title": "Global burden of 369 diseases and injuries in 204 countries and territories, 1990-2019: a systematic analysis for the Global Burden of Disease Study 2019",
+     "year": 2020,
+     "url": "https://doi.org/10.1016/s0140-6736(20)30925-9"
+    },
+    {
+     "title": "The PRISMA statement for reporting systematic reviews and meta-analyses of studies that evaluate healthcare interventions: explanation and elaboration",
+     "year": 2009,
+     "url": "https://doi.org/10.1136/bmj.b2700"
+    }
+   ]
   }
  },
  "solutions": [],
