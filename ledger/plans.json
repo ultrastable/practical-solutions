@@ -1,62 +1,6 @@
 {
  "schema": "ps-plans-ledger/1",
- "failed": {
-  "kmc": {
-   "n": 1,
-   "at": "2026-12-01T17:55:53.068Z",
-   "why": "backfill refused: each law_policy entry needs a change, a named authority, an instrument and a status of needed / in force somewhere / none needed"
-  },
-  "ors-zinc": {
-   "n": 1,
-   "at": "2026-12-01T17:56:22.818Z",
-   "why": "backfill refused: a unit cost not taken from a source must be \"estimate:\" with the arithmetic (at least two numbers)"
-  },
-  "chlorine": {
-   "n": 1,
-   "at": "2026-12-01T17:56:55.560Z",
-   "why": "backfill refused: each payer needs a named payer, a share and a mechanism"
-  },
-  "itn": {
-   "n": 1,
-   "at": "2026-12-01T17:57:16.001Z",
-   "why": "backfill refused: service: \"Local health workers\" is a category, not a named actor"
-  },
-  "tarl": {
-   "n": 1,
-   "at": "2026-12-01T17:58:00.665Z",
-   "why": "backfill refused: each payer needs a named payer, a share and a mechanism"
-  },
-  "vita": {
-   "n": 1,
-   "at": "2026-12-01T17:58:38.666Z",
-   "why": "backfill refused: a unit cost not taken from a source must be \"estimate:\" with the arithmetic (at least two numbers)"
-  },
-  "cash": {
-   "n": 1,
-   "at": "2026-12-01T17:59:06.758Z",
-   "why": "backfill refused: a unit cost not taken from a source must be \"estimate:\" with the arithmetic (at least two numbers)"
-  },
-  "hypertension": {
-   "n": 1,
-   "at": "2026-12-01T17:59:50.793Z",
-   "why": "backfill refused: a unit cost not taken from a source must be \"estimate:\" with the arithmetic (at least two numbers)"
-  },
-  "friendship-bench": {
-   "n": 1,
-   "at": "2026-12-01T18:01:16.904Z",
-   "why": "backfill refused: each payer needs a named payer, a share and a mechanism"
-  },
-  "helmets": {
-   "n": 1,
-   "at": "2026-12-01T18:01:55.488Z",
-   "why": "backfill refused: unit_cost needs usd > 0, what it is per, and a basis"
-  },
-  "rural-electrification": {
-   "n": 1,
-   "at": "2026-12-01T18:02:11.321Z",
-   "why": "backfill refused: a unit cost not taken from a source must be \"estimate:\" with the arithmetic (at least two numbers)"
-  }
- },
+ "failed": {},
  "declined": {},
  "added": [],
  "backfilled": [
