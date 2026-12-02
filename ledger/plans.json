@@ -140,6 +140,16 @@
    "n": 1,
    "at": "2026-12-02T03:57:29.178Z",
    "why": "padding phrase \"capacity building\" carries no action"
+  },
+  "wb-dt-oda-odat-gi-zs": {
+   "n": 1,
+   "at": "2026-12-02T04:03:30.947Z",
+   "why": "padding phrase \"capacity building\" carries no action"
+  },
+  "who-nutoverweightprev": {
+   "n": 1,
+   "at": "2026-12-02T04:05:01.119Z",
+   "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:school-based-physical-activity-interventions' | not ok 366 - posts follow the hierarchy, sound human, end on a question, carry th"
   }
  },
  "declined": {},
@@ -335,6 +345,18 @@
    "problem": "wb-sl-emp-vuln-fe-zs",
    "at": "2026-12-02T03:58:05.495Z",
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "manure-management-practices",
+   "problem": "wb-en-ghg-ch4-ag-mt-ce-ar5",
+   "at": "2026-12-02T03:59:42.091Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "job-training-programs",
+   "problem": "wb-sl-emp-vuln-zs",
+   "at": "2026-12-02T04:04:03.469Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
  "backfilled": [
@@ -449,5 +471,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-02T03:58:05.495Z"
+ "at": "2026-12-02T04:05:38.878Z"
 }

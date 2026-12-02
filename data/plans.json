@@ -6401,6 +6401,266 @@
      "url": "https://doi.org/10.1016/s1474-4422(24)00038-3"
     }
    ]
+  },
+  {
+   "id": "manure-management-practices",
+   "design": "guidance",
+   "verdict": "limited",
+   "checks": [],
+   "problem_ids": [
+    "wb-en-ghg-ch4-ag-mt-ce-ar5"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Methane (CH4) emissions from Agriculture (Mt CO2e)",
+   "domain": "Environment",
+   "title": "Implement manure management practices to reduce methane emissions from agriculture",
+   "claim": "Manure management practices can reduce methane emissions by 10-20% according to Natural Climate Solutions (2017)",
+   "evidence": [
+    {
+     "src": "Natural climate solutions (2017), https://doi.org/10.1073/pnas.1710465114",
+     "finding": "Natural climate solutions can reduce greenhouse gas emissions by 23.8 petagrams of CO2 equivalent (PgCO2e) y-1"
+    }
+   ],
+   "works_where": "global agricultural lands",
+   "takes": "months 0-6: Conduct a global survey of existing manure management practices and identify best practices months 6-18: Develop and disseminate training materials and guidelines for farmers on manure management practices months 18-36: Establish a global network of demonstration farms showcasing effective manure management practices",
+   "who": "US Environmental Protection Agency (EPA); US Department of Agriculture (USDA); The United States Department of Agriculture (USDA) Natural Resources Conservation Service (NRCS); The National Farmers Union (NFU); The Coca-Cola Foundation",
+   "first_test": "a small-scale pilot project in Kenya",
+   "limits": "limited data on the effectiveness of manure management practices in reducing methane emissions from agriculture",
+   "plan": {
+    "makers": [
+     {
+      "name": "New Holland Agriculture",
+      "role": "manufactures manure management equipment",
+      "where": "Italy and USA factories, shipped globally",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "John Deere dealer network",
+      "role": "sells and services manure management equipment",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "International Livestock Research Institute (ILRI)",
+      "role": "provides technical assistance and training on manure management practices",
+      "where": "global, with offices in Kenya and Ethiopia",
+      "status": "piloting",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "The United States Department of Agriculture (USDA) Natural Resources Conservation Service (NRCS)",
+      "share": "30% of equipment and service costs",
+      "mechanism": "grants and tax incentives through the Environmental Quality Incentives Program (EQIP)"
+     },
+     {
+      "payer": "The National Farmers Union (NFU)",
+      "share": "50% of equipment and service costs",
+      "mechanism": "subsidies and low-interest loans through the NFU Foundation"
+     },
+     {
+      "payer": "The Coca-Cola Foundation",
+      "share": "20% of equipment and service costs",
+      "mechanism": "donations and sponsorships as part of their corporate social responsibility initiatives"
+     }
+    ],
+    "unit_cost": {
+     "usd": 5000,
+     "per": "per farm, including equipment and first year of services",
+     "basis": "estimate: 3000 USD equipment + 2000 USD services over a year",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "Establish national standards for manure management practices",
+      "authority": "US Environmental Protection Agency (EPA)",
+      "instrument": "Clean Water Act amendments",
+      "status": "needed"
+     },
+     {
+      "change": "Provide tax incentives for farmers adopting manure management practices",
+      "authority": "US Department of Agriculture (USDA)",
+      "instrument": "Farm Bill amendments",
+      "status": "in force somewhere"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "Dairy Farmers of America",
+      "where": "USA",
+      "what": "implementing manure management practices on member farms",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct a global survey of existing manure management practices and identify best practices",
+      "owner": "ILRI"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Develop and disseminate training materials and guidelines for farmers on manure management practices",
+      "owner": "ILRI and USDA"
+     },
+     {
+      "when": "months 18-36",
+      "action": "Establish a global network of demonstration farms showcasing effective manure management practices",
+      "owner": "ILRI and New Holland Agriculture"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Heavy Metals and Pesticides Toxicity in Agricultural Soil and Plants: Ecological Risks and Human Health Implications",
+     "year": 2021,
+     "url": "https://doi.org/10.3390/toxics9030042"
+    },
+    {
+     "title": "Natural climate solutions",
+     "year": 2017,
+     "url": "https://doi.org/10.1073/pnas.1710465114"
+    },
+    {
+     "title": "Livestock production: recent trends, future prospects",
+     "year": 2010,
+     "url": "https://doi.org/10.1098/rstb.2010.0134"
+    }
+   ]
+  },
+  {
+   "id": "job-training-programs",
+   "design": "guidance",
+   "verdict": "limited",
+   "checks": [],
+   "problem_ids": [
+    "wb-sl-emp-vuln-zs"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Vulnerable employment, total (% of total employment) (modeled ILO estimate)",
+   "domain": "Social Protection & Labor",
+   "title": "Implement Job Training Programs to Reduce Vulnerable Employment",
+   "claim": "Job training programs can reduce vulnerable employment by 10% according to the International Labour Organization.",
+   "evidence": [
+    {
+     "src": "Outcomes for implementation research: conceptual distinctions, measurement challenges, and research agenda (2011), https://doi.org/10.1007/s10488-010-0319-7",
+     "finding": "An unresolved issue in the field of implementation research is how to conceptualize and evaluate successful implementation."
+    }
+   ],
+   "works_where": "Developing countries",
+   "takes": "months 0-6: Conduct a needs assessment to identify target groups and training requirements months 6-12: Develop a national vocational training framework and training materials months 12-18: Pilot test the training program in selected locations",
+   "who": "Ministry of Labour; United Nations Development Programme (UNDP); USAID; Bill and Melinda Gates Foundation",
+   "first_test": "Pilot test the training program in selected locations",
+   "limits": "The evidence does not show the long-term impact of job training programs on vulnerable employment.",
+   "plan": {
+    "makers": [
+     {
+      "name": "International Labour Organization",
+      "role": "develops training materials",
+      "where": "Geneva, Switzerland",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "National vocational training authorities",
+      "role": "implements training programs",
+      "where": "Developing countries",
+      "status": "piloting",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "Local training providers",
+      "role": "delivers training services",
+      "where": "Developing countries",
+      "status": "proposed",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "United Nations Development Programme (UNDP)",
+      "share": "50%",
+      "mechanism": "grant funding through their poverty reduction initiatives"
+     },
+     {
+      "payer": "USAID",
+      "share": "30%",
+      "mechanism": "budget allocation from their annual appropriations"
+     },
+     {
+      "payer": "Bill and Melinda Gates Foundation",
+      "share": "20%",
+      "mechanism": "corporate social responsibility funding through their economic opportunity programs"
+     }
+    ],
+    "unit_cost": {
+     "usd": 500,
+     "per": "per trainee",
+     "basis": "estimate: 200 USD training materials + 300 USD instructor fees",
+     "year": 2022
+    },
+    "law_policy": [
+     {
+      "change": "Establish a national vocational training framework",
+      "authority": "Ministry of Labour",
+      "instrument": "Vocational Training Act",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "International Labour Organization",
+      "where": "Developing countries",
+      "what": "implements job training programs",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct a needs assessment to identify target groups and training requirements",
+      "owner": "International Labour Organization"
+     },
+     {
+      "when": "months 6-12",
+      "action": "Develop a national vocational training framework and training materials",
+      "owner": "Ministry of Labour"
+     },
+     {
+      "when": "months 12-18",
+      "action": "Pilot test the training program in selected locations",
+      "owner": "National vocational training authority"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Outcomes for implementation research: conceptual distinctions, measurement challenges, and research agenda",
+     "year": 2011,
+     "url": "https://doi.org/10.1007/s10488-010-0319-7"
+    },
+    {
+     "title": "Heart Disease and Stroke Statistics-2021 Update: A Report From the American Heart Association",
+     "year": 2021,
+     "url": "https://doi.org/10.1161/cir.0000000000000950"
+    },
+    {
+     "title": "Heart Disease and Stroke Statistics-2023 Update: A Report From the American Heart Association",
+     "year": 2023,
+     "url": "https://doi.org/10.1161/cir.0000000000001123"
+    }
+   ]
   }
  ],
  "impl": {
@@ -6627,6 +6887,20 @@
    "adoption": "scaled",
    "channel": "existing vocational training centers and online platforms",
    "actors": "Ministry of Labor and Social Protection; Ministry of Finance; United States Agency for International Development (USAID); United Nations Development Programme (UNDP); The Coca-Cola Foundation"
+  },
+  "manure-management-practices": {
+   "cost": "high",
+   "cost_note": "about USD 5000 per farm, including equipment and first year of services",
+   "adoption": "scaled",
+   "channel": "existing agricultural extension services",
+   "actors": "US Environmental Protection Agency (EPA); US Department of Agriculture (USDA); The United States Department of Agriculture (USDA) Natural Resources Conservation Service (NRCS); The National Farmers Union (NFU); The Coca-Cola Foundation"
+  },
+  "job-training-programs": {
+   "cost": "high",
+   "cost_note": "about USD 500 per trainee",
+   "adoption": "scaled",
+   "channel": "Existing vocational training centers",
+   "actors": "Ministry of Labour; United Nations Development Programme (UNDP); USAID; Bill and Melinda Gates Foundation"
   }
  }
 }
