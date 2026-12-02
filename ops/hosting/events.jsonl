@@ -452,3 +452,4 @@
 {"at":"2026-12-02T03:53:19.940Z","kind":"host-expect","subject":"tenant-ps-web","summary":"deploy recorded as expected","data":{"sha256":"b5fe5614cf900b5339cb7e5c172e1d64a222e486ba863a4766b1e5ed44cbf46b"}}
 {"at":"2026-12-02T04:06:36.524Z","kind":"host-expect","subject":"tenant-ps-web","summary":"deploy recorded as expected","data":{"sha256":"7c8c7f8aaaa0f4604702cb22ef07ce7c20874e4f975087d7f2a444aadfd21c68"}}
 {"at":"2026-12-02T04:40:20.397Z","kind":"host-expect","subject":"tenant-ps-web","summary":"deploy recorded as expected","data":{"sha256":"2c858a5cdc9a2ee797e3cb419fb42c68743803539eee186077824d51dff5580e"}}
+{"at":"2026-12-02T09:17:52.808Z","kind":"host-expect","subject":"tenant-ps-core","summary":"deploy recorded as expected","data":{"sha256":"6dd96efdddf5a4ba23f03545764141c88b91a1d6ab5aaf6819add26a1dbba7fb"}}
