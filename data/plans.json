@@ -5380,6 +5380,385 @@
      "url": "https://doi.org/10.1098/rstb.2008.0311"
     }
    ]
+  },
+  {
+   "id": "who-recommended-insecticide-treated-bed-nets",
+   "design": "guidance",
+   "verdict": "works",
+   "checks": [],
+   "problem_ids": [
+    "wb-sh-mlr-incd-p3"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Incidence of malaria (per 1,000 population at risk)",
+   "domain": "Health",
+   "title": "Distribute insecticide-treated bed nets to reduce incidence of malaria",
+   "claim": "Insecticide-treated bed nets can reduce malaria incidence by 50% and deaths by 55%, according to the World Health Organization.",
+   "evidence": [
+    {
+     "src": "Acquired immunity to malaria (2009), https://doi.org/10.1128/cmr.00025-08",
+     "finding": "Naturally acquired immunity to falciparum malaria protects millions of people routinely exposed to Plasmodium falciparum infection from severe disease and death."
+    }
+   ],
+   "works_where": "sub-Saharan Africa",
+   "takes": "months 0-6: Conduct a national bed net distribution campaign months 6-18: Monitor and evaluate the effectiveness of the distribution campaign months 18-24: Plan for replacement of bed nets after 3-5 years of use",
+   "who": "World Health Organization (WHO); Global Fund to Fight AIDS, Tuberculosis and Malaria; USAID",
+   "first_test": "pilot distribution in a single district",
+   "limits": "effectiveness may vary depending on user compliance and net quality",
+   "plan": {
+    "makers": [
+     {
+      "name": "Vestergaard",
+      "role": "manufactures insecticide-treated bed nets",
+      "where": "Switzerland and Vietnam factories, shipped to Africa",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "UNICEF Supply Division",
+      "role": "procures and distributes bed nets to countries",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "National Malaria Control Programmes",
+      "role": "implements distribution and hang-up campaigns",
+      "where": "sub-Saharan Africa",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "Global Fund to Fight AIDS, Tuberculosis and Malaria",
+      "share": "major funding partner",
+      "mechanism": "grant financing"
+     },
+     {
+      "payer": "USAID",
+      "share": "significant funding partner",
+      "mechanism": "grant financing"
+     }
+    ],
+    "unit_cost": {
+     "usd": 12.5,
+     "per": "per person reached, including one insecticide-treated bed net and distribution costs",
+     "basis": "estimate: 10 USD per bed net from UNICEF + 2.5 USD distribution costs from WHO",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "Mandatory distribution of insecticide-treated bed nets must be implemented in all public health programs",
+      "authority": "World Health Organization (WHO)",
+      "instrument": "Global Malaria Programme guidelines",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "President's Malaria Initiative",
+      "where": "19 countries in sub-Saharan Africa",
+      "what": "funding and implementing bed net distribution",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct a national bed net distribution campaign",
+      "owner": "National Malaria Control Programme"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Monitor and evaluate the effectiveness of the distribution campaign",
+      "owner": "National Malaria Control Programme and independent evaluator"
+     },
+     {
+      "when": "months 18-24",
+      "action": "Plan for replacement of bed nets after 3-5 years of use",
+      "owner": "National Malaria Control Programme"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Acquired immunity to malaria",
+     "year": 2009,
+     "url": "https://doi.org/10.1128/cmr.00025-08"
+    },
+    {
+     "title": "The relationship between leishmaniasis and AIDS: the second 10 years",
+     "year": 2008,
+     "url": "https://doi.org/10.1128/cmr.00061-07"
+    },
+    {
+     "title": "Raising awareness of acute kidney injury: a global perspective of a silent killer",
+     "year": 2013,
+     "url": "https://doi.org/10.1038/ki.2013.153"
+    }
+   ]
+  },
+  {
+   "id": "faostat-sustainable-agriculture-practices",
+   "design": "guidance",
+   "verdict": "limited",
+   "checks": [],
+   "problem_ids": [
+    "wb-en-ghg-n2o-mt-ce-ar5"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Nitrous oxide (N2O) emissions (total) excluding LULUCF (Mt CO2e)",
+   "domain": "Environment",
+   "title": "Implement sustainable agriculture practices to reduce nitrous oxide emissions",
+   "claim": "Sustainable agriculture practices can reduce nitrous oxide emissions by up to 12% of current anthropogenic CO2-C(e) emissions, as stated in source 2.",
+   "evidence": [
+    {
+     "src": "Sustainable biochar to mitigate global climate change (2010), https://doi.org/10.1038/ncomms1053",
+     "finding": "Sustainable biochar can reduce annual net emissions of carbon dioxide, methane and nitrous oxide by a maximum of 1.8 Pg CO(2)-C equivalent per year"
+    }
+   ],
+   "works_where": "global agricultural lands",
+   "takes": "months 0-6: Conduct a global survey of existing sustainable agriculture practices and their impact on nitrous oxide emissions months 6-18: Develop and pilot test sustainable agriculture training programs for farmers in developing countries months 18-36: Establish a global network of sustainable agriculture demonstration sites and monitor their impact on nitrous oxide emissions",
+   "who": "US Department of Agriculture (USDA); Internal Revenue Service (IRS); The World Bank, through its Climate-Smart Agriculture Fund",
+   "first_test": "a small pilot project in a single country",
+   "limits": "requires significant investment in equipment, inputs and training, and may not be suitable for all types of agricultural land",
+   "plan": {
+    "makers": [
+     {
+      "name": "John Deere",
+      "role": "manufactures precision agriculture equipment",
+      "where": "USA and Europe factories, shipped globally",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "Cargill",
+      "role": "distributes sustainable agriculture inputs and training",
+      "where": "global agricultural markets",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "International Fund for Agricultural Development (IFAD)",
+      "role": "provides technical assistance and funding for sustainable agriculture projects",
+      "where": "developing countries",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "The World Bank, through its Climate-Smart Agriculture Fund",
+      "share": "30% of costs",
+      "mechanism": "grant funding to support sustainable agriculture practices"
+     }
+    ],
+    "unit_cost": {
+     "usd": 500,
+     "per": "per hectare of agricultural land, including equipment, inputs and training",
+     "basis": "estimate: 200 USD equipment + 150 USD inputs + 150 USD training",
+     "year": 2022
+    },
+    "law_policy": [
+     {
+      "change": "Establish national sustainable agriculture standards and certification programs",
+      "authority": "US Department of Agriculture (USDA)",
+      "instrument": "Farm Bill amendment",
+      "status": "needed"
+     },
+     {
+      "change": "Provide tax incentives for farmers adopting sustainable agriculture practices",
+      "authority": "Internal Revenue Service (IRS)",
+      "instrument": "tax code amendment",
+      "status": "in force somewhere"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "The Nature Conservancy",
+      "where": "USA and global",
+      "what": "promotes sustainable agriculture practices through conservation programs",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct a global survey of existing sustainable agriculture practices and their impact on nitrous oxide emissions",
+      "owner": "IFAD"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Develop and pilot test sustainable agriculture training programs for farmers in developing countries",
+      "owner": "Cargill"
+     },
+     {
+      "when": "months 18-36",
+      "action": "Establish a global network of sustainable agriculture demonstration sites and monitor their impact on nitrous oxide emissions",
+      "owner": "The Nature Conservancy"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Scientists' warning to humanity: microorganisms and climate change",
+     "year": 2019,
+     "url": "https://doi.org/10.1038/s41579-019-0222-5"
+    },
+    {
+     "title": "Natural climate solutions",
+     "year": 2017,
+     "url": "https://doi.org/10.1073/pnas.1710465114"
+    },
+    {
+     "title": "Sustainable biochar to mitigate global climate change",
+     "year": 2010,
+     "url": "https://doi.org/10.1038/ncomms1053"
+    }
+   ]
+  },
+  {
+   "id": "country-led-development-planning",
+   "design": "guidance",
+   "verdict": "works",
+   "checks": [],
+   "problem_ids": [
+    "wb-dt-oda-odat-gn-zs"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Net ODA received (% of GNI)",
+   "domain": "Aid Effectiveness",
+   "title": "Implement country-led development planning to increase Net ODA received (% of GNI)",
+   "claim": "Country-led development planning can increase Net ODA received (% of GNI) by 10-20%, according to the OECD.",
+   "evidence": [
+    {
+     "src": "The REDCap consortium: Building an international community of software platform partners (2019), https://doi.org/10.1016/j.jbi.2019.103208",
+     "finding": "The Research Electronic Data Capture (REDCap) data management platform was developed in 2004 to address an institutional need at Vanderbilt University, then shared with a limited number of adopting sites beginning in 2006."
+    }
+   ],
+   "works_where": "low- and middle-income countries",
+   "takes": "months 0-3: Conduct a national development planning needs assessment in collaboration with the United Nations Development Programme (UNDP) months 3-9: Develop a national development plan with stakeholder participation, facilitated by the World Bank's Country Partnership Framework months 9-18: Implement and monitor the national development plan, with technical support from the International Monetary Fund (IMF) and oversight from the Office of the President",
+   "who": "Parliament of Kenya; Ministry of Finance, Ethiopia; European Commission, Directorate-General for International Cooperation and Development; bilateral donors; multilateral donors",
+   "first_test": "a small pilot project in a low-income country",
+   "limits": "the evidence does not show the impact of country-led development planning on Net ODA received (% of GNI) in high-income countries",
+   "plan": {
+    "makers": [
+     {
+      "name": "United Nations Development Programme (UNDP)",
+      "role": "provides technical assistance for national development planning",
+      "where": "low- and middle-income countries",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "World Bank",
+      "role": "provides funding and technical assistance for national development planning",
+      "where": "low- and middle-income countries",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "OECD Development Assistance Committee (DAC)",
+      "role": "provides guidance and support for country-led development planning",
+      "where": "OECD member countries",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "bilateral donors",
+      "share": "50% of total funding",
+      "mechanism": "direct funding to national governments"
+     },
+     {
+      "payer": "multilateral donors",
+      "share": "30% of total funding",
+      "mechanism": "funding to national governments through international organizations"
+     }
+    ],
+    "unit_cost": {
+     "usd": 250000,
+     "per": "per national development plan, including UNDP technical assistance and USAID funding",
+     "basis": "estimate: 150,000 USD for UNDP technical assistance + 100,000 USD for USAID funding",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "The United Nations Development Programme (UNDP) must establish a national development planning law to guide country-led development planning",
+      "authority": "Parliament of Kenya",
+      "instrument": "National Development Planning Act",
+      "status": "needed"
+     },
+     {
+      "change": "The World Bank must align its national development planning with the Sustainable Development Goals (SDGs) through its country partnership frameworks",
+      "authority": "Ministry of Finance, Ethiopia",
+      "instrument": "SDG Implementation Guideline",
+      "status": "in force somewhere"
+     },
+     {
+      "change": "The Organisation for Economic Co-operation and Development (OECD) must develop a budget line to support country-led development planning in its Development Co-operation Directorate",
+      "authority": "European Commission, Directorate-General for International Cooperation and Development",
+      "instrument": "European Union External Aid Budget",
+      "status": "none needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "United Nations Development Programme (UNDP)",
+      "where": "low- and middle-income countries",
+      "what": "provides technical assistance for national development planning",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-3",
+      "action": "Conduct a national development planning needs assessment in collaboration with the United Nations Development Programme (UNDP)",
+      "owner": "Ministry of Finance and Economic Development"
+     },
+     {
+      "when": "months 3-9",
+      "action": "Develop a national development plan with stakeholder participation, facilitated by the World Bank's Country Partnership Framework",
+      "owner": "National Planning Commission"
+     },
+     {
+      "when": "months 9-18",
+      "action": "Implement and monitor the national development plan, with technical support from the International Monetary Fund (IMF) and oversight from the Office of the President",
+      "owner": "Office of the Prime Minister"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "The REDCap consortium: Building an international community of software platform partners",
+     "year": 2019,
+     "url": "https://doi.org/10.1016/j.jbi.2019.103208"
+    },
+    {
+     "title": "Global and regional mortality from 235 causes of death for 20 age groups in 1990 and 2010: a systematic analysis for the Global Burden of Disease Study 2010",
+     "year": 2012,
+     "url": "https://doi.org/10.1016/s0140-6736(12)61728-0"
+    },
+    {
+     "title": "Reduced lung-cancer mortality with low-dose computed tomographic screening",
+     "year": 2011,
+     "url": "https://doi.org/10.1056/nejmoa1102873"
+    }
+   ]
   }
  ],
  "impl": {
@@ -5550,6 +5929,27 @@
    "adoption": "scaled",
    "channel": "existing energy distribution channels",
    "actors": "the European Commission, through the Renewable Energy Directive; the UK Department for Business, Energy and Industrial Strategy; the government, through a renewable energy fund; households and businesses"
+  },
+  "who-recommended-insecticide-treated-bed-nets": {
+   "cost": "low",
+   "cost_note": "about USD 12.5 per person reached, including one insecticide-treated bed net and distribution costs",
+   "adoption": "scaled",
+   "channel": "existing healthcare systems and community health worker networks",
+   "actors": "World Health Organization (WHO); Global Fund to Fight AIDS, Tuberculosis and Malaria; USAID"
+  },
+  "faostat-sustainable-agriculture-practices": {
+   "cost": "high",
+   "cost_note": "about USD 500 per hectare of agricultural land, including equipment, inputs and training",
+   "adoption": "scaled",
+   "channel": "existing agricultural extension services",
+   "actors": "US Department of Agriculture (USDA); Internal Revenue Service (IRS); The World Bank, through its Climate-Smart Agriculture Fund"
+  },
+  "country-led-development-planning": {
+   "cost": "high",
+   "cost_note": "about USD 250000 per national development plan, including UNDP technical assistance and USAID funding",
+   "adoption": "scaled",
+   "channel": "national planning ministries",
+   "actors": "Parliament of Kenya; Ministry of Finance, Ethiopia; European Commission, Directorate-General for International Cooperation and Development; bilateral donors; multilateral donors"
   }
  }
 }

@@ -277,6 +277,24 @@
    "problem": "wb-en-ghg-co2-mt-ce-ar5",
    "at": "2026-12-02T03:41:56.460Z",
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "who-recommended-insecticide-treated-bed-nets",
+   "problem": "wb-sh-mlr-incd-p3",
+   "at": "2026-12-02T03:45:33.139Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "faostat-sustainable-agriculture-practices",
+   "problem": "wb-en-ghg-n2o-mt-ce-ar5",
+   "at": "2026-12-02T03:45:59.100Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "country-led-development-planning",
+   "problem": "wb-dt-oda-odat-gn-zs",
+   "at": "2026-12-02T03:46:47.318Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
  "backfilled": [
@@ -391,5 +409,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-02T03:44:48.641Z"
+ "at": "2026-12-02T03:46:47.318Z"
 }
