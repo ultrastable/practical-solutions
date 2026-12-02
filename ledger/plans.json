@@ -135,6 +135,11 @@
    "n": 1,
    "at": "2026-12-02T03:51:08.186Z",
    "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:financial-inclusion-programs-for-remittances'"
+  },
+  "wb-dt-oda-odat-mp-zs": {
+   "n": 1,
+   "at": "2026-12-02T03:57:29.178Z",
+   "why": "padding phrase \"capacity building\" carries no action"
   }
  },
  "declined": {},
@@ -312,6 +317,24 @@
    "problem": "wb-en-ghg-ch4-mt-ce-ar5",
    "at": "2026-12-02T03:48:42.070Z",
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "insecticide-treated-bed-nets-for-malaria",
+   "problem": "sdg-3-3-3",
+   "at": "2026-12-02T03:53:21.726Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "regenerative-agriculture-practices",
+   "problem": "wb-en-ghg-n2o-ag-mt-ce-ar5",
+   "at": "2026-12-02T03:54:51.879Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "ilo-vocational-training-for-un-women",
+   "problem": "wb-sl-emp-vuln-fe-zs",
+   "at": "2026-12-02T03:58:05.495Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
  "backfilled": [
@@ -426,5 +449,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-02T03:51:54.903Z"
+ "at": "2026-12-02T03:58:05.495Z"
 }

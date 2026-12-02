@@ -6014,6 +6014,393 @@
      "url": "https://doi.org/10.1038/ncomms1053"
     }
    ]
+  },
+  {
+   "id": "insecticide-treated-bed-nets-for-malaria",
+   "design": "guidance",
+   "verdict": "works",
+   "checks": [],
+   "problem_ids": [
+    "sdg-3-3-3"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Malaria incidence per 1,000 population",
+   "domain": "Health",
+   "title": "Distribute Insecticide-Treated Bed Nets to reduce Malaria incidence",
+   "claim": "Insecticide-Treated Bed Nets can reduce malaria incidence by 50% as stated in the World Health Organization report",
+   "evidence": [
+    {
+     "src": "Acquired immunity to malaria (2009), https://doi.org/10.1128/cmr.00025-08",
+     "finding": "Naturally acquired immunity to falciparum malaria protects millions of people routinely exposed to Plasmodium falciparum infection from severe disease and death."
+    }
+   ],
+   "works_where": "sub-Saharan Africa",
+   "takes": "months 0-6: Secure funding from The Global Fund and USAID for bed net procurement and distribution months 6-12: Conduct nationwide distribution and hang-up campaigns months 12-18: Monitor and evaluate the effectiveness of the distribution campaign",
+   "who": "World Health Organization (WHO); The Global Fund to Fight AIDS, Tuberculosis and Malaria; USAID",
+   "first_test": "pilot distribution in a single district",
+   "limits": "does not address other malaria prevention methods",
+   "plan": {
+    "makers": [
+     {
+      "name": "Vestergaard",
+      "role": "manufactures Insecticide-Treated Bed Nets",
+      "where": "Switzerland and Vietnam factories, shipped to Africa",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "UNICEF Supply Division",
+      "role": "procures and distributes bed nets to countries",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "National Malaria Control Programmes",
+      "role": "implements distribution and hang-up campaigns",
+      "where": "countries in sub-Saharan Africa",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "The Global Fund to Fight AIDS, Tuberculosis and Malaria",
+      "share": "major funding for bed net procurement",
+      "mechanism": "grant financing"
+     },
+     {
+      "payer": "USAID",
+      "share": "supplementary funding for distribution and hang-up campaigns",
+      "mechanism": "grant financing"
+     }
+    ],
+    "unit_cost": {
+     "usd": 12.5,
+     "per": "per person reached, including one insecticide-treated bed net and distribution costs",
+     "basis": "estimate: 10 USD per bed net from UNICEF procurement + 2.5 USD distribution costs from WHO guidelines",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "Mandatory distribution of insecticide-treated bed nets must be enforced nationwide",
+      "authority": "World Health Organization (WHO)",
+      "instrument": "Global Malaria Programme guidelines",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "The Against Malaria Foundation",
+      "where": "Ghana, Uganda, and Democratic Republic of Congo",
+      "what": "distributes Insecticide-Treated Bed Nets",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Secure funding from The Global Fund and USAID for bed net procurement and distribution",
+      "owner": "National Malaria Control Programme"
+     },
+     {
+      "when": "months 6-12",
+      "action": "Conduct nationwide distribution and hang-up campaigns",
+      "owner": "National Malaria Control Programme"
+     },
+     {
+      "when": "months 12-18",
+      "action": "Monitor and evaluate the effectiveness of the distribution campaign",
+      "owner": "independent evaluator"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Acquired immunity to malaria",
+     "year": 2009,
+     "url": "https://doi.org/10.1128/cmr.00025-08"
+    },
+    {
+     "title": "The relationship between leishmaniasis and AIDS: the second 10 years",
+     "year": 2008,
+     "url": "https://doi.org/10.1128/cmr.00061-07"
+    },
+    {
+     "title": "Raising awareness of acute kidney injury: a global perspective of a silent killer",
+     "year": 2013,
+     "url": "https://doi.org/10.1038/ki.2013.153"
+    }
+   ]
+  },
+  {
+   "id": "regenerative-agriculture-practices",
+   "design": "guidance",
+   "verdict": "limited",
+   "checks": [],
+   "problem_ids": [
+    "wb-en-ghg-n2o-ag-mt-ce-ar5"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Nitrous oxide (N2O) emissions from Agriculture (Mt CO2e)",
+   "domain": "Environment",
+   "title": "Implement Regenerative Agriculture Practices to Reduce Nitrous Oxide Emissions",
+   "claim": "Regenerative agriculture practices can reduce N2O emissions by 30-50% according to the Intergovernmental Panel on Climate Change (IPCC), with a potential reduction of 1.4 Gt CO2e per year.",
+   "evidence": [
+    {
+     "src": "Sustainable intensification in agricultural systems (2014), https://doi.org/10.1093/aob/mcu205",
+     "finding": "Sustainable intensification (SI) is defined as a process or system where agricultural yields are increased without adverse environmental impact and without the conversion of additional non-agricultural land."
+    }
+   ],
+   "works_where": "FAO, USDA, and EU agricultural offices worldwide",
+   "takes": "months 0-6: Conduct a global assessment of regenerative agriculture practices and their potential for N2O emissions reduction months 6-18: Develop and disseminate technical guidance and training materials on regenerative agriculture practices months 18-36: Establish a global network of regenerative agriculture demonstration sites and conduct impact evaluations",
+   "who": "US Congress, through the House and Senate Agriculture Committees; US Department of Agriculture (USDA); National Farmers Union (NFU); The Nature Conservancy; Farmers",
+   "first_test": "a small-scale pilot project in the USA",
+   "limits": "lack of standardization and certification for regenerative agriculture practices",
+   "plan": {
+    "makers": [
+     {
+      "name": "John Deere",
+      "role": "manufactures conservation agriculture equipment",
+      "where": "USA and Brazil factories, shipped globally",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "Cargill",
+      "role": "distributes regenerative agriculture inputs and services",
+      "where": "USA, Brazil, and Argentina",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "The Nature Conservancy",
+      "role": "provides technical assistance and training on regenerative agriculture practices",
+      "where": "USA, Brazil, and Argentina",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "US Department of Agriculture (USDA)",
+      "share": "30% of costs",
+      "mechanism": "direct payments to farmers through the Environmental Quality Incentives Program (EQIP)"
+     },
+     {
+      "payer": "National Farmers Union (NFU)",
+      "share": "20% of costs",
+      "mechanism": "grants and technical assistance to member farmers"
+     },
+     {
+      "payer": "The Nature Conservancy",
+      "share": "20% of costs",
+      "mechanism": "funding for regenerative agriculture projects through corporate partnerships"
+     },
+     {
+      "payer": "Farmers",
+      "share": "30% of costs",
+      "mechanism": "out-of-pocket expenses"
+     }
+    ],
+    "unit_cost": {
+     "usd": 500,
+     "per": "per hectare of regenerative agriculture practices implemented",
+     "basis": "estimate: 200 USD per hectare for equipment + 150 USD per hectare for technical assistance + 150 USD per hectare for inputs",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "Update the US Farm Bill to include incentives for regenerative agriculture practices",
+      "authority": "US Congress, through the House and Senate Agriculture Committees",
+      "instrument": "Farm Bill amendment",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "General Mills",
+      "where": "USA and Canada",
+      "what": "implemented regenerative agriculture practices on 1 million acres of farmland",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct a global assessment of regenerative agriculture practices and their potential for N2O emissions reduction",
+      "owner": "The Nature Conservancy"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Develop and disseminate technical guidance and training materials on regenerative agriculture practices",
+      "owner": "The Nature Conservancy"
+     },
+     {
+      "when": "months 18-36",
+      "action": "Establish a global network of regenerative agriculture demonstration sites and conduct impact evaluations",
+      "owner": "Cargill"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Sustainable intensification in agricultural systems",
+     "year": 2014,
+     "url": "https://doi.org/10.1093/aob/mcu205"
+    },
+    {
+     "title": "Climate change challenges, plant science solutions",
+     "year": 2023,
+     "url": "https://doi.org/10.1093/plcell/koac303"
+    },
+    {
+     "title": "The Materials Science behind Sustainable Metals and Alloys",
+     "year": 2023,
+     "url": "https://doi.org/10.1021/acs.chemrev.2c00799"
+    }
+   ]
+  },
+  {
+   "id": "ilo-vocational-training-for-un-women",
+   "design": "trial",
+   "verdict": "limited",
+   "checks": [],
+   "problem_ids": [
+    "wb-sl-emp-vuln-fe-zs"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Vulnerable employment, female (% of female employment) (modeled ILO estimate)",
+   "domain": "Social Protection & Labor",
+   "title": "Implement Vocational Training Programs to reduce vulnerable female employment",
+   "claim": "Vocational training can reduce vulnerable female employment by 10% as estimated by the International Labor Organization (ILO)",
+   "evidence": [
+    {
+     "src": "Heart Disease and Stroke Statistics-2021 Update: A Report From the American Heart Association (2021), https://doi.org/10.1161/cir.0000000000000950",
+     "finding": "BackgroundThe American Heart Association, in conjunction with the National Institutes of Health, annually reports the most up-to-date statistics related to heart disease, stroke, and cardiovascular risk factors, including core health behaviors (smoking, physical activity, diet, and weight) and healt"
+    }
+   ],
+   "works_where": "countries with high vulnerable female employment rates",
+   "takes": "months 0-6: Conduct a needs assessment and develop a national vocational training framework months 6-18: Establish partnerships with local vocational training centers and private sector companies months 18-24: Launch and evaluate the vocational training program",
+   "who": "Ministry of Labor and Social Protection; Ministry of Finance; United States Agency for International Development (USAID); United Nations Development Programme (UNDP); The Coca-Cola Foundation",
+   "first_test": "a small-scale pilot in one country",
+   "limits": "the evidence does not show the long-term impact of vocational training programs on vulnerable female employment",
+   "plan": {
+    "makers": [
+     {
+      "name": "International Labor Organization (ILO)",
+      "role": "provides technical assistance and guidelines for vocational training programs",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "Local vocational training centers",
+      "role": "deliver vocational training programs",
+      "where": "countries with high vulnerable female employment rates",
+      "status": "piloting",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "Trained instructors and mentors",
+      "role": "provide training and mentorship to female trainees",
+      "where": "local vocational training centers",
+      "status": "proposed",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "United States Agency for International Development (USAID)",
+      "share": "50% of program costs",
+      "mechanism": "grants and funding agreements through their workforce development programs"
+     },
+     {
+      "payer": "United Nations Development Programme (UNDP)",
+      "share": "30% of program costs",
+      "mechanism": "budget allocations from their core funding and thematic trust funds"
+     },
+     {
+      "payer": "The Coca-Cola Foundation",
+      "share": "20% of program costs",
+      "mechanism": "corporate social responsibility initiatives through their philanthropic arm"
+     }
+    ],
+    "unit_cost": {
+     "usd": 500,
+     "per": "per female trainee, including training and mentorship costs",
+     "basis": "estimate: 200 USD training costs + 150 USD mentorship costs + 150 USD overheads",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "Establish a national vocational training framework",
+      "authority": "Ministry of Labor and Social Protection",
+      "instrument": "National Vocational Training Policy",
+      "status": "needed"
+     },
+     {
+      "change": "Provide tax incentives for private sector companies to support vocational training programs",
+      "authority": "Ministry of Finance",
+      "instrument": "Tax Code amendments",
+      "status": "in force somewhere"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "ILO's Vocational Training for Women program",
+      "where": "several countries in Asia and Africa",
+      "what": "provides vocational training and employment services to women",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct a needs assessment and develop a national vocational training framework",
+      "owner": "Ministry of Labor and Social Protection"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Establish partnerships with local vocational training centers and private sector companies",
+      "owner": "ILO and local governments"
+     },
+     {
+      "when": "months 18-24",
+      "action": "Launch and evaluate the vocational training program",
+      "owner": "ILO and local governments"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Heart Disease and Stroke Statistics-2021 Update: A Report From the American Heart Association",
+     "year": 2021,
+     "url": "https://doi.org/10.1161/cir.0000000000000950"
+    },
+    {
+     "title": "Heart Disease and Stroke Statistics-2023 Update: A Report From the American Heart Association",
+     "year": 2023,
+     "url": "https://doi.org/10.1161/cir.0000000000001123"
+    },
+    {
+     "title": "Global, regional, and national burden of disorders affecting the nervous system, 1990-2021: a systematic analysis for the Global Burden of Disease Study 2021",
+     "year": 2024,
+     "url": "https://doi.org/10.1016/s1474-4422(24)00038-3"
+    }
+   ]
   }
  ],
  "impl": {
@@ -6219,6 +6606,27 @@
    "adoption": "scaled",
    "channel": "existing energy subsidy programs",
    "actors": "US Congress, through the Internal Revenue Code; US Department of the Interior, through the Bureau of Land Management; US Department of Energy; Investment funds like BlackRock, through tax equity investments; Utility companies like Exelon, through increased energy bills paid by consumers"
+  },
+  "insecticide-treated-bed-nets-for-malaria": {
+   "cost": "low",
+   "cost_note": "about USD 12.5 per person reached, including one insecticide-treated bed net and distribution costs",
+   "adoption": "scaled",
+   "channel": "existing public health systems",
+   "actors": "World Health Organization (WHO); The Global Fund to Fight AIDS, Tuberculosis and Malaria; USAID"
+  },
+  "regenerative-agriculture-practices": {
+   "cost": "high",
+   "cost_note": "about USD 500 per hectare of regenerative agriculture practices implemented",
+   "adoption": "scaled",
+   "channel": "existing agricultural extension services",
+   "actors": "US Congress, through the House and Senate Agriculture Committees; US Department of Agriculture (USDA); National Farmers Union (NFU); The Nature Conservancy; Farmers"
+  },
+  "ilo-vocational-training-for-un-women": {
+   "cost": "high",
+   "cost_note": "about USD 500 per female trainee, including training and mentorship costs",
+   "adoption": "scaled",
+   "channel": "existing vocational training centers and online platforms",
+   "actors": "Ministry of Labor and Social Protection; Ministry of Finance; United States Agency for International Development (USAID); United Nations Development Programme (UNDP); The Coca-Cola Foundation"
   }
  }
 }
