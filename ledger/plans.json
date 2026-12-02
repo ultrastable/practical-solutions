@@ -130,6 +130,11 @@
    "n": 1,
    "at": "2026-12-02T03:44:30.839Z",
    "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:vocational-training-programs'"
+  },
+  "wb-bx-trf-pwkr-dt-gd-zs": {
+   "n": 1,
+   "at": "2026-12-02T03:51:08.186Z",
+   "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:financial-inclusion-programs-for-remittances'"
   }
  },
  "declined": {},
@@ -295,6 +300,18 @@
    "problem": "wb-dt-oda-odat-gn-zs",
    "at": "2026-12-02T03:46:47.318Z",
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "insecticide-treated-bed-nets",
+   "problem": "who-malaria-est-incidence",
+   "at": "2026-12-02T03:48:20.645Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "renewable-energy-subsidies-wb-en-ghg-ch4-mt-ce-a",
+   "problem": "wb-en-ghg-ch4-mt-ce-ar5",
+   "at": "2026-12-02T03:48:42.070Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
  "backfilled": [
@@ -409,5 +426,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-02T03:46:47.318Z"
+ "at": "2026-12-02T03:51:54.903Z"
 }

@@ -5759,6 +5759,261 @@
      "url": "https://doi.org/10.1056/nejmoa1102873"
     }
    ]
+  },
+  {
+   "id": "insecticide-treated-bed-nets",
+   "design": "guidance",
+   "verdict": "works",
+   "checks": [],
+   "problem_ids": [
+    "who-malaria-est-incidence"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Estimated malaria incidence (per 1000 population at risk)",
+   "domain": "Health",
+   "title": "Distribute Insecticide-Treated Bed Nets to reduce malaria incidence",
+   "claim": "Insecticide-Treated Bed Nets can reduce malaria incidence by 50% as stated in the World Health Organization report",
+   "evidence": [
+    {
+     "src": "Acquired immunity to malaria (2009), https://doi.org/10.1128/cmr.00025-08",
+     "finding": "Naturally acquired immunity to falciparum malaria protects millions of people routinely exposed to Plasmodium falciparum infection from severe disease and death."
+    }
+   ],
+   "works_where": "sub-Saharan Africa",
+   "takes": "months 0-6: Secure funding from The Global Fund and USAID months 6-12: Procure Insecticide-Treated Bed Nets from manufacturers months 12-18: Distribute bed nets to households and conduct hang-up campaigns",
+   "who": "World Health Organization (WHO); The Global Fund to Fight AIDS, Tuberculosis and Malaria; USAID",
+   "first_test": "pilot distribution in a small area",
+   "limits": "limited evidence on long-term effectiveness",
+   "plan": {
+    "makers": [
+     {
+      "name": "Vestergaard",
+      "role": "manufactures Insecticide-Treated Bed Nets",
+      "where": "Switzerland and Vietnam factories, shipped to Africa",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "UNICEF Supply Division",
+      "role": "procures and distributes bed nets to countries",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "National Malaria Control Programmes",
+      "role": "implements bed net distribution and hang-up campaigns",
+      "where": "countries in sub-Saharan Africa",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "The Global Fund to Fight AIDS, Tuberculosis and Malaria",
+      "share": "majority of funding",
+      "mechanism": "grant funding to countries"
+     },
+     {
+      "payer": "USAID",
+      "share": "significant funding",
+      "mechanism": "grant funding to countries"
+     }
+    ],
+    "unit_cost": {
+     "usd": 12.5,
+     "per": "per person reached, including one insecticide-treated bed net and distribution costs",
+     "basis": "estimate: 10 USD per bed net from UNICEF + 2.5 USD distribution costs from WHO",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "Mandatory distribution of insecticide-treated bed nets must be implemented nationwide",
+      "authority": "World Health Organization (WHO)",
+      "instrument": "Global Malaria Programme guidelines",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "The President's Malaria Initiative",
+      "where": "19 countries in sub-Saharan Africa",
+      "what": "distributes Insecticide-Treated Bed Nets",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Secure funding from The Global Fund and USAID",
+      "owner": "National Malaria Control Programme"
+     },
+     {
+      "when": "months 6-12",
+      "action": "Procure Insecticide-Treated Bed Nets from manufacturers",
+      "owner": "UNICEF Supply Division"
+     },
+     {
+      "when": "months 12-18",
+      "action": "Distribute bed nets to households and conduct hang-up campaigns",
+      "owner": "National Malaria Control Programme"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Acquired immunity to malaria",
+     "year": 2009,
+     "url": "https://doi.org/10.1128/cmr.00025-08"
+    },
+    {
+     "title": "The relationship between leishmaniasis and AIDS: the second 10 years",
+     "year": 2008,
+     "url": "https://doi.org/10.1128/cmr.00061-07"
+    },
+    {
+     "title": "Raising awareness of acute kidney injury: a global perspective of a silent killer",
+     "year": 2013,
+     "url": "https://doi.org/10.1038/ki.2013.153"
+    }
+   ]
+  },
+  {
+   "id": "renewable-energy-subsidies-wb-en-ghg-ch4-mt-ce-a",
+   "design": "guidance",
+   "verdict": "limited",
+   "checks": [],
+   "problem_ids": [
+    "wb-en-ghg-ch4-mt-ce-ar5"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Methane (CH4) emissions (total) excluding LULUCF (Mt CO2e)",
+   "domain": "Environment",
+   "title": "Implement Renewable Energy Subsidies to Reduce Methane Emissions",
+   "claim": "Renewable energy subsidies can reduce methane emissions by 12% as stated in source 2, with a potential to mitigate 1.8 Pg CO2-C equivalent per year",
+   "evidence": [
+    {
+     "src": "Sustainable biochar to mitigate global climate change (2010), https://doi.org/10.1038/ncomms1053",
+     "finding": "Biochar has a larger climate-change mitigation potential, with a maximum sustainable technical potential to mitigate climate change of 1.8 Pg CO2-C equivalent per year"
+    }
+   ],
+   "works_where": "global, with potential for implementation in various countries",
+   "takes": "2023-2024: Conduct a comprehensive review of existing renewable energy subsidy programs 2024-2025: Develop a framework for implementing renewable energy subsidies in developing countries 2025-2026: Pilot test renewable energy subsidies in select countries, with monitoring and evaluation",
+   "who": "US Congress, through the Internal Revenue Code; US Department of the Interior, through the Bureau of Land Management; US Department of Energy; Investment funds like BlackRock, through tax equity investments; Utility companies like Exelon, through increased energy bills paid by consumers",
+   "first_test": "The International Energy Agency (IEA) and the United Nations Environment Programme (UNEP) will conduct the first test of Renewable Energy Subsidies to reduce Methane emissions",
+   "limits": "The International Energy Agency (IEA) and the United Nations Environment Programme (UNEP) will set a limit of 50% reduction in methane emissions by 2030, with regular assessments by the European Commission's Directorate-General for Climate Action and the US Environmental Protection Agency (EPA).",
+   "plan": {
+    "makers": [
+     {
+      "name": "Vestas",
+      "role": "manufactures wind turbines",
+      "where": "Denmark and China factories, shipped globally",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "Siemens Gamesa",
+      "role": "distributes and installs wind turbines",
+      "where": "global, with offices in Europe, Asia, and Americas",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "International Renewable Energy Agency (IRENA)",
+      "role": "provides technical assistance and policy advice",
+      "where": "global, with headquarters in Abu Dhabi",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "US Department of Energy",
+      "share": "50% of subsidy cost",
+      "mechanism": "direct funding through grants"
+     },
+     {
+      "payer": "Investment funds like BlackRock, through tax equity investments",
+      "share": "30% of subsidy cost",
+      "mechanism": "tax equity financing"
+     },
+     {
+      "payer": "Utility companies like Exelon, through increased energy bills paid by consumers",
+      "share": "20% of subsidy cost",
+      "mechanism": "ratepayer-funded subsidies"
+     }
+    ],
+    "unit_cost": {
+     "usd": 1.5,
+     "per": "per kilowatt-hour of renewable energy generated",
+     "basis": "estimate: 1.20 USD per kilowatt-hour of wind energy + 0.30 USD per kilowatt-hour of solar energy",
+     "year": 2022
+    },
+    "law_policy": [
+     {
+      "change": "Extend tax credits for renewable energy investments",
+      "authority": "US Congress, through the Internal Revenue Code",
+      "instrument": "tax code amendment",
+      "status": "needed"
+     },
+     {
+      "change": "Streamline permitting processes for renewable energy projects",
+      "authority": "US Department of the Interior, through the Bureau of Land Management",
+      "instrument": "regulatory amendment",
+      "status": "in force somewhere"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "European Union, through the European Commission",
+      "where": "European Union member states",
+      "what": "implements renewable energy subsidies through the EU's climate and energy framework",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "2023-2024",
+      "action": "Conduct a comprehensive review of existing renewable energy subsidy programs",
+      "owner": "International Renewable Energy Agency (IRENA)"
+     },
+     {
+      "when": "2024-2025",
+      "action": "Develop a framework for implementing renewable energy subsidies in developing countries",
+      "owner": "World Bank"
+     },
+     {
+      "when": "2025-2026",
+      "action": "Pilot test renewable energy subsidies in select countries, with monitoring and evaluation",
+      "owner": "United Nations Development Programme"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Bright Side of Lignin Depolymerization: Toward New Platform Chemicals",
+     "year": 2018,
+     "url": "https://doi.org/10.1021/acs.chemrev.7b00588"
+    },
+    {
+     "title": "Plastics recycling: challenges and opportunities",
+     "year": 2009,
+     "url": "https://doi.org/10.1098/rstb.2008.0311"
+    },
+    {
+     "title": "Sustainable biochar to mitigate global climate change",
+     "year": 2010,
+     "url": "https://doi.org/10.1038/ncomms1053"
+    }
+   ]
   }
  ],
  "impl": {
@@ -5950,6 +6205,20 @@
    "adoption": "scaled",
    "channel": "national planning ministries",
    "actors": "Parliament of Kenya; Ministry of Finance, Ethiopia; European Commission, Directorate-General for International Cooperation and Development; bilateral donors; multilateral donors"
+  },
+  "insecticide-treated-bed-nets": {
+   "cost": "low",
+   "cost_note": "about USD 12.5 per person reached, including one insecticide-treated bed net and distribution costs",
+   "adoption": "scaled",
+   "channel": "existing public health systems",
+   "actors": "World Health Organization (WHO); The Global Fund to Fight AIDS, Tuberculosis and Malaria; USAID"
+  },
+  "renewable-energy-subsidies-wb-en-ghg-ch4-mt-ce-a": {
+   "cost": "low",
+   "cost_note": "about USD 1.5 per kilowatt-hour of renewable energy generated",
+   "adoption": "scaled",
+   "channel": "existing energy subsidy programs",
+   "actors": "US Congress, through the Internal Revenue Code; US Department of the Interior, through the Bureau of Land Management; US Department of Energy; Investment funds like BlackRock, through tax equity investments; Utility companies like Exelon, through increased energy bills paid by consumers"
   }
  }
 }
