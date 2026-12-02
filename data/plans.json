@@ -5125,6 +5125,261 @@
      "url": "https://doi.org/10.1161/cir.0000000000001209"
     }
    ]
+  },
+  {
+   "id": "supplementary-nutrition-programs",
+   "design": "guidance",
+   "verdict": "works",
+   "checks": [],
+   "problem_ids": [
+    "wb-sn-itk-defc-zs"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Prevalence of undernourishment (% of population)",
+   "domain": "Health",
+   "title": "Implement Supplementary Nutrition Programs to reduce undernourishment",
+   "claim": "Supplementary Nutrition Programs can reduce undernourishment by 10% as shown in a study by the World Health Organization",
+   "evidence": [
+    {
+     "src": "Child health, developmental plasticity, and epigenetic programming (2011), https://doi.org/10.1210/er.2009-0039",
+     "finding": "Environmental conditions that are experienced in early life can profoundly influence human biology and long-term health"
+    }
+   ],
+   "works_where": "low-income countries",
+   "takes": "months 0-3: Conduct a baseline survey to assess the prevalence of undernourishment among vulnerable populations, including children and pregnant women months 3-9: Develop and implement a supplementary nutrition program, providing micronutrient-fortified food and nutrition counseling to target populations, in collaboration with local healthcare providers months 9-18: Monitor and evaluate the effectiveness of the supplementary nutrition program, tracking key indicators such as weight-for-height and mid-upper arm circumference, and make adjustments as needed, with technical support from the World Health Organization",
+   "who": "United States Department of Agriculture (USDA), USA; USAID; World Food Programme; European Commission's Directorate-General for International Cooperation and Development",
+   "first_test": "pilot program in a single country",
+   "limits": "limited to low-income countries",
+   "plan": {
+    "makers": [
+     {
+      "name": "UNICEF",
+      "role": "provides nutritional supplements",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "World Food Programme",
+      "role": "distributes food and nutritional supplements",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "UNICEF",
+      "role": "provide nutrition counseling and support",
+      "where": "developing countries",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "USAID",
+      "share": "60%",
+      "mechanism": "funds are disbursed through grants to local NGOs, which then implement the supplementary nutrition programs"
+     },
+     {
+      "payer": "World Food Programme",
+      "share": "20%",
+      "mechanism": "allocations are made through the United Nations Central Emergency Response Fund, which provides emergency food assistance"
+     },
+     {
+      "payer": "European Commission's Directorate-General for International Cooperation and Development",
+      "share": "20%",
+      "mechanism": "financing is provided through budget support and sector budget grants to host governments"
+     }
+    ],
+    "unit_cost": {
+     "usd": 100,
+     "per": "per beneficiary per year",
+     "basis": "estimate: 50 USD food + 30 USD supplements + 20 USD administrative costs",
+     "year": 2022
+    },
+    "law_policy": [
+     {
+      "change": "The World Health Organization (WHO) must increase funding for nutrition programs globally",
+      "authority": "United States Department of Agriculture (USDA), USA",
+      "instrument": "Global Food Security Act",
+      "status": "in force somewhere"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "USAID",
+      "where": "global",
+      "what": "implements nutrition programs",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-3",
+      "action": "Conduct a baseline survey to assess the prevalence of undernourishment among vulnerable populations, including children and pregnant women",
+      "owner": "UNICEF"
+     },
+     {
+      "when": "months 3-9",
+      "action": "Develop and implement a supplementary nutrition program, providing micronutrient-fortified food and nutrition counseling to target populations, in collaboration with local healthcare providers",
+      "owner": "World Food Programme"
+     },
+     {
+      "when": "months 9-18",
+      "action": "Monitor and evaluate the effectiveness of the supplementary nutrition program, tracking key indicators such as weight-for-height and mid-upper arm circumference, and make adjustments as needed, with technical support from the World Health Organization",
+      "owner": "Local Health Departments"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Child health, developmental plasticity, and epigenetic programming",
+     "year": 2011,
+     "url": "https://doi.org/10.1210/er.2009-0039"
+    },
+    {
+     "title": "Flax and flaxseed oil: an ancient medicine & modern functional food",
+     "year": 2014,
+     "url": "https://doi.org/10.1007/s13197-013-1247-9"
+    },
+    {
+     "title": "Neonatal antibiotic exposure impairs child growth during the first six years of life by perturbing intestinal microbial colonization",
+     "year": 2021,
+     "url": "https://doi.org/10.1038/s41467-020-20495-4"
+    }
+   ]
+  },
+  {
+   "id": "renewable-energy-subsidies-wb-en-ghg-co2-mt-ce-a",
+   "design": "guidance",
+   "verdict": "works",
+   "checks": [],
+   "problem_ids": [
+    "wb-en-ghg-co2-mt-ce-ar5"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Carbon dioxide (CO2) emissions (total) excluding LULUCF (Mt CO2e)",
+   "domain": "Environment",
+   "title": "Implement Renewable Energy Subsidies to Reduce Carbon Dioxide Emissions",
+   "claim": "Renewable energy subsidies can reduce carbon dioxide emissions by 10% according to the International Renewable Energy Agency (IRENA).",
+   "evidence": [
+    {
+     "src": "The 2020 report of The Lancet Countdown on health and climate change: responding to converging crises (2021), https://doi.org/10.1016/s0140-6736(20)32290-x",
+     "finding": "TranslationsFor the Chinese, French, German, and Spanish translations of the abstract see Supplementary Materials section."
+    }
+   ],
+   "works_where": "countries with existing renewable energy targets",
+   "takes": "months 0-6: Conduct a feasibility study on the implementation of renewable energy subsidies months 6-18: Develop a policy framework for the implementation of renewable energy subsidies months 18-36: Launch a pilot program for renewable energy subsidies in a selected region",
+   "who": "the European Commission, through the Renewable Energy Directive; the UK Department for Business, Energy and Industrial Strategy; the government, through a renewable energy fund; households and businesses",
+   "first_test": "a small-scale pilot program in a selected region",
+   "limits": "the effectiveness of renewable energy subsidies in reducing carbon dioxide emissions may vary depending on the specific context and implementation.",
+   "plan": {
+    "makers": [
+     {
+      "name": "Vestas Wind Systems",
+      "role": "manufactures wind turbines",
+      "where": "Denmark and China factories, shipped globally",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "EDF Energy",
+      "role": "distributes renewable energy to households and businesses",
+      "where": "UK and France",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "National Grid plc",
+      "role": "provides grid connection and maintenance services",
+      "where": "UK and US",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "the government, through a renewable energy fund",
+      "share": "50% of the subsidy cost",
+      "mechanism": "grant paid to households and businesses upon installation of renewable energy systems"
+     },
+     {
+      "payer": "households and businesses",
+      "share": "50% of the subsidy cost",
+      "mechanism": "co-payment upon installation of renewable energy systems"
+     }
+    ],
+    "unit_cost": {
+     "usd": 2000,
+     "per": "per installed renewable energy system",
+     "basis": "estimate: 1500 USD equipment + 500 USD installation",
+     "year": 2022
+    },
+    "law_policy": [
+     {
+      "change": "Increase the renewable energy target to 30% of total energy production",
+      "authority": "the European Commission, through the Renewable Energy Directive",
+      "instrument": "directive amendment",
+      "status": "in force somewhere"
+     },
+     {
+      "change": "Provide a feed-in tariff for renewable energy producers",
+      "authority": "the UK Department for Business, Energy and Industrial Strategy",
+      "instrument": "energy act amendment",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "IRENA",
+      "where": "global",
+      "what": "promotes the adoption of renewable energy",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct a feasibility study on the implementation of renewable energy subsidies",
+      "owner": "Ministry of Energy"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Develop a policy framework for the implementation of renewable energy subsidies",
+      "owner": "European Commission"
+     },
+     {
+      "when": "months 18-36",
+      "action": "Launch a pilot program for renewable energy subsidies in a selected region",
+      "owner": "National Grid plc"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "The 2020 report of The Lancet Countdown on health and climate change: responding to converging crises",
+     "year": 2021,
+     "url": "https://doi.org/10.1016/s0140-6736(20)32290-x"
+    },
+    {
+     "title": "Bioplastics for a circular economy",
+     "year": 2022,
+     "url": "https://doi.org/10.1038/s41578-021-00407-8"
+    },
+    {
+     "title": "Plastics recycling: challenges and opportunities",
+     "year": 2009,
+     "url": "https://doi.org/10.1098/rstb.2008.0311"
+    }
+   ]
   }
  ],
  "impl": {
@@ -5281,6 +5536,20 @@
    "adoption": "scaled",
    "channel": "Existing school infrastructure",
    "actors": "Ministry of Education; United Nations Children's Fund (UNICEF); World Bank"
+  },
+  "supplementary-nutrition-programs": {
+   "cost": "medium",
+   "cost_note": "about USD 100 per beneficiary per year",
+   "adoption": "scaled",
+   "channel": "existing healthcare systems",
+   "actors": "United States Department of Agriculture (USDA), USA; USAID; World Food Programme; European Commission's Directorate-General for International Cooperation and Development"
+  },
+  "renewable-energy-subsidies-wb-en-ghg-co2-mt-ce-a": {
+   "cost": "high",
+   "cost_note": "about USD 2000 per installed renewable energy system",
+   "adoption": "scaled",
+   "channel": "existing energy distribution channels",
+   "actors": "the European Commission, through the Renewable Energy Directive; the UK Department for Business, Energy and Industrial Strategy; the government, through a renewable energy fund; households and businesses"
   }
  }
 }

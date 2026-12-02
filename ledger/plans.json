@@ -125,6 +125,11 @@
    "n": 1,
    "at": "2026-12-02T03:38:41.576Z",
    "why": "held back by the test suite: not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:vaccination-programs'"
+  },
+  "wb-sl-uem-neet-ma-me-zs": {
+   "n": 1,
+   "at": "2026-12-02T03:44:30.839Z",
+   "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:vocational-training-programs'"
   }
  },
  "declined": {},
@@ -260,6 +265,18 @@
    "problem": "sdg-4-5-1",
    "at": "2026-12-02T03:37:30.184Z",
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "supplementary-nutrition-programs",
+   "problem": "wb-sn-itk-defc-zs",
+   "at": "2026-12-02T03:41:11.370Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "renewable-energy-subsidies-wb-en-ghg-co2-mt-ce-a",
+   "problem": "wb-en-ghg-co2-mt-ce-ar5",
+   "at": "2026-12-02T03:41:56.460Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
  "backfilled": [
@@ -374,5 +391,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-02T03:40:09.099Z"
+ "at": "2026-12-02T03:44:48.641Z"
 }
