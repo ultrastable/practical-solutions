@@ -1,19 +1,19 @@
 {
- "at": "2026-12-01T21:26:48.254Z",
+ "at": "2026-12-02T03:28:46.550Z",
  "readings": {
-  "impact.ready_share": 0.577,
+  "impact.ready_share": 0.545,
   "impact.held_back": 3,
   "impact.problems_covered": 0.952,
-  "impact.problems_seeking": 811,
-  "impact.catalogue_size": 47,
-  "reach.views_30d": 17145
+  "impact.problems_seeking": 793,
+  "impact.catalogue_size": 65,
+  "reach.views_30d": 18389
  },
  "assessments": [
   {
    "id": "impact.ready_share",
    "status": "unknown",
-   "gap": 0.050000000000000044,
-   "value": 0.577,
+   "gap": 0.08199999999999996,
+   "value": 0.545,
    "note": "history shorter than the plateau window"
   },
   {
@@ -33,22 +33,22 @@
   {
    "id": "impact.problems_seeking",
    "status": "unknown",
-   "gap": 41,
-   "value": 811,
+   "gap": 40,
+   "value": 793,
    "note": "history shorter than the plateau window"
   },
   {
    "id": "impact.catalogue_size",
    "status": "unknown",
-   "gap": 5,
-   "value": 47,
+   "gap": 7,
+   "value": 65,
    "note": "history shorter than the plateau window"
   },
   {
    "id": "reach.views_30d",
    "status": "unknown",
-   "gap": 1715,
-   "value": 17145,
+   "gap": 1839,
+   "value": 18389,
    "note": "history shorter than the plateau window"
   }
  ],
@@ -76,7 +76,7 @@
    },
    {
     "at": 1796104996171,
-    "v": 0.577
+    "v": 0.545
    }
   ],
   "impact.held_back": [
@@ -154,7 +154,7 @@
    },
    {
     "at": 1796104996171,
-    "v": 47
+    "v": 65
    }
   ],
   "reach.views_30d": [
@@ -180,7 +180,7 @@
    },
    {
     "at": 1796104996171,
-    "v": 17145
+    "v": 18389
    }
   ],
   "impact.problems_seeking": [
@@ -206,7 +206,7 @@
    },
    {
     "at": 1796104996171,
-    "v": 811
+    "v": 793
    }
   ]
  },
@@ -419,6 +419,72 @@
    "due": 1796262950244,
    "prediction": "reach.views_30d >= 9440 within 168 h",
    "at": 1795658153587
+  },
+  {
+   "key": "ready:teacher-training-programs",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.545,
+   "predicted": 0.568,
+   "due": 1796786917459,
+   "prediction": "impact.ready_share >= 0.568 within 168 h",
+   "at": 1796182126550
+  },
+  {
+   "key": "ready:sustainable-agriculture-practices",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.545,
+   "predicted": 0.568,
+   "due": 1796786917459,
+   "prediction": "impact.ready_share >= 0.568 within 168 h",
+   "at": 1796182126550
+  },
+  {
+   "key": "ready:f-gas-emission-reduction",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.545,
+   "predicted": 0.568,
+   "due": 1796786917459,
+   "prediction": "impact.ready_share >= 0.568 within 168 h",
+   "at": 1796182126550
+  },
+  {
+   "key": "ready:renewable-energy-subsidies",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.545,
+   "predicted": 0.568,
+   "due": 1796786917459,
+   "prediction": "impact.ready_share >= 0.568 within 168 h",
+   "at": 1796182126550
+  },
+  {
+   "key": "ready:emergency-shelter-provision",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.545,
+   "predicted": 0.568,
+   "due": 1796786917459,
+   "prediction": "impact.ready_share >= 0.568 within 168 h",
+   "at": 1796182126550
+  },
+  {
+   "key": "ready:lifestyle-intervention-program-for-diabetes",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.545,
+   "predicted": 0.568,
+   "due": 1796786917459,
+   "prediction": "impact.ready_share >= 0.568 within 168 h",
+   "at": 1796182126550
   }
  ]
 }
