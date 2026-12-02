@@ -1,11 +1,6 @@
 {
  "schema": "ps-plans-ledger/1",
  "failed": {
-  "wb-en-ghg-ch4-zg-ar5": {
-   "n": 1,
-   "at": "2026-12-01T22:02:39.334Z",
-   "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:unfccc-rice-cultivation-management'"
-  },
   "wb-en-ghg-ch4-pi-mt-ce-ar5": {
    "n": 1,
    "at": "2026-12-01T22:13:38.601Z",
@@ -150,6 +145,21 @@
    "n": 1,
    "at": "2026-12-02T04:05:01.119Z",
    "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:school-based-physical-activity-interventions' | not ok 366 - posts follow the hierarchy, sound human, end on a question, carry th"
+  },
+  "wb-en-ghg-ch4-zg-ar5": {
+   "n": 1,
+   "at": "2026-12-02T04:09:11.453Z",
+   "why": "held back by the test suite: not ok 101 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow'"
+  },
+  "who-nutrition-ant-whz-ne2": {
+   "n": 1,
+   "at": "2026-12-02T04:09:37.737Z",
+   "why": "held back by the test suite: not ok 101 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow'"
+  },
+  "wb-er-lnd-ptld-zs": {
+   "n": 1,
+   "at": "2026-12-02T04:10:04.103Z",
+   "why": "held back by the test suite: not ok 101 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow'"
   }
  },
  "declined": {},
@@ -471,5 +481,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-02T04:05:38.878Z"
+ "at": "2026-12-02T04:10:04.105Z"
 }
