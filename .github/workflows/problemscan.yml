@@ -12,7 +12,7 @@ on:
   workflow_dispatch:
     inputs: { budget: { description: 'indicators to measure this run', default: '600' } }
 concurrency: { group: problemscan, cancel-in-progress: false }
-permissions: { contents: write, actions: write }
+permissions: { contents: write, actions: write, models: read }
 jobs:
   scan:
     if: ${{ vars.HALT != '1' }}

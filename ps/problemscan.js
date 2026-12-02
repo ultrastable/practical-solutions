@@ -68,9 +68,11 @@ export function measure(rows, { lower, percent }, cfg = PACE) {
   return out;
 }
 export const RANK_RULE = 'Problems with a world figure in two years at least five years apart are ranked by pace: the yearly rate at which the thing that should fall is changing over about ten years (for a coverage that should rise, the share still left out). Growing problems rank first, then stalled ones, then the slowest improvers. Pace compares directions across different units; it does not measure how many people are harmed. Where the wording does not make clear whether a rise is good or bad, the entry is described as changing and is not ranked; a figure that starts from zero is described as new, never as growth. Problems with no usable world figure are listed unranked.';
+// BENEFIT-1: a problem the human-benefit screen scored below the minimum (ps/benefit.js, e.b.s) is listed but not ranked.
+const benefits = e => !e.b || e.b.s >= 2;
 export function rank(entries) {
-  const paced = entries.filter(e => e.m && e.m.pace != null).sort((a, b) => b.m.pace - a.m.pace || a.id.localeCompare(b.id));
-  const rest = entries.filter(e => !(e.m && e.m.pace != null)).sort((a, b) => (b.m ? 1 : 0) - (a.m ? 1 : 0) || a.title.localeCompare(b.title));
+  const paced = entries.filter(e => e.m && e.m.pace != null && benefits(e)).sort((a, b) => b.m.pace - a.m.pace || a.id.localeCompare(b.id));
+  const rest = entries.filter(e => !(e.m && e.m.pace != null && benefits(e))).sort((a, b) => (b.m ? 1 : 0) - (a.m ? 1 : 0) || a.title.localeCompare(b.title));
   return [...paced.map((e, i) => ({ ...e, rank: i + 1 })), ...rest.map(e => ({ ...e, rank: null }))];
 }
 
