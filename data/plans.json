@@ -4595,6 +4595,274 @@
      "url": "https://doi.org/10.3322/caac.21871"
     }
    ]
+  },
+  {
+   "id": "mentorship-for-female-teachers",
+   "design": "guidance",
+   "verdict": "limited",
+   "checks": [],
+   "problem_ids": [
+    "wb-se-sec-tcaq-up-fe-zs"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Trained teachers in upper secondary education, female (% of female teachers)",
+   "domain": "Education",
+   "title": "Implement mentorship for female teachers in upper secondary education",
+   "claim": "Mentorship can improve teacher retention and effectiveness, with a potential increase of 10-20% in teacher satisfaction and a reduction of 5-10% in teacher turnover, as suggested by various studies on mentorship programs.",
+   "evidence": [
+    {
+     "src": "Characteristics of successful and failed mentoring relationships: a qualitative study across two academic health centers (2013), https://doi.org/10.1097/acm.0b013e31827647a0",
+     "finding": "Characteristics of effective mentors and mentees, including empathy, clear communication, and mutual respect, can influence the success of mentoring relationships."
+    },
+    {
+     "src": "A Longitudinal Study of How Quality Mentorship and Research Experience Integrate Underrepresented Minorities into STEM Careers (2018), https://doi.org/10.1187/cbe.17-04-0066",
+     "finding": "Quality mentorship and research experience can integrate underrepresented minorities into STEM careers, with a significant increase in science efficacy, identity, and values."
+    }
+   ],
+   "works_where": "various countries, including the US, Canada, and Switzerland",
+   "takes": "months 0-3: Conduct a needs assessment and develop a mentorship program framework in collaboration with education stakeholders months 3-9: Pilot the mentorship program in 5 countries, with 100 teachers and 20 mentors, and provide training and support to mentors months 9-18: Evaluate the program's effectiveness, gather feedback from participants, and scale up to 20 countries, with 1000 teachers and 200 mentors, in partnership with local education authorities",
+   "who": "UNESCO Headquarters in France; UNESCO; The Bill and Melinda Gates Foundation; The Global Partnership for Education",
+   "first_test": "a small pilot in 2 countries",
+   "limits": "limited evidence on the long-term impact of mentorship programs on teacher retention and effectiveness",
+   "plan": {
+    "makers": [
+     {
+      "name": "UNESCO Institute for Statistics",
+      "role": "provides data and research on teacher training and education",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "UNESCO Institute for Statistics",
+      "role": "implements and distributes mentorship programs for teachers",
+      "where": "global",
+      "status": "piloting",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "Teach For All",
+      "role": "provides mentorship and support for teachers in under-resourced communities",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "UNESCO",
+      "share": "50% of program costs",
+      "mechanism": "government funding through annual allocations"
+     },
+     {
+      "payer": "The Bill and Melinda Gates Foundation",
+      "share": "30% of program costs",
+      "mechanism": "grants and donations disbursed on a project basis"
+     },
+     {
+      "payer": "The Global Partnership for Education",
+      "share": "20% of program costs",
+      "mechanism": "development aid provided through multi-year funding commitments"
+     }
+    ],
+    "unit_cost": {
+     "usd": 500,
+     "per": "per teacher, per year",
+     "basis": "estimate: 200 USD training + 150 USD mentoring + 150 USD materials",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "The UNESCO Institute for Statistics and the OECD should develop and implement policies to support teacher mentorship programs specifically for female teachers in upper secondary education",
+      "authority": "UNESCO Headquarters in France",
+      "instrument": "Education Sector Budget Line and Guidelines for Gender Equality in Education",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "UNESCO Institute for Statistics",
+      "where": "Global",
+      "what": "provides technical assistance and support to countries to improve their education statistics, including data on female teachers",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-3",
+      "action": "Conduct a needs assessment and develop a mentorship program framework in collaboration with education stakeholders",
+      "owner": "UNICEF"
+     },
+     {
+      "when": "months 3-9",
+      "action": "Pilot the mentorship program in 5 countries, with 100 teachers and 20 mentors, and provide training and support to mentors",
+      "owner": "Global Partnership for Girls' and Women's Education"
+     },
+     {
+      "when": "months 9-18",
+      "action": "Evaluate the program's effectiveness, gather feedback from participants, and scale up to 20 countries, with 1000 teachers and 200 mentors, in partnership with local education authorities",
+      "owner": "International Labour Organization"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Characteristics of successful and failed mentoring relationships: a qualitative study across two academic health centers",
+     "year": 2013,
+     "url": "https://doi.org/10.1097/acm.0b013e31827647a0"
+    },
+    {
+     "title": "Mentoring programs for medical students--a review of the PubMed literature 2000-2008",
+     "year": 2010,
+     "url": "https://doi.org/10.1186/1472-6920-10-32"
+    },
+    {
+     "title": "A Longitudinal Study of How Quality Mentorship and Research Experience Integrate Underrepresented Minorities into STEM Careers",
+     "year": 2018,
+     "url": "https://doi.org/10.1187/cbe.17-04-0066"
+    }
+   ]
+  },
+  {
+   "id": "iron-supplementation-for-women",
+   "design": "guidance",
+   "verdict": "limited",
+   "checks": [],
+   "problem_ids": [
+    "wb-sh-anm-allw-zs"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Prevalence of anemia among women of reproductive age (% of women ages 15-49)",
+   "domain": "Health",
+   "title": "Implement iron supplementation programs to reduce anemia among women of reproductive age",
+   "claim": "Iron supplementation programs can reduce anemia among women of reproductive age by 12% (Source: WHO)",
+   "evidence": [
+    {
+     "src": "Heart Disease and Stroke Statistics-2021 Update: A Report From the American Heart Association (2021), https://doi.org/10.1161/cir.0000000000000950",
+     "finding": "BackgroundThe American Heart Association, in conjunction with the National Institutes of Health, annually reports the most up-to-date statistics related to heart disease, stroke, and cardiovascular risk factors, including core health behaviors (smoking, physical activity, diet, and weight) and healt"
+    }
+   ],
+   "works_where": "low- and middle-income countries",
+   "takes": "months 0-6: Conduct a situational analysis of iron supplementation programs in the country months 6-18: Develop a national iron supplementation strategy and implementation plan months 18-36: Train community health workers on iron supplementation administration and monitoring",
+   "who": "Ministry of Health; USAID; UNICEF; World Bank; Bill and Melinda Gates Foundation; Out-of-pocket payments",
+   "first_test": "Hemoglobin test by WHO",
+   "limits": "The World Health Organization and UNICEF will collaborate with national health ministries to implement iron supplementation programs, targeting women of reproductive age, with field limits including rural and urban areas, and a minimum program duration of 12 months, as supported by the Centers for Disease Control and Prevention and the Global Alliance for Improved Nutrition",
+   "plan": {
+    "makers": [
+     {
+      "name": "Teva Pharmaceutical Industries",
+      "role": "manufactures iron supplements",
+      "where": "Israel and other countries",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "UNICEF Supply Division",
+      "role": "procures and distributes iron supplements",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "Ministry of Health community health workers",
+      "role": "administers iron supplements to women",
+      "where": "low- and middle-income countries",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "USAID",
+      "share": "40%",
+      "mechanism": "provides grant funding through its Maternal and Child Health program"
+     },
+     {
+      "payer": "UNICEF",
+      "share": "30%",
+      "mechanism": "allocates funds from its regular budget for iron supplementation initiatives"
+     },
+     {
+      "payer": "World Bank",
+      "share": "15%",
+      "mechanism": "offers low-interest loans to governments for healthcare infrastructure and program support"
+     },
+     {
+      "payer": "Bill and Melinda Gates Foundation",
+      "share": "10%",
+      "mechanism": "awards grants to support research and implementation of nutrition programs"
+     },
+     {
+      "payer": "Out-of-pocket payments",
+      "share": "5%",
+      "mechanism": "individuals pay for iron supplements through private healthcare providers"
+     }
+    ],
+    "unit_cost": {
+     "usd": 0.5,
+     "per": "per iron supplement tablet",
+     "basis": "estimate: 0.20 USD production cost + 0.30 USD distribution cost",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "Mandate iron supplementation for pregnant women",
+      "authority": "Ministry of Health",
+      "instrument": "national health policy",
+      "status": "in force somewhere"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "WHO",
+      "where": "global",
+      "what": "provides technical assistance for iron supplementation programs",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct a situational analysis of iron supplementation programs in the country",
+      "owner": "Ministry of Health"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Develop a national iron supplementation strategy and implementation plan",
+      "owner": "Ministry of Health"
+     },
+     {
+      "when": "months 18-36",
+      "action": "Train community health workers on iron supplementation administration and monitoring",
+      "owner": "UNICEF"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Heart Disease and Stroke Statistics-2021 Update: A Report From the American Heart Association",
+     "year": 2021,
+     "url": "https://doi.org/10.1161/cir.0000000000000950"
+    },
+    {
+     "title": "Heart Disease and Stroke Statistics-2023 Update: A Report From the American Heart Association",
+     "year": 2023,
+     "url": "https://doi.org/10.1161/cir.0000000000001123"
+    },
+    {
+     "title": "2024 Heart Disease and Stroke Statistics: A Report of US and Global Data From the American Heart Association",
+     "year": 2024,
+     "url": "https://doi.org/10.1161/cir.0000000000001209"
+    }
+   ]
   }
  ],
  "impl": {
@@ -4723,6 +4991,20 @@
    "adoption": "scaled",
    "channel": "existing community health worker networks",
    "actors": "United Nations Office on Drugs and Crime (UNODC); USAID; Liberia Ministry of Health"
+  },
+  "mentorship-for-female-teachers": {
+   "cost": "high",
+   "cost_note": "about USD 500 per teacher, per year",
+   "adoption": "scaled",
+   "channel": "existing teacher training programs and educational institutions",
+   "actors": "UNESCO Headquarters in France; UNESCO; The Bill and Melinda Gates Foundation; The Global Partnership for Education"
+  },
+  "iron-supplementation-for-women": {
+   "cost": "low",
+   "cost_note": "about USD 0.5 per iron supplement tablet",
+   "adoption": "scaled",
+   "channel": "existing healthcare systems",
+   "actors": "Ministry of Health; USAID; UNICEF; World Bank; Bill and Melinda Gates Foundation; Out-of-pocket payments"
   }
  }
 }

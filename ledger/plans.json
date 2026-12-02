@@ -1,16 +1,6 @@
 {
  "schema": "ps-plans-ledger/1",
  "failed": {
-  "kmc": {
-   "n": 1,
-   "at": "2026-12-01T21:26:56.879Z",
-   "why": "held back by the test suite: not ok 355 - every user story passes against the rendered site | error: |-"
-  },
-  "wb-se-sec-tcaq-up-fe-zs": {
-   "n": 1,
-   "at": "2026-12-01T21:27:42.801Z",
-   "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:teacher-training-programs'"
-  },
   "wb-en-ghg-ch4-zg-ar5": {
    "n": 1,
    "at": "2026-12-01T22:02:39.334Z",
@@ -125,6 +115,11 @@
    "n": 1,
    "at": "2026-12-01T23:26:25.165Z",
    "why": "held back by the test suite: not ok 101 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow'"
+  },
+  "kmc": {
+   "n": 1,
+   "at": "2026-12-02T03:32:38.555Z",
+   "why": "held back by the test suite: not ok 101 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow' | not ok 355 - every user story passes against the rendered site | error: |-"
   }
  },
  "declined": {},
@@ -235,6 +230,18 @@
    "id": "community-based-violence-prevention",
    "problem": "sdg-16-1-2",
    "at": "2026-12-01T23:20:49.182Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "mentorship-for-female-teachers",
+   "problem": "wb-se-sec-tcaq-up-fe-zs",
+   "at": "2026-12-02T03:31:09.325Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "iron-supplementation-for-women",
+   "problem": "wb-sh-anm-allw-zs",
+   "at": "2026-12-02T03:31:42.040Z",
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
@@ -350,5 +357,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-01T23:26:25.167Z"
+ "at": "2026-12-02T03:34:33.313Z"
 }
