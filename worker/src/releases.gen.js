@@ -5,8 +5,193 @@ export const RELEASES = {
  "schema": "ps-releases/1",
  "min_days": 1,
  "max_gap_days": 7,
- "count": 12,
+ "count": 13,
  "releases": [
+  {
+   "version": "2026.12.02",
+   "date": "2026-12-02",
+   "first": false,
+   "through": "2026-12-02T03:28:50Z",
+   "added": {
+    "problems": [],
+    "solutions": [
+     {
+      "id": "birth-registration-outreach-program",
+      "title": "Increase completeness of birth registration through outreach program"
+     },
+     {
+      "id": "carbon-capture-and-storage",
+      "title": "Reduce Carbon Dioxide Emissions from Fugitive Emissions through Carbon Capture and Storage"
+     },
+     {
+      "id": "cash-transfer-programmes-for-food-insecurity",
+      "title": "Implement Cash Transfer Programmes to Reduce Severe Food Insecurity"
+     },
+     {
+      "id": "community-based-health-insurance",
+      "title": "Implement Community-Based Health Insurance to reduce household health expenditures"
+     },
+     {
+      "id": "community-based-violence-prevention",
+      "title": "Implement community-based violence prevention to reduce conflict-related deaths"
+     },
+     {
+      "id": "electric-vehicle-incentives",
+      "title": "Implement Electric Vehicle Incentives to Reduce Nitrous Oxide Emissions from Transport"
+     },
+     {
+      "id": "emergency-shelter-provision",
+      "title": "Provide emergency shelter for internally displaced persons"
+     },
+     {
+      "id": "f-gas-emission-reduction",
+      "title": "Reduce F-gas emissions from industrial processes through process optimization and redesign"
+     },
+     {
+      "id": "iron-supplementation-programs",
+      "title": "Implement Iron Supplementation Programs to Reduce Anaemia in Non-Pregnant Women"
+     },
+     {
+      "id": "landfill-methane-capture",
+      "title": "Reduce Nitrous oxide emissions from Waste through Landfill Methane Capture"
+     },
+     {
+      "id": "lifestyle-intervention-program-for-diabetes",
+      "title": "Implement a lifestyle intervention program to reduce diabetes prevalence"
+     },
+     {
+      "id": "migrant-rescue-operations",
+      "title": "Conduct migrant rescue operations to reduce deaths and disappearances during migration"
+     },
+     {
+      "id": "renewable-energy-integration",
+      "title": "Reduce carbon dioxide emissions from the power industry through renewable energy integration"
+     },
+     {
+      "id": "renewable-energy-subsidies",
+      "title": "Implement renewable energy subsidies to reduce greenhouse gas emissions"
+     },
+     {
+      "id": "renewable-energy-subsidies-wb-en-ghg-co2-zg-ar5",
+      "title": "Implement Renewable Energy Subsidies to Reduce CO2 Emissions"
+     },
+     {
+      "id": "sustainable-agriculture-practices",
+      "title": "Implement sustainable agriculture practices to reduce nitrous oxide emissions"
+     },
+     {
+      "id": "teacher-training-programs",
+      "title": "Implement Teacher Training Programs to Increase Trained Teachers in Upper Secondary Education"
+     },
+     {
+      "id": "un-industrial-development-organization-ccs",
+      "title": "Reduce Methane Emissions from Industrial Processes through Carbon Capture and Storage"
+     }
+    ],
+    "syntheses": [],
+    "insights": [
+     {
+      "id": "cash-transfer-programmes-for-food-insecurity:0f49afe7d6",
+      "title": "cash-transfer-programmes-for-food-insecurity: Inequitable distribution of cash transfers"
+     },
+     {
+      "id": "cash-transfer-programmes-for-food-insecurity:2f7de345bc",
+      "title": "cash-transfer-programmes-for-food-insecurity: Lack of long-term sustainability and scalability"
+     },
+     {
+      "id": "cash-transfer-programmes-for-food-insecurity:5f0fb2dec2",
+      "title": "cash-transfer-programmes-for-food-insecurity: Assumption of direct correlation between cash transfers and food security"
+     },
+     {
+      "id": "cash-transfer-programmes-for-food-insecurity:83618bee0b",
+      "title": "cash-transfer-programmes-for-food-insecurity: Increased food insecurity despite cash transfers"
+     },
+     {
+      "id": "community-based-health-insurance:005be14c02",
+      "title": "community-based-health-insurance: Increased household health expenditures"
+     },
+     {
+      "id": "community-based-health-insurance:07707c4eb1",
+      "title": "community-based-health-insurance: Assumption of long-term sustainability"
+     },
+     {
+      "id": "community-based-health-insurance:59522460cc",
+      "title": "community-based-health-insurance: Inadequate risk pooling and premium setting"
+     },
+     {
+      "id": "community-based-health-insurance:801ddecf16",
+      "title": "community-based-health-insurance: Vulnerable populations with limited access to healthcare"
+     },
+     {
+      "id": "emergency-shelter-provision:2703203c15",
+      "title": "emergency-shelter-provision: Increased mortality and morbidity despite emergency shelter provision"
+     },
+     {
+      "id": "emergency-shelter-provision:9460853b8f",
+      "title": "emergency-shelter-provision: Assumption that emergency shelter provision is the primary factor influencing mortality and morbidity rates"
+     },
+     {
+      "id": "emergency-shelter-provision:97af23c417",
+      "title": "emergency-shelter-provision: Vulnerable populations such as the elderly, children, and those with pre-existing medical conditions"
+     },
+     {
+      "id": "emergency-shelter-provision:bb56fc29df",
+      "title": "emergency-shelter-provision: Inadequate provision of emergency shelter, poor shelter quality, or insufficient support services"
+     },
+     {
+      "id": "f-gas-emission-reduction:488cde3bb2",
+      "title": "f-gas-emission-reduction: The assumption that all industrial processes can be optimized or redesigned to reduce F-gas emissions without significant drawbacks"
+     },
+     {
+      "id": "f-gas-emission-reduction:8c80793afd",
+      "title": "f-gas-emission-reduction: Potential long-term unintended consequences of process optimization and redesign on F-gas emissions"
+     },
+     {
+      "id": "f-gas-emission-reduction:e25db08d2a",
+      "title": "f-gas-emission-reduction: The guidelines for reducing F-gas emissions may not account for specific industrial processes that could be negatively impacted"
+     },
+     {
+      "id": "f-gas-emission-reduction:f2d462100f",
+      "title": "f-gas-emission-reduction: Process optimization and redesign have no significant impact on F-gas emissions"
+     }
+    ],
+    "features": [
+     {
+      "id": "ee15e12",
+      "pr": 289,
+      "title": "Generated plans for scanned problems ship; loop fails loudly"
+     },
+     {
+      "id": "595f4fe",
+      "pr": 290,
+      "title": "Isolate the plan that breaks the suite, keep the rest"
+     },
+     {
+      "id": "99f3f8f",
+      "pr": 291,
+      "title": "Plural and placeholder offices are not named actors"
+     },
+     {
+      "id": "7efed85",
+      "pr": 292,
+      "title": "Productive pass starts the next pass"
+     }
+    ]
+   },
+   "totals": {
+    "problems": 21,
+    "solutions": 44,
+    "syntheses": 3,
+    "insights": 115
+   },
+   "counts": {
+    "problems": 0,
+    "solutions": 18,
+    "syntheses": 0,
+    "insights": 16,
+    "features": 4
+   }
+  },
   {
    "version": "2026.12.01",
    "date": "2026-12-01",
