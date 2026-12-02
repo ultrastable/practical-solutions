@@ -1,6 +1,6 @@
 {
  "schema": "ps-pipeline/1",
- "at": "2026-11-30T20:19:42.912Z",
+ "at": "2026-12-02T04:37:27.540Z",
  "rules": {
   "window_days": 7,
   "min_substantive_7d": 3,
@@ -15,35 +15,21 @@
  "counts": {
   "intake": 812,
   "triage": 388,
-  "solved_problems": 21,
+  "solved_problems": 53,
   "queue": 12,
   "evidence_leads": 12,
-  "solutions": 26,
-  "evidence_items": 29,
+  "solutions": 60,
+  "evidence_items": 64,
   "verified": 4,
   "bca": 6,
-  "redteam_findings": 99,
-  "leads": 116,
+  "redteam_findings": 115,
+  "leads": 121,
   "leads_open": 7,
-  "leads_consumed": 3,
+  "leads_consumed": 4,
   "syntheses_proposed": 2,
   "syntheses_verified": 3
  },
  "queue": [
-  {
-   "id": "wb-sn-itk-svfi-zs",
-   "title": "Prevalence of severe food insecurity in the population (%)",
-   "rank": 15,
-   "status": "getting worse",
-   "advocate": "advocate:wb-sn-itk-svfi-zs",
-   "duty": "find evidence, get a solution listed, or step aside after 14 days",
-   "since": "2026-11-21T11:34:22.711Z",
-   "last_move": "2026-11-24T14:59:03.023Z",
-   "turns": 10,
-   "hits": 5,
-   "candidates": [],
-   "proposed": "2026-11-24T14:59:03.023Z"
-  },
   {
    "id": "wb-sn-itk-msfi-zs",
    "title": "Prevalence of moderate or severe food insecurity in the population (%)",
@@ -53,7 +39,7 @@
    "duty": "find evidence, get a solution listed, or step aside after 14 days",
    "since": "2026-11-21T11:34:22.711Z",
    "last_move": "2026-11-30T00:21:36.110Z",
-   "turns": 10,
+   "turns": 11,
    "hits": 5,
    "candidates": [],
    "proposed": "2026-11-30T00:21:36.110Z"
@@ -67,7 +53,7 @@
    "duty": "find evidence, get a solution listed, or step aside after 14 days",
    "since": "2026-11-21T11:34:22.711Z",
    "last_move": "2026-11-30T06:31:53.316Z",
-   "turns": 10,
+   "turns": 11,
    "hits": 5,
    "candidates": [],
    "proposed": "2026-11-30T06:31:53.316Z"
@@ -81,7 +67,7 @@
    "duty": "find evidence, get a solution listed, or step aside after 14 days",
    "since": "2026-11-21T11:34:22.711Z",
    "last_move": "2026-11-30T12:42:19.214Z",
-   "turns": 10,
+   "turns": 11,
    "hits": 5,
    "candidates": [],
    "proposed": "2026-11-30T12:42:19.214Z"
@@ -95,20 +81,7 @@
    "duty": "find evidence, get a solution listed, or step aside after 14 days",
    "since": "2026-11-21T11:34:22.711Z",
    "last_move": "2026-11-21T11:38:05.547Z",
-   "turns": 10,
-   "hits": 5,
-   "candidates": []
-  },
-  {
-   "id": "wb-se-sec-tcaq-up-zs",
-   "title": "Trained teachers in upper secondary education (% of total teachers)",
-   "rank": 5,
-   "status": "getting worse",
-   "advocate": "advocate:wb-se-sec-tcaq-up-zs",
-   "duty": "find evidence, get a solution listed, or step aside after 14 days",
-   "since": "2026-11-21T11:34:22.711Z",
-   "last_move": "2026-11-21T11:38:05.547Z",
-   "turns": 10,
+   "turns": 11,
    "hits": 5,
    "candidates": []
   },
@@ -121,34 +94,8 @@
    "duty": "find evidence, get a solution listed, or step aside after 14 days",
    "since": "2026-11-21T11:34:22.711Z",
    "last_move": "2026-11-21T11:38:05.547Z",
-   "turns": 10,
+   "turns": 11,
    "hits": 1,
-   "candidates": []
-  },
-  {
-   "id": "wb-en-ghg-n2o-zg-ar5",
-   "title": "Nitrous oxide (N2O) emissions (total) excluding LULUCF (% change from 1990)",
-   "rank": 7,
-   "status": "getting worse",
-   "advocate": "advocate:wb-en-ghg-n2o-zg-ar5",
-   "duty": "find evidence, get a solution listed, or step aside after 14 days",
-   "since": "2026-11-21T11:34:22.711Z",
-   "last_move": "2026-11-21T11:38:05.547Z",
-   "turns": 10,
-   "hits": 1,
-   "candidates": []
-  },
-  {
-   "id": "wb-en-ghg-fgas-ip-mt-ce-ar5",
-   "title": "F-gases emissions from Industrial Processes (Mt CO2e)",
-   "rank": 8,
-   "status": "getting worse",
-   "advocate": "advocate:wb-en-ghg-fgas-ip-mt-ce-ar5",
-   "duty": "find evidence, get a solution listed, or step aside after 14 days",
-   "since": "2026-11-21T11:34:22.711Z",
-   "last_move": "2026-11-21T11:38:05.547Z",
-   "turns": 10,
-   "hits": 5,
    "candidates": []
   },
   {
@@ -160,20 +107,7 @@
    "duty": "find evidence, get a solution listed, or step aside after 14 days",
    "since": "2026-11-21T11:34:22.711Z",
    "last_move": "2026-11-21T11:38:05.547Z",
-   "turns": 10,
-   "hits": 5,
-   "candidates": []
-  },
-  {
-   "id": "who-finprotection-imp-np-rel-level-million",
-   "title": "Total population pushed below a relative poverty line by household health expenditures - 60% of median daily per capita consumption or income (millions, regional, global)",
-   "rank": 11,
-   "status": "getting worse",
-   "advocate": "advocate:who-finprotection-imp-np-rel-level-million",
-   "duty": "find evidence, get a solution listed, or step aside after 14 days",
-   "since": "2026-11-21T11:34:22.711Z",
-   "last_move": "2026-11-21T11:38:05.547Z",
-   "turns": 10,
+   "turns": 11,
    "hits": 5,
    "candidates": []
   },
@@ -186,8 +120,73 @@
    "duty": "find evidence, get a solution listed, or step aside after 14 days",
    "since": "2026-11-21T11:34:22.711Z",
    "last_move": "2026-11-21T11:38:05.547Z",
-   "turns": 10,
+   "turns": 11,
    "hits": 5,
+   "candidates": []
+  },
+  {
+   "id": "wb-en-ghg-n2o-pi-mt-ce-ar5",
+   "title": "Nitrous oxide (N2O) emissions from Power Industry (Energy) (Mt CO2e)",
+   "rank": 13,
+   "status": "getting worse",
+   "advocate": "advocate:wb-en-ghg-n2o-pi-mt-ce-ar5",
+   "duty": "find evidence, get a solution listed, or step aside after 14 days",
+   "since": "2026-12-02T04:37:27.540Z",
+   "last_move": "2026-12-02T04:37:27.540Z",
+   "turns": 0,
+   "hits": 0,
+   "candidates": []
+  },
+  {
+   "id": "who-finprotection-imp-prel-level-million",
+   "title": "Total population pushed further below a relative poverty line by household health expenditures - 60% of median daily per capita consumption or income (millions, regional, global)",
+   "rank": 14,
+   "status": "getting worse",
+   "advocate": "advocate:who-finprotection-imp-prel-level-million",
+   "duty": "find evidence, get a solution listed, or step aside after 14 days",
+   "since": "2026-12-02T04:37:27.540Z",
+   "last_move": "2026-12-02T04:37:27.540Z",
+   "turns": 0,
+   "hits": 0,
+   "candidates": []
+  },
+  {
+   "id": "who-finprotection-imp-np-rel-level-sh",
+   "title": "Total population pushed below a relative poverty line by household health expenditures - 60% of median daily per capita consumption or income (%, regional, global)",
+   "rank": 22,
+   "status": "getting worse",
+   "advocate": "advocate:who-finprotection-imp-np-rel-level-sh",
+   "duty": "find evidence, get a solution listed, or step aside after 14 days",
+   "since": "2026-12-02T04:37:27.540Z",
+   "last_move": "2026-12-02T04:37:27.540Z",
+   "turns": 0,
+   "hits": 0,
+   "candidates": []
+  },
+  {
+   "id": "wb-sh-uhc-fh40-large",
+   "title": "Proportion of population facing large (but non-impoverishing) out-of-pocket health expenditure (%)",
+   "rank": 29,
+   "status": "getting worse",
+   "advocate": "advocate:wb-sh-uhc-fh40-large",
+   "duty": "find evidence, get a solution listed, or step aside after 14 days",
+   "since": "2026-12-02T04:37:27.540Z",
+   "last_move": "2026-12-02T04:37:27.540Z",
+   "turns": 0,
+   "hits": 0,
+   "candidates": []
+  },
+  {
+   "id": "wb-en-ghg-ch4-fe-mt-ce-ar5",
+   "title": "Methane (CH4) emissions from Fugitive Emissions (Energy) (Mt CO2e)",
+   "rank": 32,
+   "status": "getting worse",
+   "advocate": "advocate:wb-en-ghg-ch4-fe-mt-ce-ar5",
+   "duty": "find evidence, get a solution listed, or step aside after 14 days",
+   "since": "2026-12-02T04:37:27.540Z",
+   "last_move": "2026-12-02T04:37:27.540Z",
+   "turns": 0,
+   "hits": 0,
    "candidates": []
   }
  ],
@@ -251,6 +250,56 @@
   {
    "at": "2026-11-21T11:34:22.711Z",
    "id": "wb-se-pre-tcaq-zs",
+   "event": "advocate assigned"
+  },
+  {
+   "at": "2026-12-02T04:37:27.540Z",
+   "id": "wb-sn-itk-svfi-zs",
+   "event": "solved"
+  },
+  {
+   "at": "2026-12-02T04:37:27.540Z",
+   "id": "wb-se-sec-tcaq-up-zs",
+   "event": "solved"
+  },
+  {
+   "at": "2026-12-02T04:37:27.540Z",
+   "id": "wb-en-ghg-n2o-zg-ar5",
+   "event": "solved"
+  },
+  {
+   "at": "2026-12-02T04:37:27.540Z",
+   "id": "wb-en-ghg-fgas-ip-mt-ce-ar5",
+   "event": "solved"
+  },
+  {
+   "at": "2026-12-02T04:37:27.540Z",
+   "id": "who-finprotection-imp-np-rel-level-million",
+   "event": "solved"
+  },
+  {
+   "at": "2026-12-02T04:37:27.540Z",
+   "id": "wb-en-ghg-n2o-pi-mt-ce-ar5",
+   "event": "advocate assigned"
+  },
+  {
+   "at": "2026-12-02T04:37:27.540Z",
+   "id": "who-finprotection-imp-prel-level-million",
+   "event": "advocate assigned"
+  },
+  {
+   "at": "2026-12-02T04:37:27.540Z",
+   "id": "who-finprotection-imp-np-rel-level-sh",
+   "event": "advocate assigned"
+  },
+  {
+   "at": "2026-12-02T04:37:27.540Z",
+   "id": "wb-sh-uhc-fh40-large",
+   "event": "advocate assigned"
+  },
+  {
+   "at": "2026-12-02T04:37:27.540Z",
+   "id": "wb-en-ghg-ch4-fe-mt-ce-ar5",
    "event": "advocate assigned"
   }
  ],
@@ -645,27 +694,49 @@
    },
    "moved": 0,
    "intake": 0
+  },
+  {
+   "at": "2026-12-02T04:37:27.540Z",
+   "source": "run",
+   "counts": {
+    "intake": 812,
+    "triage": 388,
+    "solved_problems": 53,
+    "queue": 12,
+    "evidence_leads": 12,
+    "solutions": 60,
+    "evidence_items": 64,
+    "verified": 4,
+    "bca": 6,
+    "redteam_findings": 115,
+    "leads": 121,
+    "leads_open": 7,
+    "leads_consumed": 4,
+    "syntheses_proposed": 2,
+    "syntheses_verified": 3
+   },
+   "moved": 118,
+   "intake": 0
   }
  ],
  "health": {
-  "status": "stalled",
+  "status": "ok",
   "window_days": 7,
   "covered_days": 7,
-  "days_since_substantive": 3.1,
-  "substantive_moves": 17,
+  "days_since_substantive": 0,
+  "substantive_moves": 133,
   "intake_moves": 0,
   "by_kind": {
-   "solutions": 2,
-   "evidence_items": 2,
-   "leads_consumed": 3,
-   "redteam_findings": 10
+   "solved_problems": 32,
+   "solutions": 36,
+   "evidence_items": 37,
+   "leads_consumed": 4,
+   "redteam_findings": 24
   },
   "runs": 7,
   "idle_runs": 3,
   "idle_share": 0.42857142857142855,
-  "reasons": [
-   "no substantive move for 3.1 days, the ceiling is 3"
-  ],
+  "reasons": [],
   "trivial_note": "Intake (new indicators) is inflow and does not count as substantive; a run that changes no count is churn."
  }
 }
