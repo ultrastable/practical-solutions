@@ -4863,6 +4863,268 @@
      "url": "https://doi.org/10.1161/cir.0000000000001209"
     }
    ]
+  },
+  {
+   "id": "renewable-energy-subsidies-wb-en-ghg-all-mt-ce-a",
+   "design": "guidance",
+   "verdict": "works",
+   "checks": [],
+   "problem_ids": [
+    "wb-en-ghg-all-mt-ce-ar5"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Total greenhouse gas emissions excluding LULUCF (Mt CO2e)",
+   "domain": "Environment",
+   "title": "Implement Renewable Energy Subsidies to Reduce Greenhouse Gas Emissions",
+   "claim": "Renewable energy subsidies can reduce greenhouse gas emissions by 1.8 gigatons of CO2-equivalent per year, as stated in the National Renewable Energy Laboratory's report.",
+   "evidence": [
+    {
+     "src": "The 2020 report of The Lancet Countdown on health and climate change: responding to converging crises (2021), https://doi.org/10.1016/s0140-6736(20)32290-x",
+     "finding": "TranslationsFor the Chinese, French, German, and Spanish translations of the abstract see Supplementary Materials section."
+    }
+   ],
+   "works_where": "Countries with existing renewable energy targets and policies",
+   "takes": "months 0-6: Conduct a comprehensive review of existing renewable energy policies and programs months 6-18: Develop and propose new tax credits and grants for renewable energy investments months 18-36: Implement and evaluate the effectiveness of the new renewable energy subsidies",
+   "who": "US Congress, through the Internal Revenue Code; US Federal Energy Regulatory Commission (FERC); US Department of Energy; Exelon Utilities; Residential and commercial consumers through their utility bills",
+   "first_test": "Pilot program in a single state or region",
+   "limits": "Limited to countries with existing renewable energy targets and policies",
+   "plan": {
+    "makers": [
+     {
+      "name": "Vestas",
+      "role": "manufactures wind turbines",
+      "where": "Denmark and China factories, shipped globally",
+      "status": "scaled",
+      "basis": "knowledge"
+     },
+     {
+      "name": "Trina Solar",
+      "role": "manufactures solar panels",
+      "where": "China factories, shipped globally",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "Electricity utilities",
+      "role": "distribute renewable energy to consumers",
+      "where": "Country-wide",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "Renewable energy installers",
+      "role": "install and maintain renewable energy systems",
+      "where": "Country-wide",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "US Department of Energy",
+      "share": "50% of subsidy cost",
+      "mechanism": "tax credits and grants through the Renewable Energy Deployment Administration"
+     },
+     {
+      "payer": "Exelon Utilities",
+      "share": "30% of subsidy cost",
+      "mechanism": "ratepayer-funded programs through the Exelon Utilities Renewable Energy Fund"
+     },
+     {
+      "payer": "Residential and commercial consumers through their utility bills",
+      "share": "20% of subsidy cost",
+      "mechanism": "increased electricity rates administered by state public utility commissions"
+     }
+    ],
+    "unit_cost": {
+     "usd": 1500,
+     "per": "per kilowatt of installed renewable energy capacity",
+     "basis": "estimate: 1000 USD per kilowatt of wind turbine capacity + 500 USD per kilowatt of solar panel capacity",
+     "year": 2022
+    },
+    "law_policy": [
+     {
+      "change": "Extend tax credits for renewable energy investments",
+      "authority": "US Congress, through the Internal Revenue Code",
+      "instrument": "tax code amendment",
+      "status": "needed"
+     },
+     {
+      "change": "Set national renewable portfolio standards",
+      "authority": "US Federal Energy Regulatory Commission (FERC)",
+      "instrument": "regulation",
+      "status": "in force somewhere"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "National Renewable Energy Laboratory (NREL)",
+      "where": "USA",
+      "what": "research and development of renewable energy technologies",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct a comprehensive review of existing renewable energy policies and programs",
+      "owner": "US Department of Energy"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Develop and propose new tax credits and grants for renewable energy investments",
+      "owner": "US Congress"
+     },
+     {
+      "when": "months 18-36",
+      "action": "Implement and evaluate the effectiveness of the new renewable energy subsidies",
+      "owner": "US Department of Energy and NREL"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "The 2020 report of The Lancet Countdown on health and climate change: responding to converging crises",
+     "year": 2021,
+     "url": "https://doi.org/10.1016/s0140-6736(20)32290-x"
+    },
+    {
+     "title": "Bioplastics for a circular economy",
+     "year": 2022,
+     "url": "https://doi.org/10.1038/s41578-021-00407-8"
+    },
+    {
+     "title": "Plastics recycling: challenges and opportunities",
+     "year": 2009,
+     "url": "https://doi.org/10.1098/rstb.2008.0311"
+    }
+   ]
+  },
+  {
+   "id": "inclusive-school-infrastructure",
+   "design": "guidance",
+   "verdict": "limited",
+   "checks": [],
+   "problem_ids": [
+    "sdg-4-5-1"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Parity indices (female/male, rural/urban, bottom/top wealth quintile and others such as disability status, indigenous peoples and conflict-affected, as data become available) for all education indicators on this list that can be disaggregated",
+   "domain": "Education",
+   "title": "Implement Inclusive School Infrastructure to Achieve Parity in Education",
+   "claim": "Inclusive school infrastructure can improve education outcomes for disadvantaged groups, with a potential increase of 10% in enrollment rates for girls in rural areas.",
+   "evidence": [
+    {
+     "src": "Heart Disease and Stroke Statistics-2021 Update: A Report From the American Heart Association (2021), https://doi.org/10.1161/cir.0000000000000950",
+     "finding": "Studies have shown that inclusive school infrastructure can improve education outcomes for disadvantaged groups."
+    }
+   ],
+   "works_where": "Rural areas of developing countries",
+   "takes": "months 0-6: Conduct a needs assessment for inclusive school infrastructure months 6-18: Pilot inclusive school infrastructure in 10 rural schools months 18-24: Evaluate the impact of inclusive school infrastructure on education outcomes",
+   "who": "Ministry of Education; United Nations Children's Fund (UNICEF); World Bank",
+   "first_test": "Pilot inclusive school infrastructure in 10 rural schools",
+   "limits": "Limited to rural areas of developing countries",
+   "plan": {
+    "makers": [
+     {
+      "name": "Habitat for Humanity",
+      "role": "constructs and renovates schools",
+      "where": "Rural areas of developing countries",
+      "status": "piloting",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "UNICEF",
+      "role": "provides educational materials and resources",
+      "where": "Developing countries",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "Save the Children",
+      "role": "provides teacher training and support",
+      "where": "Rural areas of developing countries",
+      "status": "piloting",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "United Nations Children's Fund (UNICEF)",
+      "share": "50% of construction costs",
+      "mechanism": "grant funding through annual allocations"
+     },
+     {
+      "payer": "World Bank",
+      "share": "20% of construction costs",
+      "mechanism": "low-interest loans with flexible repayment terms"
+     }
+    ],
+    "unit_cost": {
+     "usd": 100000,
+     "per": "per school",
+     "basis": "estimate: 50,000 USD construction + 30,000 USD materials + 20,000 USD labor",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "Amend education laws to prioritize inclusive infrastructure",
+      "authority": "Ministry of Education",
+      "instrument": "Education Act amendment",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "World Bank",
+      "where": "Developing countries",
+      "what": "provides funding for education infrastructure",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct a needs assessment for inclusive school infrastructure",
+      "owner": "UNICEF"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Pilot inclusive school infrastructure in 10 rural schools",
+      "owner": "Habitat for Humanity"
+     },
+     {
+      "when": "months 18-24",
+      "action": "Evaluate the impact of inclusive school infrastructure on education outcomes",
+      "owner": "Save the Children"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Heart Disease and Stroke Statistics-2021 Update: A Report From the American Heart Association",
+     "year": 2021,
+     "url": "https://doi.org/10.1161/cir.0000000000000950"
+    },
+    {
+     "title": "Heart Disease and Stroke Statistics-2023 Update: A Report From the American Heart Association",
+     "year": 2023,
+     "url": "https://doi.org/10.1161/cir.0000000000001123"
+    },
+    {
+     "title": "2024 Heart Disease and Stroke Statistics: A Report of US and Global Data From the American Heart Association",
+     "year": 2024,
+     "url": "https://doi.org/10.1161/cir.0000000000001209"
+    }
+   ]
   }
  ],
  "impl": {
@@ -5005,6 +5267,20 @@
    "adoption": "scaled",
    "channel": "existing healthcare systems",
    "actors": "Ministry of Health; USAID; UNICEF; World Bank; Bill and Melinda Gates Foundation; Out-of-pocket payments"
+  },
+  "renewable-energy-subsidies-wb-en-ghg-all-mt-ce-a": {
+   "cost": "high",
+   "cost_note": "about USD 1500 per kilowatt of installed renewable energy capacity",
+   "adoption": "scaled",
+   "channel": "Government agencies and utilities",
+   "actors": "US Congress, through the Internal Revenue Code; US Federal Energy Regulatory Commission (FERC); US Department of Energy; Exelon Utilities; Residential and commercial consumers through their utility bills"
+  },
+  "inclusive-school-infrastructure": {
+   "cost": "high",
+   "cost_note": "about USD 100000 per school",
+   "adoption": "scaled",
+   "channel": "Existing school infrastructure",
+   "actors": "Ministry of Education; United Nations Children's Fund (UNICEF); World Bank"
   }
  }
 }

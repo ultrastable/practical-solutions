@@ -120,6 +120,11 @@
    "n": 1,
    "at": "2026-12-02T03:32:38.555Z",
    "why": "held back by the test suite: not ok 101 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow' | not ok 355 - every user story passes against the rendered site | error: |-"
+  },
+  "wb-sh-dth-comm-zs": {
+   "n": 1,
+   "at": "2026-12-02T03:38:41.576Z",
+   "why": "held back by the test suite: not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:vaccination-programs'"
   }
  },
  "declined": {},
@@ -243,6 +248,18 @@
    "problem": "wb-sh-anm-allw-zs",
    "at": "2026-12-02T03:31:42.040Z",
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "renewable-energy-subsidies-wb-en-ghg-all-mt-ce-a",
+   "problem": "wb-en-ghg-all-mt-ce-ar5",
+   "at": "2026-12-02T03:35:57.848Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "inclusive-school-infrastructure",
+   "problem": "sdg-4-5-1",
+   "at": "2026-12-02T03:37:30.184Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
  "backfilled": [
@@ -357,5 +374,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-02T03:34:33.313Z"
+ "at": "2026-12-02T03:40:09.099Z"
 }
