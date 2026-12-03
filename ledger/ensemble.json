@@ -116,6 +116,18 @@
   "cash-transfer-programmes-for-food-insecurity": {
    "at": "2026-12-01T23:49:37.766Z",
    "outcome": "rejected"
+  },
+  "community-based-health-insurance": {
+   "at": "2026-12-03T04:58:35.833Z",
+   "outcome": "rejected"
+  },
+  "community-based-violence-prevention": {
+   "at": "2026-12-03T04:58:35.833Z",
+   "outcome": "no change proposed: The entry already agrees with the sources and no corrections are needed based on the provided abstracts."
+  },
+  "country-led-development-planning": {
+   "at": "2026-12-03T04:58:35.833Z",
+   "outcome": "no change proposed: The entry is consistent with the sources provided, which do not contradict or update any of the fields in the entry."
   }
  },
  "proposals": [
@@ -844,6 +856,34 @@
    "status": "rejected",
    "reason": "evidence check failed: the old text is not found exactly once in the source file",
    "at": "2026-12-01T23:49:37.766Z"
+  },
+  {
+   "id": "c23bab95819b",
+   "entry": "community-based-health-insurance",
+   "field": "claim",
+   "old": "Community-Based Health Insurance can reduce the number of people pushed below the relative poverty line by household health expenditures by 15% as shown in a study by the World Health Organization (WHO).",
+   "new": "Community-Based Health Insurance can help reduce household health expenditures and associated poverty, as suggested by evidence from Rwanda and Ghana.",
+   "source": {
+    "url": "https://europepmc.org/article/MED/42948335",
+    "title": "Out-of-pocket health expenditures as a barrier to healthcare access, financial protection, and progress toward universal health coverage: a narrative review from Somalia."
+   },
+   "quote": "Experiences from Rwanda, Ghana, and Ethiopia show that reducing OOP reliance depends on increased public financing, pooled prepayment, and pro‑poor subsidies rather than insurance laws alone",
+   "why": "The original claim of a 15% reduction from a WHO study is not supported by any source; source 3 provides the relevant evidence on CBHI’s impact on poverty.",
+   "proposer": {
+    "id": "gpt-oss-120b",
+    "vendor": "openai",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: the old text is not found exactly once in the source file",
+   "at": "2026-12-03T04:58:35.833Z"
   }
  ],
  "health": {
@@ -882,7 +922,7 @@
    "last": "Unexpected token 'O', \"OK\r\n\" is not valid JSON"
   },
   "mistral-small-3.1": {
-   "calls": 13,
+   "calls": 14,
    "errors": 0
   },
   "gemma-4": {
@@ -916,12 +956,12 @@
    "last": "worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
   },
   "gpt-oss-120b": {
-   "calls": 29,
+   "calls": 30,
    "errors": 2,
    "last": "empty"
   },
   "llama-3.3-70b": {
-   "calls": 10,
+   "calls": 11,
    "errors": 0
   }
  },
@@ -1284,11 +1324,23 @@
    "none": 2,
    "panel_failures": 0,
    "failures": []
+  },
+  {
+   "at": "2026-12-03T04:58:35.833Z",
+   "examined": 3,
+   "proposed": 1,
+   "accepted": 0,
+   "uncertain": 0,
+   "rejected": 1,
+   "pending": 0,
+   "none": 2,
+   "panel_failures": 0,
+   "failures": []
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-12-01T23:49:37.766Z"
+ "at": "2026-12-03T04:58:35.833Z"
 }
