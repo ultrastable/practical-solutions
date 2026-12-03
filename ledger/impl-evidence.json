@@ -1,10 +1,10 @@
 {
  "schema": "ps-impl-evidence/1",
- "at": "2026-12-02T03:28:32.290Z",
+ "at": "2026-12-03T03:01:31.191Z",
  "note": "Real papers with a DOI that resolved at Crossref and an abstract that names the intervention. A lead to read, never a finding.",
  "items": {
   "emissions-market": {
-   "at": "2026-11-25T16:22:24.811Z",
+   "at": "2026-12-03T03:01:27.229Z",
    "query": "regulated pollution market continuous monitoring",
    "hits": [
     {
@@ -24,7 +24,7 @@
    ]
   },
   "tb-community-screening": {
-   "at": "2026-11-25T16:22:50.164Z",
+   "at": "2026-12-03T03:01:28.246Z",
    "query": "Test adult high-burden community once symptoms",
    "hits": [
     {
@@ -51,27 +51,27 @@
    ]
   },
   "smartphones-for-women": {
-   "at": "2026-11-25T16:22:51.003Z",
+   "at": "2026-12-03T03:01:28.728Z",
    "query": "Give women smartphone",
    "hits": [
-    {
-     "title": "Canadian Network for Mood and Anxiety Treatments (CANMAT) and International Society for Bipolar Disorders (ISBD) 2018 guidelines for the management of patients with bipolar disorder",
-     "year": 2018,
-     "doi": "10.1111/bdi.12609",
-     "url": "https://doi.org/10.1111/bdi.12609",
-     "abstract": "The Canadian Network for Mood and Anxiety Treatments (CANMAT) previously published treatment guidelines for bipolar disorder in 2005, along with international commentaries and subsequent updates in 2007, 2009, and 2013. The last two updates were published in collaboration with the International Society for Bipolar Disorders (ISBD). These 2018 CANMAT and ISBD Bipolar Treatment Guidelines represent the significant advances in the field since the last full edition was published in 2005, including updates to diagnosis and management as well as new research into pharmacological and psychological treatments. These advances have been translated into clear and easy to use recommendations for first, "
-    },
     {
      "title": "International guidelines for groin hernia management",
      "year": 2018,
      "doi": "10.1007/s10029-017-1668-x",
      "url": "https://doi.org/10.1007/s10029-017-1668-x",
      "abstract": "IntroductionWorldwide, more than 20 million patients undergo groin hernia repair annually. The many different approaches, treatment indications and a significant array of techniques for groin hernia repair warrant guidelines to standardize care, minimize complications, and improve results. The main goal of these guidelines is to improve patient outcomes, specifically to decrease recurrence rates and reduce chronic pain, the most frequent problems following groin hernia repair. They have been endorsed by all five continental hernia societies, the International Endo Hernia Society and the European Association for Endoscopic Surgery.MethodsAn expert group of international surgeons (the HerniaSu"
+    },
+    {
+     "title": "Canadian Network for Mood and Anxiety Treatments (CANMAT) and International Society for Bipolar Disorders (ISBD) 2018 guidelines for the management of patients with bipolar disorder",
+     "year": 2018,
+     "doi": "10.1111/bdi.12609",
+     "url": "https://doi.org/10.1111/bdi.12609",
+     "abstract": "The Canadian Network for Mood and Anxiety Treatments (CANMAT) previously published treatment guidelines for bipolar disorder in 2005, along with international commentaries and subsequent updates in 2007, 2009, and 2013. The last two updates were published in collaboration with the International Society for Bipolar Disorders (ISBD). These 2018 CANMAT and ISBD Bipolar Treatment Guidelines represent the significant advances in the field since the last full edition was published in 2005, including updates to diagnosis and management as well as new research into pharmacological and psychological treatments. These advances have been translated into clear and easy to use recommendations for first, "
     }
    ]
   },
   "clean-cooking": {
-   "at": "2026-11-25T16:23:23.526Z",
+   "at": "2026-12-03T03:01:29.156Z",
    "query": "Clean-fuel stoves",
    "hits": [
     {
@@ -97,7 +97,7 @@
    ]
   },
   "immunisation": {
-   "at": "2026-11-25T18:46:19.628Z",
+   "at": "2026-12-03T03:01:31.191Z",
    "query": "Reliable immunisation camps small incentive",
    "hits": [
     {
@@ -162,7 +162,7 @@
    "hits": []
   },
   "tuberculosis-intervention": {
-   "at": "2026-11-25T20:13:42.779Z",
+   "at": "2026-12-03T03:01:30.382Z",
    "query": "Improve TB Outcomes",
    "hits": [
     {
@@ -366,28 +366,48 @@
  },
  "log": [
   {
-   "id": "teacher-training-programs",
+   "id": "emissions-market",
+   "event": "kept 2 of 8"
+  },
+  {
+   "id": "tb-community-screening",
    "event": "kept 3 of 8"
   },
   {
-   "id": "sustainable-agriculture-practices",
+   "id": "smartphones-for-women",
+   "event": "kept 2 of 8"
+  },
+  {
+   "id": "clean-cooking",
+   "event": "kept 1 of 8"
+  },
+  {
+   "id": "tuberculosis-intervention",
+   "event": "kept 1 of 8"
+  },
+  {
+   "id": "immunisation",
    "event": "kept 3 of 8"
   },
   {
-   "id": "f-gas-emission-reduction",
-   "event": "kept 3 of 8"
+   "id": "cash",
+   "event": "deferred: request budget"
   },
   {
-   "id": "renewable-energy-subsidies",
-   "event": "kept 3 of 8"
+   "id": "rural-electrification",
+   "event": "deferred: request budget"
   },
   {
-   "id": "emergency-shelter-provision",
-   "event": "kept 3 of 8"
+   "id": "graduation",
+   "event": "deferred: request budget"
   },
   {
-   "id": "lifestyle-intervention-program-for-diabetes",
-   "event": "kept 3 of 8"
+   "id": "latrine-subsidy",
+   "event": "deferred: request budget"
+  },
+  {
+   "id": "reducing-newborn-deaths",
+   "event": "deferred: request budget"
   },
   {
    "id": "migrant-rescue-operations",
@@ -399,6 +419,46 @@
   },
   {
    "id": "electric-vehicle-incentives",
+   "event": "deferred: request budget"
+  },
+  {
+   "id": "mentorship-for-female-teachers",
+   "event": "deferred: request budget"
+  },
+  {
+   "id": "renewable-energy-subsidies-wb-en-ghg-all-mt-ce-a",
+   "event": "deferred: request budget"
+  },
+  {
+   "id": "inclusive-school-infrastructure",
+   "event": "deferred: request budget"
+  },
+  {
+   "id": "renewable-energy-subsidies-wb-en-ghg-co2-mt-ce-a",
+   "event": "deferred: request budget"
+  },
+  {
+   "id": "faostat-sustainable-agriculture-practices",
+   "event": "deferred: request budget"
+  },
+  {
+   "id": "country-led-development-planning",
+   "event": "deferred: request budget"
+  },
+  {
+   "id": "regenerative-agriculture-practices",
+   "event": "deferred: request budget"
+  },
+  {
+   "id": "ilo-vocational-training-for-un-women",
+   "event": "deferred: request budget"
+  },
+  {
+   "id": "manure-management-practices",
+   "event": "deferred: request budget"
+  },
+  {
+   "id": "job-training-programs",
    "event": "deferred: request budget"
   }
  ]
