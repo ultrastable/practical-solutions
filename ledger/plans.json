@@ -148,18 +148,18 @@
   },
   "kmc": {
    "n": 1,
-   "at": "2026-12-02T15:42:08.092Z",
-   "why": "held back by the test suite: not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow' | not ok 358 - every user story passes against the rendered site | error: |-"
+   "at": "2026-12-03T03:04:55.177Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow' | not ok 358 - every user story passes against the rendered site | error: |-"
   },
   "pph-bundle": {
    "n": 1,
-   "at": "2026-12-02T15:42:37.077Z",
-   "why": "held back by the test suite: not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow'"
+   "at": "2026-12-03T03:05:21.290Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow'"
   },
   "wb-en-ghg-ch4-zg-ar5": {
    "n": 1,
-   "at": "2026-12-02T15:43:07.536Z",
-   "why": "held back by the test suite: not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow'"
+   "at": "2026-12-03T03:05:47.725Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow'"
   }
  },
  "declined": {},
@@ -481,5 +481,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-02T15:43:07.538Z"
+ "at": "2026-12-03T03:05:47.728Z"
 }
