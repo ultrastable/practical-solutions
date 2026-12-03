@@ -1,5 +1,5 @@
 {
- "at": "2026-11-25T16:00:16.779Z",
+ "at": "2026-12-03T05:32:36.675Z",
  "days": 365,
  "labels": {
   "criticality": "REAL code, SYNTHETIC world, no model",
@@ -91,6 +91,13 @@
    "concurrency": true
   },
   {
+   "workflow": "branch-cleanup.yml",
+   "fires_per_year": 365,
+   "halt": true,
+   "timeout": true,
+   "concurrency": true
+  },
+  {
    "workflow": "branch-sweep.yml",
    "fires_per_year": 8760,
    "halt": true,
@@ -176,7 +183,7 @@
   },
   {
    "workflow": "impact-loop.yml",
-   "fires_per_year": 365,
+   "fires_per_year": 2920,
    "halt": true,
    "timeout": true,
    "concurrency": true
@@ -191,6 +198,13 @@
   {
    "workflow": "pipeline.yml",
    "fires_per_year": 365,
+   "halt": true,
+   "timeout": true,
+   "concurrency": true
+  },
+  {
+   "workflow": "plans.yml",
+   "fires_per_year": 8760,
    "halt": true,
    "timeout": true,
    "concurrency": true
@@ -232,6 +246,13 @@
   },
   {
    "workflow": "translate.yml",
+   "fires_per_year": 365,
+   "halt": true,
+   "timeout": true,
+   "concurrency": true
+  },
+  {
+   "workflow": "vendor-seed.yml",
    "fires_per_year": 365,
    "halt": true,
    "timeout": true,
