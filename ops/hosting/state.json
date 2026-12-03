@@ -4,7 +4,7 @@
   "tenant-ps-web": {
    "script": "tenant-ps-web",
    "found": true,
-   "sha256": "1db594daa9e4c5ffe7f581247b40d6f545f318653d828ed2fe0e19de7325ca8b",
+   "sha256": "c3c1e8d8f9216b036c9ffcdc6e94971dfdf1937c8e4be135d093a4d61971ab52",
    "bindings": [
     {
      "type": "ai",
@@ -37,15 +37,15 @@
    "compat_date": "2026-10-01",
    "compat_flags": [],
    "deployment": {
-    "id": "8312bb52-650e-4057-8589-263db5db6b26",
-    "created_on": "2026-12-01T23:50:57.970813Z"
+    "id": "83f5af48-b6c1-43e0-bbc5-e4a1daf08853",
+    "created_on": "2026-12-02T22:00:45.984051Z"
    },
    "read_errors": []
   },
   "tenant-ps-core": {
    "script": "tenant-ps-core",
    "found": true,
-   "sha256": "462aa68221460eb1226608c5e86cfb8e75b80e231f58d75a410a8078bb041fb4",
+   "sha256": "6dd96efdddf5a4ba23f03545764141c88b91a1d6ab5aaf6819add26a1dbba7fb",
    "bindings": [
     {
      "type": "d1",
@@ -82,8 +82,8 @@
     "nodejs_compat"
    ],
    "deployment": {
-    "id": "f2e3c6e7-f410-4b33-b87b-16f95c625c47",
-    "created_on": "2026-12-01T21:22:47.195921Z"
+    "id": "89f0d946-d3ee-412c-9b6d-d01714852153",
+    "created_on": "2026-12-02T09:17:50.294762Z"
    },
    "read_errors": []
   },
