@@ -148,17 +148,17 @@
   },
   "kmc": {
    "n": 1,
-   "at": "2026-12-03T18:14:33.447Z",
+   "at": "2026-12-04T04:51:17.278Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow' | not ok 358 - every user story passes against the rendered site | error: |-"
   },
   "pph-bundle": {
    "n": 1,
-   "at": "2026-12-03T18:15:19.728Z",
+   "at": "2026-12-04T04:51:45.397Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow'"
   },
   "wb-en-ghg-ch4-zg-ar5": {
    "n": 1,
-   "at": "2026-12-03T18:15:54.838Z",
+   "at": "2026-12-04T04:52:28.108Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow'"
   }
  },
@@ -481,5 +481,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-03T18:15:54.840Z"
+ "at": "2026-12-04T04:52:28.110Z"
 }
