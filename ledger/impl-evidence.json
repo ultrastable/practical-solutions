@@ -1,6 +1,6 @@
 {
  "schema": "ps-impl-evidence/1",
- "at": "2026-12-04T04:46:44.081Z",
+ "at": "2026-12-04T15:18:50.334Z",
  "note": "Real papers with a DOI that resolved at Crossref and an abstract that names the intervention. A lead to read, never a finding.",
  "items": {
   "emissions-market": {
@@ -389,56 +389,187 @@
      "abstract": "The global refugee community, including those forced to flee due to persecution, conflict, or violence, faces significant challenges in accessing healthcare, resulting in a higher prevalence of surgical disease. These challenges have a profound impact on morbidity and mortality rates, particularly in low- and middle-income countries where many immigrants seek refuge. Limited availability of medical facilities, an inadequate surgical workforce, financial constraints and linguistic and cultural barriers all contribute to reduced access to healthcare. Limited access to competent healthcare leads to poor health outcomes, increased morbidity and mortality rates and suboptimal surgical results for"
     }
    ]
+  },
+  "renewable-energy-integration": {
+   "at": "2026-12-04T15:17:59.843Z",
+   "query": "Reduce carbon dioxide emissions from power",
+   "hits": [
+    {
+     "title": "A Quantile-Based g-Computation Approach to Addressing the Effects of Exposure Mixtures",
+     "year": 2020,
+     "doi": "10.1289/ehp5838",
+     "url": "https://doi.org/10.1289/ehp5838",
+     "abstract": "BackgroundExposure mixtures frequently occur in data across many domains, particularly in the fields of environmental and nutritional epidemiology. Various strategies have arisen to answer questions about exposure mixtures, including methods such as weighted quantile sum (WQS) regression that estimate a joint effect of the mixture components.ObjectivesWe demonstrate a new approach to estimating the joint effects of a mixture: quantile g-computation. This approach combines the inferential simplicity of WQS regression with the flexibility of g-computation, a method of causal effect estimation. We use simulations to examine whether quantile g-computation and WQS regression can accurately and pr"
+    },
+    {
+     "title": "Pollution and health: a progress update",
+     "year": 2022,
+     "doi": "10.1016/s2542-5196(22)00090-0",
+     "url": "https://doi.org/10.1016/s2542-5196(22)00090-0",
+     "abstract": "The Lancet Commission on pollution and health reported that pollution was responsible for 9 million premature deaths in 2015, making it the world's largest environmental risk factor for disease and premature death. We have now updated this estimate using data from the Global Burden of Diseases, Injuriaes, and Risk Factors Study 2019. We find that pollution remains responsible for approximately 9 million deaths per year, corresponding to one in six deaths worldwide. Reductions have occurred in the number of deaths attributable to the types of pollution associated with extreme poverty. However, these reductions in deaths from household air pollution and water pollution are offset by increased "
+    }
+   ]
+  },
+  "electric-vehicle-incentives": {
+   "at": "2026-12-04T15:18:10.109Z",
+   "query": "Implement Electric Vehicle Incentives Reduce Nitrous",
+   "hits": [
+    {
+     "title": "The Minderoo-Monaco Commission on Plastics and Human Health",
+     "year": 2023,
+     "doi": "10.5334/aogh.4056",
+     "url": "https://doi.org/10.5334/aogh.4056",
+     "abstract": "BackgroundPlastics have conveyed great benefits to humanity and made possible some of the most significant advances of modern civilization in fields as diverse as medicine, electronics, aerospace, construction, food packaging, and sports. It is now clear, however, that plastics are also responsible for significant harms to human health, the economy, and the earth's environment. These harms occur at every stage of the plastic life cycle, from extraction of the coal, oil, and gas that are its main feedstocks through to ultimate disposal into the environment. The extent of these harms not been systematically assessed, their magnitude not fully quantified, and their economic costs not comprehens"
+    },
+    {
+     "title": "Strategies to save energy in the context of the energy crisis: a review",
+     "year": 2023,
+     "doi": "10.1007/s10311-023-01591-5",
+     "url": "https://doi.org/10.1007/s10311-023-01591-5",
+     "abstract": "New technologies, systems, societal organization and policies for energy saving are urgently needed in the context of accelerated climate change, the Ukraine conflict and the past coronavirus disease 2019 pandemic. For instance, concerns about market and policy responses that could lead to new lock-ins, such as investing in liquefied natural gas infrastructure and using all available fossil fuels to compensate for Russian gas supply cuts, may hinder decarbonization efforts. Here we review energy-saving solutions with a focus on the actual energy crisis, green alternatives to fossil fuel heating, energy saving in buildings and transportation, artificial intelligence for sustainable energy, an"
+    },
+    {
+     "title": "Urban air pollution control policies and strategies: a systematic review",
+     "year": 2021,
+     "doi": "10.1007/s40201-021-00744-4",
+     "url": "https://doi.org/10.1007/s40201-021-00744-4",
+     "abstract": "A wide range of policies, strategies, and interventions have been implemented to improve air quality all over the world. This systematic review comprehensively appraises the policies and strategies on air pollutants controls enacted in different countries, worldwide. Three databases, Web of Science, PubMed and Scopus, were used for the search. After screening, a total of 114 eligible manuscripts were selected from 2219 documents for further analysis. Selected articles were divided into two categories: (1) articles focusing on introducing the policies and strategies enacted for controlling air pollution in different countries, and (2) articles which focused on different policies and strategie"
+    }
+   ]
+  },
+  "mentorship-for-female-teachers": {
+   "at": "2026-12-04T15:18:10.768Z",
+   "query": "Implement mentorship female teachers upper secondary",
+   "hits": [
+    {
+     "title": "Interventions to support the resilience and mental health of frontline health and social care professionals during and after a disease outbreak, epidemic or pandemic: a mixed methods systematic review",
+     "year": 2020,
+     "doi": "10.1002/14651858.cd013779",
+     "url": "https://doi.org/10.1002/14651858.cd013779",
+     "abstract": "BackgroundEvidence from disease epidemics shows that healthcare workers are at risk of developing short- and long-term mental health problems. The World Health Organization (WHO) has warned about the potential negative impact of the COVID-19 crisis on the mental well-being of health and social care professionals. Symptoms of mental health problems commonly include depression, anxiety, stress, and additional cognitive and social problems; these can impact on function in the workplace. The mental health and resilience (ability to cope with the negative effects of stress) of frontline health and social care professionals ('frontline workers' in this review) could be supported during disease epi"
+    },
+    {
+     "title": "Strategies for enhancing the implementation of school-based policies or practices targeting risk factors for chronic disease",
+     "year": 2017,
+     "doi": "10.1002/14651858.cd011677.pub2",
+     "url": "https://doi.org/10.1002/14651858.cd011677.pub2",
+     "abstract": "BackgroundA number of school-based policies or practices have been found to be effective in improving child diet and physical activity, and preventing excessive weight gain, tobacco or harmful alcohol use. Schools, however, frequently fail to implement such evidence-based interventions.ObjectivesThe primary aims of the review are to examine the effectiveness of strategies aiming to improve the implementation of school-based policies, programs or practices to address child diet, physical activity, obesity, tobacco or alcohol use.Secondary objectives of the review are to: Examine the effectiveness of implementation strategies on health behaviour (e.g. fruit and vegetable consumption) and anthr"
+    },
+    {
+     "title": "Strategies for enhancing the implementation of school-based policies or practices targeting diet, physical activity, obesity, tobacco or alcohol use",
+     "year": 2022,
+     "doi": "10.1002/14651858.cd011677.pub3",
+     "url": "https://doi.org/10.1002/14651858.cd011677.pub3",
+     "abstract": "BackgroundSeveral school-based interventions are effective in improving child diet and physical activity, and preventing excessive weight gain, and tobacco or harmful alcohol use. However, schools are frequently unsuccessful in implementing such evidence-based interventions.Objectives1. To evaluate the benefits and harms of strategies aiming to improve school implementation of interventions to address student diet, physical activity, tobacco or alcohol use, and obesity. 2. To evaluate the benefits and harms of strategies to improve intervention implementation on measures of student diet, physical activity, obesity, tobacco use or alcohol use; describe their cost or cost-effectiveness; and an"
+    }
+   ]
+  },
+  "renewable-energy-subsidies-wb-en-ghg-all-mt-ce-a": {
+   "at": "2026-12-04T15:18:33.935Z",
+   "query": "Implement Renewable Energy Subsidies Reduce Greenhouse",
+   "hits": [
+    {
+     "title": "A Global Deal For Nature: Guiding principles, milestones, and targets",
+     "year": 2019,
+     "doi": "10.1126/sciadv.aaw2869",
+     "url": "https://doi.org/10.1126/sciadv.aaw2869",
+     "abstract": "The Global Deal for Nature (GDN) is a time-bound, science-driven plan to save the diversity and abundance of life on Earth. Pairing the GDN and the Paris Climate Agreement would avoid catastrophic climate change, conserve species, and secure essential ecosystem services. New findings give urgency to this union: Less than half of the terrestrial realm is intact, yet conserving all native ecosystems-coupled with energy transition measures-will be required to remain below a 1.5°C rise in average global temperature. The GDN targets 30% of Earth to be formally protected and an additional 20% designated as climate stabilization areas, by 2030, to stay below 1.5°C. We highlight the 67% of terrestri"
+    },
+    {
+     "title": "Solutions and Integrated Strategies for the Control and Mitigation of Plastic and Microplastic Pollution",
+     "year": 2019,
+     "doi": "10.3390/ijerph16132411",
+     "url": "https://doi.org/10.3390/ijerph16132411",
+     "abstract": "Plastic pollution is generated by the unsustainable use and disposal of plastic products in modern society, threatening economies, ecosystems, and human health. Current clean-up strategies have attempted to mitigate the negative effects of plastic pollution but are unable to compete with increasing quantities of plastic entering the environment. Thus, reducing inputs of plastic to the environment must be prioritized through a global multidisciplinary approach. Mismanaged waste is a major land-based source of plastic pollution that can be reduced through improvements in the life-cycle of plastics, especially in production, consumption, and disposal, through an Integrated Waste Management Syst"
+    },
+    {
+     "title": "Social tipping dynamics for stabilizing Earth's climate by 2050",
+     "year": 2020,
+     "doi": "10.1073/pnas.1900577117",
+     "url": "https://doi.org/10.1073/pnas.1900577117",
+     "abstract": "Safely achieving the goals of the Paris Climate Agreement requires a worldwide transformation to carbon-neutral societies within the next 30 y. Accelerated technological progress and policy implementations are required to deliver emissions reductions at rates sufficiently fast to avoid crossing dangerous tipping points in the Earth's climate system. Here, we discuss and evaluate the potential of social tipping interventions (STIs) that can activate contagious processes of rapidly spreading technologies, behaviors, social norms, and structural reorganization within their functional domains that we refer to as social tipping elements (STEs). STEs are subdomains of the planetary socioeconomic s"
+    }
+   ]
+  },
+  "inclusive-school-infrastructure": {
+   "at": "2026-12-04T15:18:37.288Z",
+   "query": "Implement Inclusive School Infrastructure Achieve Parity",
+   "hits": [
+    {
+     "title": "Water electrolysis: from textbook knowledge to the latest scientific strategies and industrial developments",
+     "year": 2022,
+     "doi": "10.1039/d0cs01079k",
+     "url": "https://doi.org/10.1039/d0cs01079k",
+     "abstract": "Replacing fossil fuels with energy sources and carriers that are sustainable, environmentally benign, and affordable is amongst the most pressing challenges for future socio-economic development. To that goal, hydrogen is presumed to be the most promising energy carrier. Electrocatalytic water splitting, if driven by green electricity, would provide hydrogen with minimal CO2 footprint. The viability of water electrolysis still hinges on the availability of durable earth-abundant electrocatalyst materials and the overall process efficiency. This review spans from the fundamentals of electrocatalytically initiated water splitting to the very latest scientific findings from university and insti"
+    },
+    {
+     "title": "Daily oral iron supplementation during pregnancy",
+     "year": 2015,
+     "doi": "10.1002/14651858.cd004736.pub5",
+     "url": "https://doi.org/10.1002/14651858.cd004736.pub5",
+     "abstract": "BackgroundIron and folic acid supplementation has been the preferred intervention to improve iron stores and prevent anaemia among pregnant women, and it is thought to improve other maternal and birth outcomes.ObjectivesTo assess the effects of daily oral iron supplements for pregnant women, either alone or in conjunction with folic acid, or with other vitamins and minerals as a public health intervention in antenatal care.Search methodsWe searched the Cochrane Pregnancy and Childbirth Group's Trials Register (10 January 2015). We also searched the WHO International Clinical Trials Registry Platform (ICTRP) (26 February 2015) and contacted relevant organisations for the identification of ong"
+    },
+    {
+     "title": "Cancer in sub-Saharan Africa: a Lancet Oncology Commission",
+     "year": 2022,
+     "doi": "10.1016/s1470-2045(21)00720-8",
+     "url": "https://doi.org/10.1016/s1470-2045(21)00720-8",
+     "abstract": "In sub-Saharan Africa (SSA), urgent action is needed to curb a growing crisis in cancer incidence and mortality. Without rapid interventions, data estimates show a major increase in cancer mortality from 520 348 in 2020 to about 1 million deaths per year by 2030. Here, we detail the state of cancer in SSA, recommend key actions on the basis of analysis, and highlight case studies and successful models that can be emulated, adapted, or improved across the region to reduce the growing cancer crises. Recommended actions begin with the need to develop or update national cancer control plans in each country. Plans must include childhood cancer plans, managing comorbidities such as HIV and malnutr"
+    }
+   ]
+  },
+  "renewable-energy-subsidies-wb-en-ghg-co2-mt-ce-a": {
+   "at": "2026-12-04T15:18:50.334Z",
+   "query": "Implement Renewable Energy Subsidies Reduce Carbon",
+   "hits": [
+    {
+     "title": "The Environment and Directed Technical Change",
+     "year": 2012,
+     "doi": "10.1257/aer.102.1.131",
+     "url": "https://doi.org/10.1257/aer.102.1.131",
+     "abstract": "This paper introduces endogenous and directed technical change in a growth model with environmental constraints. The final good is produced from \"dirty\" and \"clean\" inputs. We show that: (i) when inputs are sufficiently substitutable, sustainable growth can be achieved with temporary taxes/subsidies that redirect innovation toward clean inputs; (ii) optimal policy involves both \"carbon taxes\" and research subsidies, avoiding excessive use of carbon taxes; (iii) delay in intervention is costly, as it later necessitates a longer transition phase with slow growth; and (iv) use of an exhaustible resource in dirty input production helps the switch to clean innovation under laissez-faire. (JEL O33"
+    },
+    {
+     "title": "A Global Deal For Nature: Guiding principles, milestones, and targets",
+     "year": 2019,
+     "doi": "10.1126/sciadv.aaw2869",
+     "url": "https://doi.org/10.1126/sciadv.aaw2869",
+     "abstract": "The Global Deal for Nature (GDN) is a time-bound, science-driven plan to save the diversity and abundance of life on Earth. Pairing the GDN and the Paris Climate Agreement would avoid catastrophic climate change, conserve species, and secure essential ecosystem services. New findings give urgency to this union: Less than half of the terrestrial realm is intact, yet conserving all native ecosystems-coupled with energy transition measures-will be required to remain below a 1.5°C rise in average global temperature. The GDN targets 30% of Earth to be formally protected and an additional 20% designated as climate stabilization areas, by 2030, to stay below 1.5°C. We highlight the 67% of terrestri"
+    },
+    {
+     "title": "Solutions and Integrated Strategies for the Control and Mitigation of Plastic and Microplastic Pollution",
+     "year": 2019,
+     "doi": "10.3390/ijerph16132411",
+     "url": "https://doi.org/10.3390/ijerph16132411",
+     "abstract": "Plastic pollution is generated by the unsustainable use and disposal of plastic products in modern society, threatening economies, ecosystems, and human health. Current clean-up strategies have attempted to mitigate the negative effects of plastic pollution but are unable to compete with increasing quantities of plastic entering the environment. Thus, reducing inputs of plastic to the environment must be prioritized through a global multidisciplinary approach. Mismanaged waste is a major land-based source of plastic pollution that can be reduced through improvements in the life-cycle of plastics, especially in production, consumption, and disposal, through an Integrated Waste Management Syst"
+    }
+   ]
   }
  },
  "log": [
   {
-   "id": "cash",
-   "event": "kept 1 of 8"
-  },
-  {
-   "id": "rural-electrification",
-   "event": "kept 1 of 8"
-  },
-  {
-   "id": "graduation",
+   "id": "renewable-energy-integration",
    "event": "kept 2 of 8"
   },
   {
-   "id": "latrine-subsidy",
-   "event": "kept 0 of 0"
-  },
-  {
-   "id": "reducing-newborn-deaths",
-   "event": "kept 3 of 8"
-  },
-  {
-   "id": "migrant-rescue-operations",
-   "event": "kept 3 of 8"
-  },
-  {
-   "id": "renewable-energy-integration",
-   "event": "deferred: request budget"
-  },
-  {
    "id": "electric-vehicle-incentives",
-   "event": "deferred: request budget"
+   "event": "kept 3 of 8"
   },
   {
    "id": "mentorship-for-female-teachers",
-   "event": "deferred: request budget"
+   "event": "kept 3 of 8"
   },
   {
    "id": "renewable-energy-subsidies-wb-en-ghg-all-mt-ce-a",
-   "event": "deferred: request budget"
+   "event": "kept 3 of 8"
   },
   {
    "id": "inclusive-school-infrastructure",
-   "event": "deferred: request budget"
+   "event": "kept 3 of 8"
   },
   {
    "id": "renewable-energy-subsidies-wb-en-ghg-co2-mt-ce-a",
-   "event": "deferred: request budget"
+   "event": "kept 3 of 8"
   },
   {
    "id": "faostat-sustainable-agriculture-practices",

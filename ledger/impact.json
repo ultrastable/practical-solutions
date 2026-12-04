@@ -1,12 +1,12 @@
 {
- "at": "2026-12-04T04:46:56.947Z",
+ "at": "2026-12-04T15:18:57.505Z",
  "readings": {
   "impact.ready_share": 0.5,
   "impact.held_back": 3,
   "impact.problems_covered": 0.952,
   "impact.problems_seeking": 777,
   "impact.catalogue_size": 81,
-  "reach.views_30d": 21128
+  "reach.views_30d": 21590
  },
  "assessments": [
   {
@@ -47,9 +47,9 @@
   {
    "id": "reach.views_30d",
    "status": "rising",
-   "gap": 2113,
-   "value": 21128,
-   "change": 0.4313
+   "gap": 2160,
+   "value": 21590,
+   "change": 0.4415
   }
  ],
  "series": {
@@ -220,7 +220,7 @@
    },
    {
     "at": 1796359608395,
-    "v": 21128
+    "v": 21590
    }
   ],
   "impact.problems_seeking": [
@@ -722,6 +722,17 @@
    "due": 1796964408395,
    "prediction": "impact.ready_share >= 0.517 within 168 h",
    "at": 1796359616947
+  },
+  {
+   "key": "ready:job-training-programs",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.517,
+   "due": 1797002336092,
+   "prediction": "impact.ready_share >= 0.517 within 168 h",
+   "at": 1796397537505
   }
  ]
 }
