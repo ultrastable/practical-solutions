@@ -272,23 +272,37 @@
     "ca3d163bab055381"
    ],
    "at": "2026-12-03T04:23:01.456Z"
+  },
+  "pl": {
+   "live": false,
+   "coverage": 0.112,
+   "segments": 275,
+   "of": 12658,
+   "shards": [
+    "085177cd53a19b4c",
+    "ab4b1ebe637bd4bb",
+    "ca3d163bab055381",
+    "ca3d163bab055381",
+    "ca3d163bab055381",
+    "ca3d163bab055381",
+    "ca3d163bab055381",
+    "ca3d163bab055381"
+   ],
+   "at": "2026-12-04T05:36:45.801Z"
   }
  },
  "source": "en",
- "at": "2026-12-03T04:23:01.456Z",
- "total_segments": 12657,
+ "at": "2026-12-04T05:36:45.801Z",
+ "total_segments": 12658,
  "last_run": {
-  "at": "2026-12-03T04:23:01.456Z",
+  "at": "2026-12-04T05:36:45.801Z",
   "report": {
-   "it": {
+   "pl": {
     "before": 0,
-    "rejected": {
-     "missing": 16,
-     "numbers changed": 1
-    },
-    "calls": 12,
-    "after": 283,
-    "coverage": 0.111,
+    "rejected": {},
+    "calls": 11,
+    "after": 275,
+    "coverage": 0.112,
     "live": false
    }
   }
