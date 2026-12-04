@@ -1,6 +1,6 @@
 {
  "schema": "ps-impl-evidence/1",
- "at": "2026-12-03T03:01:31.191Z",
+ "at": "2026-12-04T04:46:44.081Z",
  "note": "Real papers with a DOI that resolved at Crossref and an abstract that names the intervention. A lead to read, never a finding.",
  "items": {
   "emissions-market": {
@@ -84,7 +84,7 @@
    ]
   },
   "cash": {
-   "at": "2026-11-25T16:24:51.506Z",
+   "at": "2026-12-04T04:45:37.812Z",
    "query": "Give unconditional cash directly poor",
    "hits": [
     {
@@ -124,7 +124,7 @@
    ]
   },
   "rural-electrification": {
-   "at": "2026-11-25T18:46:37.839Z",
+   "at": "2026-12-04T04:45:41.623Z",
    "query": "Subsidise grid connections rural",
    "hits": [
     {
@@ -137,7 +137,7 @@
    ]
   },
   "graduation": {
-   "at": "2026-11-25T18:47:03.976Z",
+   "at": "2026-12-04T04:45:55.308Z",
    "query": "graduation approach bundle asset training savings",
    "hits": [
     {
@@ -157,7 +157,7 @@
    ]
   },
   "latrine-subsidy": {
-   "at": "2026-11-25T18:47:28.577Z",
+   "at": "2026-12-04T04:46:35.088Z",
    "query": "Subsidise hygienic latrines poorest alongside community",
    "hits": []
   },
@@ -175,7 +175,7 @@
    ]
   },
   "reducing-newborn-deaths": {
-   "at": "2026-11-25T22:52:49.331Z",
+   "at": "2026-12-04T04:46:36.219Z",
    "query": "Reduce Newborn Deaths",
    "hits": [
     {
@@ -362,56 +362,59 @@
      "abstract": "BackgroundAlthough the rising pandemic of obesity has received major attention in many countries, the effects of this attention on trends and the disease burden of obesity remain uncertain.MethodsWe analyzed data from 68.5 million persons to assess the trends in the prevalence of overweight and obesity among children and adults between 1980 and 2015. Using the Global Burden of Disease study data and methods, we also quantified the burden of disease related to high body-mass index (BMI), according to age, sex, cause, and BMI in 195 countries between 1990 and 2015.ResultsIn 2015, a total of 107.7 million children and 603.7 million adults were obese. Since 1980, the prevalence of obesity has do"
     }
    ]
+  },
+  "migrant-rescue-operations": {
+   "at": "2026-12-04T04:46:44.081Z",
+   "query": "Conduct migrant rescue operations reduce deaths",
+   "hits": [
+    {
+     "title": "Primary-level and community worker interventions for the prevention of mental disorders and the promotion of well-being in low- and middle-income countries",
+     "year": 2023,
+     "doi": "10.1002/14651858.cd014722.pub2",
+     "url": "https://doi.org/10.1002/14651858.cd014722.pub2",
+     "abstract": "BackgroundThere is a significant research gap in the field of universal, selective, and indicated prevention interventions for mental health promotion and the prevention of mental disorders. Barriers to closing the research gap include scarcity of skilled human resources, large inequities in resource distribution and utilization, and stigma.ObjectivesTo assess the effectiveness of delivery by primary workers of interventions for the promotion of mental health and universal prevention, and for the selective and indicated prevention of mental disorders or symptoms of mental illness in low- and middle-income countries (LMICs). To examine the impact of intervention delivery by primary workers on"
+    },
+    {
+     "title": "Healthcare Leadership Perspectives on Supporting Frontline Workers in Health Center Settings during the Pandemic",
+     "year": 2022,
+     "doi": "10.3390/ijerph19063310",
+     "url": "https://doi.org/10.3390/ijerph19063310",
+     "abstract": "Throughout the COVID-19 pandemic much attention has been given to addressing the needs of hospital-based healthcare professionals delivering critical inpatient care. At the same time, other groups of essential frontline healthcare workers have continued to serve low-income and underserved populations whose healthcare and nonmedical needs did not cease, and in many cases were exacerbated by factors associated with the pandemic shutdown. As these same factors also potentially impacted well-being and effectiveness of frontline healthcare workers, we sought to understand the organizational-level responses to the pandemic, including the support and preparation for frontline workers. As part of a "
+    },
+    {
+     "title": "The unmet surgical needs of global refugee populations: A perspective review",
+     "year": 2023,
+     "doi": "10.1177/20503121231204492",
+     "url": "https://doi.org/10.1177/20503121231204492",
+     "abstract": "The global refugee community, including those forced to flee due to persecution, conflict, or violence, faces significant challenges in accessing healthcare, resulting in a higher prevalence of surgical disease. These challenges have a profound impact on morbidity and mortality rates, particularly in low- and middle-income countries where many immigrants seek refuge. Limited availability of medical facilities, an inadequate surgical workforce, financial constraints and linguistic and cultural barriers all contribute to reduced access to healthcare. Limited access to competent healthcare leads to poor health outcomes, increased morbidity and mortality rates and suboptimal surgical results for"
+    }
+   ]
   }
  },
  "log": [
   {
-   "id": "emissions-market",
-   "event": "kept 2 of 8"
-  },
-  {
-   "id": "tb-community-screening",
-   "event": "kept 3 of 8"
-  },
-  {
-   "id": "smartphones-for-women",
-   "event": "kept 2 of 8"
-  },
-  {
-   "id": "clean-cooking",
-   "event": "kept 1 of 8"
-  },
-  {
-   "id": "tuberculosis-intervention",
-   "event": "kept 1 of 8"
-  },
-  {
-   "id": "immunisation",
-   "event": "kept 3 of 8"
-  },
-  {
    "id": "cash",
-   "event": "deferred: request budget"
+   "event": "kept 1 of 8"
   },
   {
    "id": "rural-electrification",
-   "event": "deferred: request budget"
+   "event": "kept 1 of 8"
   },
   {
    "id": "graduation",
-   "event": "deferred: request budget"
+   "event": "kept 2 of 8"
   },
   {
    "id": "latrine-subsidy",
-   "event": "deferred: request budget"
+   "event": "kept 0 of 0"
   },
   {
    "id": "reducing-newborn-deaths",
-   "event": "deferred: request budget"
+   "event": "kept 3 of 8"
   },
   {
    "id": "migrant-rescue-operations",
-   "event": "deferred: request budget"
+   "event": "kept 3 of 8"
   },
   {
    "id": "renewable-energy-integration",

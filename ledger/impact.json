@@ -1,12 +1,12 @@
 {
- "at": "2026-12-03T03:01:46.117Z",
+ "at": "2026-12-04T04:46:56.947Z",
  "readings": {
   "impact.ready_share": 0.5,
   "impact.held_back": 3,
   "impact.problems_covered": 0.952,
   "impact.problems_seeking": 777,
   "impact.catalogue_size": 81,
-  "reach.views_30d": 19884
+  "reach.views_30d": 21128
  },
  "assessments": [
   {
@@ -47,9 +47,9 @@
   {
    "id": "reach.views_30d",
    "status": "rising",
-   "gap": 1989,
-   "value": 19884,
-   "change": 0.4821
+   "gap": 2113,
+   "value": 21128,
+   "change": 0.4313
   }
  ],
  "series": {
@@ -81,6 +81,10 @@
    {
     "at": 1796266897281,
     "v": 0.5
+   },
+   {
+    "at": 1796359608395,
+    "v": 0.5
    }
   ],
   "impact.held_back": [
@@ -110,6 +114,10 @@
    },
    {
     "at": 1796266897281,
+    "v": 3
+   },
+   {
+    "at": 1796359608395,
     "v": 3
    }
   ],
@@ -141,6 +149,10 @@
    {
     "at": 1796266897281,
     "v": 0.952
+   },
+   {
+    "at": 1796359608395,
+    "v": 0.952
    }
   ],
   "impact.catalogue_size": [
@@ -170,6 +182,10 @@
    },
    {
     "at": 1796266897281,
+    "v": 81
+   },
+   {
+    "at": 1796359608395,
     "v": 81
    }
   ],
@@ -201,6 +217,10 @@
    {
     "at": 1796266897281,
     "v": 19884
+   },
+   {
+    "at": 1796359608395,
+    "v": 21128
    }
   ],
   "impact.problems_seeking": [
@@ -230,6 +250,10 @@
    },
    {
     "at": 1796266897281,
+    "v": 777
+   },
+   {
+    "at": 1796359608395,
     "v": 777
    }
   ]
@@ -632,6 +656,72 @@
    "due": 1796871697281,
    "prediction": "impact.ready_share >= 0.517 within 168 h",
    "at": 1796266906117
+  },
+  {
+   "key": "ready:renewable-energy-subsidies-wb-en-ghg-co2-mt-ce-a",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.517,
+   "due": 1796964408395,
+   "prediction": "impact.ready_share >= 0.517 within 168 h",
+   "at": 1796359616947
+  },
+  {
+   "key": "ready:faostat-sustainable-agriculture-practices",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.517,
+   "due": 1796964408395,
+   "prediction": "impact.ready_share >= 0.517 within 168 h",
+   "at": 1796359616947
+  },
+  {
+   "key": "ready:country-led-development-planning",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.517,
+   "due": 1796964408395,
+   "prediction": "impact.ready_share >= 0.517 within 168 h",
+   "at": 1796359616947
+  },
+  {
+   "key": "ready:regenerative-agriculture-practices",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.517,
+   "due": 1796964408395,
+   "prediction": "impact.ready_share >= 0.517 within 168 h",
+   "at": 1796359616947
+  },
+  {
+   "key": "ready:ilo-vocational-training-for-un-women",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.517,
+   "due": 1796964408395,
+   "prediction": "impact.ready_share >= 0.517 within 168 h",
+   "at": 1796359616947
+  },
+  {
+   "key": "ready:manure-management-practices",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.517,
+   "due": 1796964408395,
+   "prediction": "impact.ready_share >= 0.517 within 168 h",
+   "at": 1796359616947
   }
  ]
 }
