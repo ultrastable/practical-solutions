@@ -128,6 +128,18 @@
   "country-led-development-planning": {
    "at": "2026-12-03T04:58:35.833Z",
    "outcome": "no change proposed: The entry is consistent with the sources provided, which do not contradict or update any of the fields in the entry."
+  },
+  "electric-vehicle-incentives": {
+   "at": "2026-12-04T05:55:18.770Z",
+   "outcome": "no change proposed: The provided sources do not mention Electric Vehicle Incentives or their impact on N2O emissions, therefore no correction can be made."
+  },
+  "emergency-shelter-provision": {
+   "at": "2026-12-04T05:55:18.770Z",
+   "outcome": "no change proposed: The entry is accurate and up-to-date according to the provided sources."
+  },
+  "f-gas-emission-reduction": {
+   "at": "2026-12-04T05:55:18.770Z",
+   "outcome": "no change proposed: None of the provided sources discuss F‑gas emissions, process optimisation or redesign, so no source indicates that any field in the entry is wrong, out of date, or imprecise."
   }
  },
  "proposals": [
@@ -922,7 +934,7 @@
    "last": "Unexpected token 'O', \"OK\r\n\" is not valid JSON"
   },
   "mistral-small-3.1": {
-   "calls": 14,
+   "calls": 15,
    "errors": 0
   },
   "gemma-4": {
@@ -956,12 +968,12 @@
    "last": "worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
   },
   "gpt-oss-120b": {
-   "calls": 30,
+   "calls": 31,
    "errors": 2,
    "last": "empty"
   },
   "llama-3.3-70b": {
-   "calls": 11,
+   "calls": 12,
    "errors": 0
   }
  },
@@ -1336,11 +1348,23 @@
    "none": 2,
    "panel_failures": 0,
    "failures": []
+  },
+  {
+   "at": "2026-12-04T05:55:18.770Z",
+   "examined": 3,
+   "proposed": 0,
+   "accepted": 0,
+   "uncertain": 0,
+   "rejected": 0,
+   "pending": 0,
+   "none": 3,
+   "panel_failures": 0,
+   "failures": []
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-12-03T04:58:35.833Z"
+ "at": "2026-12-04T05:55:18.770Z"
 }
