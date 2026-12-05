@@ -126,24 +126,9 @@
    "at": "2026-12-02T04:10:04.103Z",
    "why": "held back by the test suite: not ok 101 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow'"
   },
-  "pph-bundle": {
-   "n": 2,
-   "at": "2026-12-05T08:22:09.290Z",
-   "why": "backfill refused: padding phrase \"capacity building\" carries no action"
-  },
-  "kmc": {
-   "n": 1,
-   "at": "2026-12-05T08:24:18.764Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 358 - every user story passes against the rendered site | error: |-"
-  },
   "tuberculosis-intervention": {
    "n": 1,
    "at": "2026-12-05T08:24:51.854Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
-  },
-  "wb-en-ghg-ch4-zg-ar5": {
-   "n": 1,
-   "at": "2026-12-05T08:25:14.127Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
   },
   "wb-en-ghg-ch4-pi-mt-ce-ar5": {
@@ -160,6 +145,21 @@
    "n": 1,
    "at": "2026-12-05T10:47:35.294Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow' | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording"
+  },
+  "kmc": {
+   "n": 1,
+   "at": "2026-12-05T18:24:48.740Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 358 - every user story passes against the rendered site | error: |-"
+  },
+  "pph-bundle": {
+   "n": 1,
+   "at": "2026-12-05T18:25:11.144Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
+  },
+  "wb-en-ghg-ch4-zg-ar5": {
+   "n": 1,
+   "at": "2026-12-05T18:25:33.597Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
   }
  },
  "declined": {},
@@ -481,5 +481,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-05T10:47:35.296Z"
+ "at": "2026-12-05T18:25:33.600Z"
 }
