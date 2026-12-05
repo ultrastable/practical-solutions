@@ -140,6 +140,18 @@
   "f-gas-emission-reduction": {
    "at": "2026-12-04T05:55:18.770Z",
    "outcome": "no change proposed: None of the provided sources discuss F‑gas emissions, process optimisation or redesign, so no source indicates that any field in the entry is wrong, out of date, or imprecise."
+  },
+  "faostat-sustainable-agriculture-practices": {
+   "at": "2026-12-05T14:19:08.226Z",
+   "outcome": "no change proposed: The entry's claim of a 12% reduction in nitrous oxide emissions is not directly supported or refuted by the sources, but the sources do not provide a more precise or updated figure."
+  },
+  "ilo-vocational-training-for-un-women": {
+   "at": "2026-12-05T14:19:08.226Z",
+   "outcome": "rejected"
+  },
+  "inclusive-school-infrastructure": {
+   "at": "2026-12-05T14:19:08.226Z",
+   "outcome": "no change proposed: None of the provided sources discuss inclusive school infrastructure or its impact on enrollment rates, so the entry cannot be shown to be incorrect or outdated."
   }
  },
  "proposals": [
@@ -896,6 +908,34 @@
    "status": "rejected",
    "reason": "evidence check failed: the old text is not found exactly once in the source file",
    "at": "2026-12-03T04:58:35.833Z"
+  },
+  {
+   "id": "70d2fea1316c",
+   "entry": "ilo-vocational-training-for-un-women",
+   "field": "claim",
+   "old": "Vocational training can reduce vulnerable female employment by 10% as estimated by the International Labor Organization (ILO)",
+   "new": "Vocational training can improve employment quality, as a study of Chinese vocational students found that cognitive engagement had a direct positive impact on employment quality.",
+   "source": {
+    "url": "https://europepmc.org/article/MED/42094323",
+    "title": "Does academic achievement matter? Linking learning engagement to employment quality among vocational students."
+   },
+   "quote": "cognitive engagement had a direct positive impact on employment quality.",
+   "why": "The entry’s claim of a 10% reduction in vulnerable female employment by the ILO is not supported by any source; source 2 provides evidence of vocational training improving employment quality.",
+   "proposer": {
+    "id": "gpt-oss-120b",
+    "vendor": "openai",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: the old text is not found exactly once in the source file",
+   "at": "2026-12-05T14:19:08.226Z"
   }
  ],
  "health": {
@@ -934,7 +974,7 @@
    "last": "Unexpected token 'O', \"OK\r\n\" is not valid JSON"
   },
   "mistral-small-3.1": {
-   "calls": 15,
+   "calls": 16,
    "errors": 0
   },
   "gemma-4": {
@@ -968,7 +1008,7 @@
    "last": "worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
   },
   "gpt-oss-120b": {
-   "calls": 31,
+   "calls": 33,
    "errors": 2,
    "last": "empty"
   },
@@ -1360,11 +1400,23 @@
    "none": 3,
    "panel_failures": 0,
    "failures": []
+  },
+  {
+   "at": "2026-12-05T14:19:08.226Z",
+   "examined": 3,
+   "proposed": 1,
+   "accepted": 0,
+   "uncertain": 0,
+   "rejected": 1,
+   "pending": 0,
+   "none": 2,
+   "panel_failures": 0,
+   "failures": []
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-12-04T05:55:18.770Z"
+ "at": "2026-12-05T14:19:08.226Z"
 }
