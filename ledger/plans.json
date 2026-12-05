@@ -11,11 +11,6 @@
    "at": "2026-12-01T22:44:53.088Z",
    "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:carbon-capture-and-storage-for-power-industry'"
   },
-  "who-finprotection-imp-prel-level-million": {
-   "n": 1,
-   "at": "2026-12-01T22:53:40.736Z",
-   "why": "held back by the test suite: not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:community-based-health-insurance-who-finprotecti'"
-  },
   "wb-se-sec-tcaq-fe-zs": {
    "n": 1,
    "at": "2026-12-01T22:54:08.034Z",
@@ -136,16 +131,6 @@
    "at": "2026-12-05T08:22:09.290Z",
    "why": "backfill refused: padding phrase \"capacity building\" carries no action"
   },
-  "wb-en-ghg-ch4-pi-mt-ce-ar5": {
-   "n": 1,
-   "at": "2026-12-05T01:51:20.297Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow'"
-  },
-  "wb-se-pre-tcaq-fe-zs": {
-   "n": 1,
-   "at": "2026-12-05T01:51:45.688Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
-  },
   "kmc": {
    "n": 1,
    "at": "2026-12-05T08:24:18.764Z",
@@ -160,6 +145,21 @@
    "n": 1,
    "at": "2026-12-05T08:25:14.127Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
+  },
+  "wb-en-ghg-ch4-pi-mt-ce-ar5": {
+   "n": 1,
+   "at": "2026-12-05T10:46:43.096Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow'"
+  },
+  "wb-se-pre-tcaq-fe-zs": {
+   "n": 1,
+   "at": "2026-12-05T10:47:09.519Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
+  },
+  "who-finprotection-imp-prel-level-million": {
+   "n": 1,
+   "at": "2026-12-05T10:47:35.294Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow' | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording"
   }
  },
  "declined": {},
@@ -481,5 +481,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-05T08:25:14.129Z"
+ "at": "2026-12-05T10:47:35.296Z"
 }
