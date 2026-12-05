@@ -1,6 +1,6 @@
 {
  "schema": "ps-redteam/1",
- "at": "2026-12-04T05:33:30.660Z",
+ "at": "2026-12-05T13:43:46.736Z",
  "model": "workers-ai (tenant model Worker)",
  "bySubject": {
   "cash": {
@@ -1548,6 +1548,174 @@
      "q": 15,
      "challenge": "Implementation challenges may hinder the effectiveness of inclusive infrastructure",
      "falsifier": "Reports of poor maintenance, lack of trained staff, or insufficient community engagement in schools with inclusive infrastructure, leading to minimal impact on enrollment rates",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    }
+   ]
+  },
+  "insecticide-treated-bed-nets": {
+   "at": "2026-12-05T13:43:46.736Z",
+   "family": "meta",
+   "findings": [
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Insecticide-Treated Bed Nets are ineffective in reducing malaria incidence",
+     "falsifier": "Observation of no significant decrease in malaria cases in areas where Insecticide-Treated Bed Nets are widely used",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Vulnerable populations, such as children and pregnant women, may not benefit from Insecticide-Treated Bed Nets",
+     "falsifier": "Higher malaria incidence rates among children and pregnant women in areas with widespread Insecticide-Treated Bed Net use",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Assuming that Insecticide-Treated Bed Nets are properly used and maintained",
+     "falsifier": "Observation of widespread improper use or maintenance of Insecticide-Treated Bed Nets, leading to reduced effectiveness",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Insecticide-Treated Bed Nets may lose effectiveness over time due to insecticide resistance",
+     "falsifier": "Emergence of insecticide-resistant mosquito populations in areas with long-term Insecticide-Treated Bed Net use",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    }
+   ]
+  },
+  "insecticide-treated-bed-nets-for-malaria": {
+   "at": "2026-12-05T13:43:46.736Z",
+   "family": "meta",
+   "findings": [
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Insecticide-Treated Bed Nets are ineffective",
+     "falsifier": "A study showing no significant reduction in malaria incidence after widespread distribution of Insecticide-Treated Bed Nets",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Vulnerable populations are not adequately protected",
+     "falsifier": "Evidence of increased malaria-related morbidity and mortality in areas where Insecticide-Treated Bed Nets are the primary prevention method",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Assuming universal access and proper use of Insecticide-Treated Bed Nets",
+     "falsifier": "Data showing significant disparities in access to or usage of Insecticide-Treated Bed Nets among different socioeconomic groups",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Inadequate consideration of complementary malaria prevention methods",
+     "falsifier": "A comparison study demonstrating that areas using multiple prevention methods (e.g., insecticide-treated bed nets, indoor residual spraying, and larval control) have significantly lower malaria incidence than areas relying solely on Insecti",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    }
+   ]
+  },
+  "iron-supplementation-for-women": {
+   "at": "2026-12-05T13:43:46.736Z",
+   "family": "meta",
+   "findings": [
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Ineffective Supplementation",
+     "falsifier": "No significant reduction in anemia rates among women of reproductive age after implementing iron supplementation programs",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Adverse Health Effects",
+     "falsifier": "Increased incidence of adverse health effects, such as gastrointestinal issues or iron overload, among women participating in iron supplementation programs",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Inadequate Program Implementation",
+     "falsifier": "Low adherence rates to iron supplementation regimens or inadequate monitoring and evaluation of program effectiveness",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Inequitable Program Access",
+     "falsifier": "Disparities in access to iron supplementation programs among women of reproductive age, with certain populations being underserved or excluded",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    }
+   ]
+  },
+  "iron-supplementation-programs": {
+   "at": "2026-12-05T13:43:46.736Z",
+   "family": "meta",
+   "findings": [
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Ineffective supplementation",
+     "falsifier": "Observation of no significant reduction in anaemia rates among non-pregnant women participating in iron supplementation programs",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Adverse effects on certain populations",
+     "falsifier": "Reports of increased incidence of adverse health effects, such as gastrointestinal issues or iron overload, among non-pregnant women receiving iron supplements",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Insufficient consideration of underlying health conditions",
+     "falsifier": "Discovery of a significant proportion of non-pregnant women with underlying health conditions, such as celiac disease or Crohn's disease, that affect iron absorption and render supplementation ineffective",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Inadequate program implementation",
+     "falsifier": "Evidence of poor program design, inadequate funding, or insufficient healthcare infrastructure support, leading to ineffective delivery of iron supplementation programs",
      "severity": 2,
      "source": "model",
      "family": "meta"
