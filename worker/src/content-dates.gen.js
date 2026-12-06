@@ -74,6 +74,7 @@ export const DATES = {
  "solution:tb-community-screening": "2026-11-21T11:07:20+00:00",
  "solution:teacher-training-programs": "2026-12-01T21:27:19.882Z",
  "solution:teacher-training-programs-wb-se-pre-tcaq-fe-zs": "2026-12-01T22:18:12.455Z",
+ "solution:teacher-training-programs-wb-se-pre-tcaq-zs": "2026-12-06T01:03:43.537Z",
  "solution:teacher-training-programs-wb-se-prm-tcaq-fe-zs": "2026-12-01T23:15:36.099Z",
  "solution:teacher-training-programs-wb-se-sec-tcaq-lo-fe-z": "2026-12-01T23:18:42.843Z",
  "solution:teacher-training-programs-wb-se-sec-tcaq-up-ma-z": "2026-12-01T23:05:32.028Z",
