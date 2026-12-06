@@ -126,25 +126,10 @@
    "at": "2026-12-06T01:05:36.482Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
   },
-  "who-finprotection-imp-prel-level-million": {
-   "n": 1,
-   "at": "2026-12-06T01:06:27.549Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:community-based-health-insurance-who-finprotecti'"
-  },
   "pph-bundle": {
    "n": 2,
    "at": "2026-12-06T17:53:57.942Z",
    "why": "backfill refused: padding phrase \"capacity-building\" carries no action"
-  },
-  "wb-en-ghg-ch4-pi-mt-ce-ar5": {
-   "n": 1,
-   "at": "2026-12-06T08:56:00.808Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
-  },
-  "wb-se-pre-tcaq-fe-zs": {
-   "n": 1,
-   "at": "2026-12-06T08:56:25.445Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
   },
   "kmc": {
    "n": 1,
@@ -160,6 +145,21 @@
    "n": 1,
    "at": "2026-12-06T17:57:23.011Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
+  },
+  "wb-en-ghg-ch4-pi-mt-ce-ar5": {
+   "n": 1,
+   "at": "2026-12-06T18:15:19.979Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
+  },
+  "wb-se-pre-tcaq-fe-zs": {
+   "n": 1,
+   "at": "2026-12-06T18:15:57.696Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
+  },
+  "who-finprotection-imp-prel-level-million": {
+   "n": 1,
+   "at": "2026-12-06T18:17:14.283Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 369 - posts follow the hierarchy, sound human, end on a question, carry the disclosure and fit each channel | error: |-"
   }
  },
  "declined": {},
@@ -481,5 +481,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-06T17:57:23.013Z"
+ "at": "2026-12-06T18:17:14.285Z"
 }
