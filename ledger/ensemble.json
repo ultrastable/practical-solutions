@@ -152,6 +152,18 @@
   "inclusive-school-infrastructure": {
    "at": "2026-12-05T14:19:08.226Z",
    "outcome": "no change proposed: None of the provided sources discuss inclusive school infrastructure or its impact on enrollment rates, so the entry cannot be shown to be incorrect or outdated."
+  },
+  "insecticide-treated-bed-nets": {
+   "at": "2026-12-06T14:22:57.947Z",
+   "outcome": "rejected"
+  },
+  "insecticide-treated-bed-nets-for-malaria": {
+   "at": "2026-12-06T14:22:57.947Z",
+   "outcome": "rejected"
+  },
+  "iron-supplementation-for-women": {
+   "at": "2026-12-06T14:22:57.947Z",
+   "outcome": "rejected"
   }
  },
  "proposals": [
@@ -936,6 +948,92 @@
    "status": "rejected",
    "reason": "evidence check failed: the old text is not found exactly once in the source file",
    "at": "2026-12-05T14:19:08.226Z"
+  },
+  {
+   "id": "19a4e2deeef9",
+   "entry": "insecticide-treated-bed-nets",
+   "field": "claim",
+   "old": "Insecticide-Treated Bed Nets can reduce malaria incidence by 50% as stated in the World Health Organization report",
+   "new": "Insecticide-Treated Bed Nets are associated with lower malaria incidence, with councils achieving >80% ITN access reporting consistently lower incidence rates",
+   "source": {
+    "url": "https://europepmc.org/article/MED/42911940",
+    "title": "Strategies and approaches to vector control effectiveness toward the elimination of malaria in mainland Tanzania: An implementation case study analysis."
+   },
+   "quote": "Higher ITN access was associated with lower malaria incidence, underscoring the importance of accurate quantification and timely distribution of insecticide-treated nets.",
+   "why": "The original claim of a 50% reduction is not supported by the sources; source 1 only links higher ITN coverage to lower incidence.",
+   "proposer": {
+    "id": "gpt-oss-120b",
+    "vendor": "openai",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "markup or control characters",
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: markup or control characters; the old text is not found exactly once in the source file",
+   "at": "2026-12-06T14:22:57.947Z"
+  },
+  {
+   "id": "7d2c96c37c88",
+   "entry": "insecticide-treated-bed-nets-for-malaria",
+   "field": "claim",
+   "old": "Insecticide-Treated Bed Nets can reduce malaria incidence by 50% as stated in the World Health Organization report",
+   "new": "Higher insecticide-treated net (ITN) coverage is associated with lower malaria incidence, with councils achieving >80% ITN access reporting consistently lower incidence rates.",
+   "source": {
+    "url": "https://europepmc.org/article/MED/42911940",
+    "title": "Strategies and approaches to vector control effectiveness toward the elimination of malaria in mainland Tanzania: An implementation case study analysis."
+   },
+   "quote": "Councils with ITN access above 80% consistently reported lower malaria incidence rates, whereas those with access below 50% were generally associated with higher malaria burden.",
+   "why": "The source provides observational evidence of reduced incidence with high ITN coverage, but does not support a specific 50% reduction claim.",
+   "proposer": {
+    "id": "gpt-oss-120b",
+    "vendor": "openai",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "markup or control characters",
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: markup or control characters; the old text is not found exactly once in the source file",
+   "at": "2026-12-06T14:22:57.947Z"
+  },
+  {
+   "id": "ececd6e7147f",
+   "entry": "iron-supplementation-for-women",
+   "field": "claim",
+   "old": "Iron supplementation programs can reduce anemia among women of reproductive age by 12% (Source: WHO)",
+   "new": "Iron supplementation programs can reduce anemia among women of reproductive age",
+   "source": {
+    "url": "https://europepmc.org/article/MED/42516809",
+    "title": "An Updated Review on Iron Deficiency Anemia: From Epidemiology to Diagnosis, Etiology, Prevention and Treatment."
+   },
+   "quote": "Four major strategies for prevention and/or management of IDA include dietary diversification, iron supplementation, biofortification and food fortification.",
+   "why": "The original claim specifies a 12% reduction not supported by any source; source 1 confirms supplementation as an effective strategy without giving a precise percentage.",
+   "proposer": {
+    "id": "gpt-oss-120b",
+    "vendor": "openai",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: the old text is not found exactly once in the source file",
+   "at": "2026-12-06T14:22:57.947Z"
   }
  ],
  "health": {
@@ -1008,7 +1106,7 @@
    "last": "worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
   },
   "gpt-oss-120b": {
-   "calls": 33,
+   "calls": 36,
    "errors": 2,
    "last": "empty"
   },
@@ -1412,11 +1510,23 @@
    "none": 2,
    "panel_failures": 0,
    "failures": []
+  },
+  {
+   "at": "2026-12-06T14:22:57.947Z",
+   "examined": 3,
+   "proposed": 3,
+   "accepted": 0,
+   "uncertain": 0,
+   "rejected": 3,
+   "pending": 0,
+   "none": 0,
+   "panel_failures": 0,
+   "failures": []
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-12-05T14:19:08.226Z"
+ "at": "2026-12-06T14:22:57.947Z"
 }
