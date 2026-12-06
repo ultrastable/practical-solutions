@@ -1,6 +1,6 @@
 {
  "schema": "ps-redteam/1",
- "at": "2026-12-05T13:43:46.736Z",
+ "at": "2026-12-06T13:55:36.481Z",
  "model": "workers-ai (tenant model Worker)",
  "bySubject": {
   "cash": {
@@ -1716,6 +1716,165 @@
      "q": 15,
      "challenge": "Inadequate program implementation",
      "falsifier": "Evidence of poor program design, inadequate funding, or insufficient healthcare infrastructure support, leading to ineffective delivery of iron supplementation programs",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    }
+   ]
+  },
+  "job-training-programs": {
+   "at": "2026-12-06T13:55:36.481Z",
+   "family": "meta",
+   "findings": [
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Job training programs may not be effective in reducing vulnerable employment",
+     "falsifier": "Observation of no significant reduction in vulnerable employment rates after implementing job training programs",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Certain groups may be disproportionately affected by ineffective job training programs",
+     "falsifier": "Evidence of specific demographic groups experiencing increased vulnerable employment rates after participating in job training programs",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Assuming job training programs are universally effective without considering contextual factors",
+     "falsifier": "Discovery of significant variations in program effectiveness across different regions, industries, or populations",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Inadequate consideration of long-term outcomes and potential unintended consequences",
+     "falsifier": "Identification of unintended consequences, such as increased dependence on training programs or lack of sustainable job creation, through long-term follow-up studies",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    }
+   ]
+  },
+  "landfill-methane-capture": {
+   "at": "2026-12-06T13:55:36.481Z",
+   "family": "meta",
+   "findings": [
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Ineffective Emissions Reduction",
+     "falsifier": "Observation of N2O emissions remaining constant or increasing after implementing landfill methane capture",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Inequitable Emissions Reduction",
+     "falsifier": "Discovery that landfill methane capture primarily benefits wealthy communities while low-income areas experience negligible reductions in N2O emissions",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Overlooked Methane Leakage",
+     "falsifier": "Detection of significant methane leakage from landfills with capture systems, undermining the assumed efficacy of these systems",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Inadequate Landfill Infrastructure",
+     "falsifier": "Identification of landfills lacking the necessary infrastructure to support effective methane capture, leading to widespread failure of emissions reduction efforts",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    }
+   ]
+  },
+  "lifestyle-intervention-program-for-diabetes": {
+   "at": "2026-12-06T13:55:36.481Z",
+   "family": "meta",
+   "findings": [
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Lifestyle intervention programs have no significant impact on diabetes prevalence",
+     "falsifier": "A randomized controlled trial showing no reduction in diabetes incidence after 3 years of lifestyle intervention",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Certain populations may not benefit from lifestyle intervention programs",
+     "falsifier": "A subgroup analysis revealing that the program is ineffective for individuals with a family history of diabetes",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "The assumption that participants will maintain lifestyle changes long-term is unrealistic",
+     "falsifier": "A 5-year follow-up study showing significant recidivism to pre-intervention lifestyle habits",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "The program's effectiveness may be overestimated due to selection bias",
+     "falsifier": "A study demonstrating that participants who volunteer for lifestyle intervention programs are more motivated and healthier than the general population",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    }
+   ]
+  },
+  "manure-management-practices": {
+   "at": "2026-12-06T13:55:36.481Z",
+   "family": "meta",
+   "findings": [
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "ineffective reduction",
+     "falsifier": "a study showing no significant reduction in methane emissions from agriculture after implementing manure management practices",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "unintended consequences",
+     "falsifier": "evidence of increased nitrous oxide emissions or water pollution due to manure management practices",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "overestimation of effectiveness",
+     "falsifier": "data revealing that the 10-20% reduction estimate is based on idealized conditions, not representative of real-world agricultural settings",
      "severity": 2,
      "source": "model",
      "family": "meta"
