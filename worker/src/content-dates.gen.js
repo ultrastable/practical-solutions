@@ -59,6 +59,7 @@ export const DATES = {
  "solution:regenerative-agriculture-practices": "2026-12-02T03:58:05.536Z",
  "solution:renewable-energy-integration": "2026-12-01T23:11:59.734Z",
  "solution:renewable-energy-subsidies": "2026-12-01T22:54:08.075Z",
+ "solution:renewable-energy-subsidies-for-methane-reduction": "2026-12-06T00:33:06.795Z",
  "solution:renewable-energy-subsidies-wb-en-ghg-all-mt-ce-a": "2026-12-02T03:38:41.611Z",
  "solution:renewable-energy-subsidies-wb-en-ghg-ch4-mt-ce-a": "2026-12-02T03:50:31.200Z",
  "solution:renewable-energy-subsidies-wb-en-ghg-ch4-zg-ar5": "2026-12-02T04:08:43.868Z",
