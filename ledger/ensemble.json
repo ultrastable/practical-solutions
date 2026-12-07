@@ -164,6 +164,18 @@
   "iron-supplementation-for-women": {
    "at": "2026-12-06T14:22:57.947Z",
    "outcome": "rejected"
+  },
+  "iron-supplementation-programs": {
+   "at": "2026-12-07T16:56:59.790Z",
+   "outcome": "no change proposed: None of the provided sources give a specific 12% reduction figure or contradict the claim about iron supplementation reducing anaemia in non‑pregnant women."
+  },
+  "job-training-programs": {
+   "at": "2026-12-07T16:56:59.790Z",
+   "outcome": "rejected"
+  },
+  "landfill-methane-capture": {
+   "at": "2026-12-07T16:56:59.790Z",
+   "outcome": "no change proposed: None of the provided sources contain information about EPA estimates or N₂O emission reductions from landfill methane capture, so no field can be verified as wrong or outdated."
   }
  },
  "proposals": [
@@ -1034,6 +1046,35 @@
    "status": "rejected",
    "reason": "evidence check failed: the old text is not found exactly once in the source file",
    "at": "2026-12-06T14:22:57.947Z"
+  },
+  {
+   "id": "859d54928f6c",
+   "entry": "job-training-programs",
+   "field": "claim",
+   "old": "Job training programs can reduce vulnerable employment by 10% according to the International Labour Organization.",
+   "new": "Inclusive, tiered digital training programs for low‑skill workers can improve employment quality for vulnerable groups, as evidenced in China.",
+   "source": {
+    "url": "https://europepmc.org/article/MED/42771589",
+    "title": "The relationship between digital literacy and employment quality: Evidence from a Chinese Household Survey."
+   },
+   "quote": "Policy interventions should prioritize (1) inclusive, tiered digital training programs targeting low‑skill workers; ... these approaches can help narrow digital divides and advance sustainable, equitable, and high‑quality employment.",
+   "why": "The entry’s claim of a 10% reduction from ILO‑cited job‑training is unsupported; source 3 provides evidence that digital training programs improve employment quality for vulnerable workers.",
+   "proposer": {
+    "id": "gpt-oss-120b",
+    "vendor": "openai",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "the quote is not in the abstract",
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: the quote is not in the abstract; the old text is not found exactly once in the source file",
+   "at": "2026-12-07T16:56:59.790Z"
   }
  ],
  "health": {
@@ -1106,7 +1147,7 @@
    "last": "worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
   },
   "gpt-oss-120b": {
-   "calls": 36,
+   "calls": 39,
    "errors": 2,
    "last": "empty"
   },
@@ -1522,11 +1563,23 @@
    "none": 0,
    "panel_failures": 0,
    "failures": []
+  },
+  {
+   "at": "2026-12-07T16:56:59.790Z",
+   "examined": 3,
+   "proposed": 1,
+   "accepted": 0,
+   "uncertain": 0,
+   "rejected": 1,
+   "pending": 0,
+   "none": 2,
+   "panel_failures": 0,
+   "failures": []
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-12-06T14:22:57.947Z"
+ "at": "2026-12-07T16:56:59.790Z"
 }
