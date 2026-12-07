@@ -1,6 +1,6 @@
 {
  "schema": "ps-redteam/1",
- "at": "2026-12-06T13:55:36.481Z",
+ "at": "2026-12-07T16:13:59.437Z",
  "model": "workers-ai (tenant model Worker)",
  "bySubject": {
   "cash": {
@@ -1875,6 +1875,165 @@
      "q": 15,
      "challenge": "overestimation of effectiveness",
      "falsifier": "data revealing that the 10-20% reduction estimate is based on idealized conditions, not representative of real-world agricultural settings",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    }
+   ]
+  },
+  "mentorship-for-female-teachers": {
+   "at": "2026-12-07T16:13:59.437Z",
+   "family": "meta",
+   "findings": [
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Mentorship has no impact on teacher retention and effectiveness",
+     "falsifier": "A randomized controlled trial showing no significant difference in teacher satisfaction and turnover between mentored and non-mentored groups",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Mentorship programs may disproportionately benefit already high-performing teachers, widening the gap between high and low-performing teachers",
+     "falsifier": "Data showing that mentorship programs primarily benefit teachers who are already highly effective, with little to no impact on struggling teachers",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Mentorship programs assume that mentors have the necessary skills and training to effectively support mentees",
+     "falsifier": "An evaluation of mentor training programs revealing inadequate preparation and support for mentors, leading to ineffective mentoring relationships",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Mentorship programs may be unsustainable due to lack of resources and funding",
+     "falsifier": "A budget analysis showing that mentorship programs are not financially viable in the long term, leading to program discontinuation",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    }
+   ]
+  },
+  "migrant-rescue-operations": {
+   "at": "2026-12-07T16:13:59.437Z",
+   "family": "meta",
+   "findings": [
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Ineffective Rescue Operations",
+     "falsifier": "Increase in migrant deaths and disappearances despite rescue operations",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Inadequate Collaboration",
+     "falsifier": "Reports of local authorities hindering rescue operations or IOM and UNHCR failing to establish clear geographical boundaries",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Rescue Operations Effectiveness",
+     "falsifier": "Studies showing that migrant rescue operations have no significant impact on reducing deaths and disappearances",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    }
+   ]
+  },
+  "regenerative-agriculture-practices": {
+   "at": "2026-12-07T16:13:59.437Z",
+   "family": "meta",
+   "findings": [
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Regenerative agriculture practices have no significant impact on N2O emissions",
+     "falsifier": "A large-scale, long-term study showing no correlation between regenerative agriculture practices and reduced N2O emissions",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Small-scale farmers are disproportionately harmed by the lack of standardization and certification for regenerative agriculture practices",
+     "falsifier": "Data showing that small-scale farmers are more likely to adopt regenerative agriculture practices without standardization and certification, resulting in economic losses",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "The assumption that regenerative agriculture practices are widely adoptable and scalable",
+     "falsifier": "A study showing that regenerative agriculture practices are not economically viable or scalable for large-scale agricultural systems",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "The lack of standardization and certification for regenerative agriculture practices leads to inconsistent outcomes and reduced efficacy",
+     "falsifier": "A review of failed regenerative agriculture projects showing that inconsistent outcomes and reduced efficacy are due to the lack of standardization and certification",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    }
+   ]
+  },
+  "renewable-energy-integration": {
+   "at": "2026-12-07T16:13:59.437Z",
+   "family": "meta",
+   "findings": [
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Increased carbon emissions",
+     "falsifier": "Observation of carbon dioxide emissions from the power industry exceeding current levels by 2050",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Vulnerable populations",
+     "falsifier": "Evidence of increased energy poverty or decreased grid resilience in disadvantaged communities",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Technological and economic feasibility",
+     "falsifier": "Studies showing that the cost of renewable energy integration outweighs its benefits or that the technology is not scalable",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Implementation barriers",
+     "falsifier": "Reports of significant delays or failures in renewable energy projects due to regulatory, financial, or infrastructure issues",
      "severity": 2,
      "source": "model",
      "family": "meta"
