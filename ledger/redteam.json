@@ -1,6 +1,6 @@
 {
  "schema": "ps-redteam/1",
- "at": "2026-12-07T16:13:59.437Z",
+ "at": "2026-12-08T15:54:04.409Z",
  "model": "workers-ai (tenant model Worker)",
  "bySubject": {
   "cash": {
@@ -2034,6 +2034,174 @@
      "q": 15,
      "challenge": "Implementation barriers",
      "falsifier": "Reports of significant delays or failures in renewable energy projects due to regulatory, financial, or infrastructure issues",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    }
+   ]
+  },
+  "renewable-energy-subsidies": {
+   "at": "2026-12-08T15:54:04.409Z",
+   "family": "meta",
+   "findings": [
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Ineffective Subsidies",
+     "falsifier": "Observation of increased greenhouse gas emissions in countries with renewable energy subsidies",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Inequitable Distribution",
+     "falsifier": "Evidence of disproportionate harm to low-income communities or indigenous populations due to renewable energy subsidies",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Overreliance on Existing Targets",
+     "falsifier": "Discovery of countries without existing renewable energy targets achieving greater emissions reductions without subsidies",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Inadequate Implementation",
+     "falsifier": "Identification of significant barriers to subsidy implementation, such as lack of infrastructure or political will",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    }
+   ]
+  },
+  "renewable-energy-subsidies-wb-en-ghg-all-mt-ce-a": {
+   "at": "2026-12-08T15:54:04.409Z",
+   "family": "meta",
+   "findings": [
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Ineffectiveness of Subsidies",
+     "falsifier": "Observation of increased greenhouse gas emissions in countries with renewable energy subsidies",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Inequitable Distribution of Benefits",
+     "falsifier": "Evidence of low-income communities being disproportionately burdened by the costs of renewable energy subsidies",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Overreliance on Existing Infrastructure",
+     "falsifier": "Discovery of significant barriers to integrating renewable energy sources into existing energy grids",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Inadequate Policy Framework",
+     "falsifier": "Identification of insufficient or poorly designed renewable energy policies in countries with existing targets",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    }
+   ]
+  },
+  "renewable-energy-subsidies-wb-en-ghg-ch4-mt-ce-a": {
+   "at": "2026-12-08T15:54:04.409Z",
+   "family": "meta",
+   "findings": [
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Ineffectiveness of subsidies",
+     "falsifier": "Observation of increased methane emissions despite widespread adoption of renewable energy subsidies",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Inequitable distribution of benefits",
+     "falsifier": "Evidence of disproportionate benefits to wealthy nations or corporations, with little to no impact on methane emissions in developing countries",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Overestimation of biochar's potential",
+     "falsifier": "Studies showing significantly lower carbon sequestration potential of biochar than initially assumed, rendering the 12% reduction estimate unrealistic",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Insufficient consideration of competing interests",
+     "falsifier": "Discovery of significant lobbying efforts by fossil fuel industries to undermine the implementation and effectiveness of renewable energy subsidies, leading to inadequate policy support",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    }
+   ]
+  },
+  "renewable-energy-subsidies-wb-en-ghg-co2-mt-ce-a": {
+   "at": "2026-12-08T15:54:04.409Z",
+   "family": "meta",
+   "findings": [
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Ineffective subsidies",
+     "falsifier": "Observation of increased carbon dioxide emissions in regions with implemented renewable energy subsidies",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Inequitable distribution of subsidies",
+     "falsifier": "Evidence of disadvantaged communities being disproportionately affected by the costs or lack of access to renewable energy subsidies",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Assumed linear relationship between subsidies and emissions reduction",
+     "falsifier": "Discovery of non-linear relationships or thresholds beyond which additional subsidies do not yield proportional emissions reductions",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Inadequate implementation and oversight",
+     "falsifier": "Identification of systemic flaws in the subsidy program, such as insufficient funding, lack of transparency, or inadequate enforcement mechanisms, leading to ineffective emissions reduction",
      "severity": 2,
      "source": "model",
      "family": "meta"
