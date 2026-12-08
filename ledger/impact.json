@@ -1,12 +1,12 @@
 {
- "at": "2026-12-07T23:13:28.672Z",
+ "at": "2026-12-08T11:12:29.124Z",
  "readings": {
   "impact.ready_share": 0.5,
   "impact.held_back": 3,
   "impact.problems_covered": 0.952,
   "impact.problems_seeking": 777,
   "impact.catalogue_size": 81,
-  "reach.views_30d": 25826
+  "reach.views_30d": 26265
  },
  "assessments": [
   {
@@ -14,7 +14,7 @@
    "status": "falling",
    "gap": 0.127,
    "value": 0.5,
-   "change": -0.1228
+   "change": -0.0718
   },
   {
    "id": "impact.held_back",
@@ -35,21 +35,21 @@
    "status": "rising",
    "gap": 39,
    "value": 777,
-   "change": 0.0461
+   "change": 0.0217
   },
   {
    "id": "impact.catalogue_size",
    "status": "rising",
    "gap": 9,
    "value": 81,
-   "change": 0.3778
+   "change": 0.1778
   },
   {
    "id": "reach.views_30d",
    "status": "rising",
-   "gap": 2583,
-   "value": 25826,
-   "change": 0.3808
+   "gap": 2627,
+   "value": 26265,
+   "change": 0.2726
   }
  ],
  "series": {
@@ -97,6 +97,10 @@
    {
     "at": 1796633497402,
     "v": 0.5
+   },
+   {
+    "at": 1796728349121,
+    "v": 0.5
    }
   ],
   "impact.held_back": [
@@ -142,6 +146,10 @@
    },
    {
     "at": 1796633497402,
+    "v": 3
+   },
+   {
+    "at": 1796728349121,
     "v": 3
    }
   ],
@@ -189,6 +197,10 @@
    {
     "at": 1796633497402,
     "v": 0.952
+   },
+   {
+    "at": 1796728349121,
+    "v": 0.952
    }
   ],
   "impact.catalogue_size": [
@@ -234,6 +246,10 @@
    },
    {
     "at": 1796633497402,
+    "v": 81
+   },
+   {
+    "at": 1796728349121,
     "v": 81
    }
   ],
@@ -281,6 +297,10 @@
    {
     "at": 1796633497402,
     "v": 25826
+   },
+   {
+    "at": 1796728349121,
+    "v": 26265
    }
   ],
   "impact.problems_seeking": [
@@ -326,6 +346,10 @@
    },
    {
     "at": 1796633497402,
+    "v": 777
+   },
+   {
+    "at": 1796728349121,
     "v": 777
    }
   ]
