@@ -1,6 +1,6 @@
 {
  "schema": "ps-redteam/1",
- "at": "2026-12-08T15:54:04.409Z",
+ "at": "2026-12-09T18:23:23.687Z",
  "model": "workers-ai (tenant model Worker)",
  "bySubject": {
   "cash": {
@@ -2202,6 +2202,156 @@
      "q": 15,
      "challenge": "Inadequate implementation and oversight",
      "falsifier": "Identification of systemic flaws in the subsidy program, such as insufficient funding, lack of transparency, or inadequate enforcement mechanisms, leading to ineffective emissions reduction",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    }
+   ]
+  },
+  "renewable-energy-subsidies-wb-en-ghg-co2-zg-ar5": {
+   "at": "2026-12-09T18:23:23.687Z",
+   "family": "meta",
+   "findings": [
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Ineffective policy design",
+     "falsifier": "Observation of increased CO2 emissions despite implemented subsidies",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Inequitable distribution of subsidies",
+     "falsifier": "Evidence of disproportionate benefits to wealthy individuals or corporations",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Overestimation of subsidy effectiveness",
+     "falsifier": "Studies showing negligible impact of subsidies on CO2 emissions reduction",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Insufficient consideration of contextual factors",
+     "falsifier": "Analysis revealing that subsidies are ineffective in specific regions or industries",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    }
+   ]
+  },
+  "supplementary-nutrition-programs": {
+   "at": "2026-12-09T18:23:23.687Z",
+   "family": "meta",
+   "findings": [
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Inequitable Distribution",
+     "falsifier": "Evidence of disproportionate undernourishment rates among marginalized communities despite Supplementary Nutrition Programs",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Lack of Long-term Sustainability",
+     "falsifier": "Observation of undernourishment rates rebounding to pre-program levels after Supplementary Nutrition Programs are discontinued or scaled back",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    }
+   ]
+  },
+  "sustainable-agriculture-practices": {
+   "at": "2026-12-09T18:23:23.687Z",
+   "family": "meta",
+   "findings": [
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Increased nitrous oxide emissions despite sustainable practices",
+     "falsifier": "Observation of nitrous oxide emissions exceeding pre-sustainable practice levels",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Disproportionate impact on vulnerable populations",
+     "falsifier": "Data showing increased health problems or food insecurity among marginalized communities",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Assumed universal applicability of sustainable practices",
+     "falsifier": "Studies demonstrating significant regional variability in effectiveness of sustainable practices",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Insufficient consideration of implementation barriers",
+     "falsifier": "Reports of widespread non-compliance with sustainable practice guidelines due to lack of support or resources",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    }
+   ]
+  },
+  "teacher-training-programs": {
+   "at": "2026-12-09T18:23:23.687Z",
+   "family": "meta",
+   "findings": [
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Ineffective training programs",
+     "falsifier": "A study showing no significant increase in trained teachers after implementing training programs",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Inequitable access to training",
+     "falsifier": "Data indicating that training programs disproportionately benefit teachers in affluent schools, widening the gap in teacher quality",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Assumed existing infrastructure effectiveness",
+     "falsifier": "An evaluation revealing that existing education infrastructure in some countries is inadequate to support effective teacher training",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Insufficient program funding",
+     "falsifier": "A budget analysis showing that allocated funds for teacher training programs are insufficient to achieve the desired 25% increase",
      "severity": 2,
      "source": "model",
      "family": "meta"
