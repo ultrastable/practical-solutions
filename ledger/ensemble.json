@@ -188,6 +188,18 @@
   "mentorship-for-female-teachers": {
    "at": "2026-12-08T16:39:34.537Z",
    "outcome": "no sources: Europe PMC HTTP 500"
+  },
+  "migrant-rescue-operations": {
+   "at": "2026-12-09T18:55:34.535Z",
+   "outcome": "no change proposed: The provided source does not contain information that contradicts or updates any of the entry's fields."
+  },
+  "regenerative-agriculture-practices": {
+   "at": "2026-12-09T18:55:34.535Z",
+   "outcome": "rejected"
+  },
+  "renewable-energy-integration": {
+   "at": "2026-12-09T18:55:34.535Z",
+   "outcome": "no change proposed: The entry is accurate and up-to-date according to the provided sources."
   }
  },
  "proposals": [
@@ -1143,6 +1155,34 @@
    "status": "rejected",
    "reason": "evidence check failed: the old text is not found exactly once in the source file",
    "at": "2026-12-08T16:39:34.537Z"
+  },
+  {
+   "id": "5b8317dbcadf",
+   "entry": "regenerative-agriculture-practices",
+   "field": "claim",
+   "old": "Regenerative agriculture practices can reduce N2O emissions by 30-50% according to the Intergovernmental Panel on Climate Change (IPCC), with a potential reduction of 1.4 Gt CO2e per year.",
+   "new": "Regenerative agriculture practices can reduce N2O emissions by up to 50%",
+   "source": {
+    "url": "https://europepmc.org/article/MED/42589027",
+    "title": "The Necessity and Feasibility of Implementing Regenerative Practices in Pasture-Based Beef Cattle Farming."
+   },
+   "quote": "Livestock emissions account for about 14.5% of global anthropogenic greenhouse gases, with beef cattle contributing 3-3.2% mainly from enteric fermentation and manure management.",
+   "why": "The original claim mentions a specific reduction percentage range according to the IPCC, but source 1 provides a broader context of livestock emissions, implying a potential for higher reduction perce",
+   "proposer": {
+    "id": "llama-3.3-70b",
+    "vendor": "meta",
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: the old text is not found exactly once in the source file",
+   "at": "2026-12-09T18:55:34.535Z"
   }
  ],
  "health": {
@@ -1181,7 +1221,7 @@
    "last": "Unexpected token 'O', \"OK\r\n\" is not valid JSON"
   },
   "mistral-small-3.1": {
-   "calls": 16,
+   "calls": 17,
    "errors": 0
   },
   "gemma-4": {
@@ -1215,12 +1255,12 @@
    "last": "worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
   },
   "gpt-oss-120b": {
-   "calls": 41,
+   "calls": 42,
    "errors": 2,
    "last": "empty"
   },
   "llama-3.3-70b": {
-   "calls": 12,
+   "calls": 13,
    "errors": 0
   }
  },
@@ -1655,11 +1695,23 @@
    "none": 0,
    "panel_failures": 0,
    "failures": []
+  },
+  {
+   "at": "2026-12-09T18:55:34.535Z",
+   "examined": 3,
+   "proposed": 1,
+   "accepted": 0,
+   "uncertain": 0,
+   "rejected": 1,
+   "pending": 0,
+   "none": 2,
+   "panel_failures": 0,
+   "failures": []
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-12-08T16:39:34.537Z"
+ "at": "2026-12-09T18:55:34.535Z"
 }
