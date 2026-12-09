@@ -1,12 +1,12 @@
 {
- "at": "2026-12-08T23:44:50.068Z",
+ "at": "2026-12-09T11:57:16.363Z",
  "readings": {
   "impact.ready_share": 0.5,
   "impact.held_back": 3,
   "impact.problems_covered": 0.952,
   "impact.problems_seeking": 777,
   "impact.catalogue_size": 81,
-  "reach.views_30d": 26768
+  "reach.views_30d": 27470
  },
  "assessments": [
   {
@@ -47,9 +47,9 @@
   {
    "id": "reach.views_30d",
    "status": "rising",
-   "gap": 2677,
-   "value": 26768,
-   "change": 0.2846
+   "gap": 2748,
+   "value": 27470,
+   "change": 0.3005
   }
  ],
  "series": {
@@ -101,6 +101,10 @@
    {
     "at": 1796728349121,
     "v": 0.5
+   },
+   {
+    "at": 1796817436360,
+    "v": 0.5
    }
   ],
   "impact.held_back": [
@@ -150,6 +154,10 @@
    },
    {
     "at": 1796728349121,
+    "v": 3
+   },
+   {
+    "at": 1796817436360,
     "v": 3
    }
   ],
@@ -201,6 +209,10 @@
    {
     "at": 1796728349121,
     "v": 0.952
+   },
+   {
+    "at": 1796817436360,
+    "v": 0.952
    }
   ],
   "impact.catalogue_size": [
@@ -250,6 +262,10 @@
    },
    {
     "at": 1796728349121,
+    "v": 81
+   },
+   {
+    "at": 1796817436360,
     "v": 81
    }
   ],
@@ -301,6 +317,10 @@
    {
     "at": 1796728349121,
     "v": 26768
+   },
+   {
+    "at": 1796817436360,
+    "v": 27470
    }
   ],
   "impact.problems_seeking": [
@@ -350,6 +370,10 @@
    },
    {
     "at": 1796728349121,
+    "v": 777
+   },
+   {
+    "at": 1796817436360,
     "v": 777
    }
   ]
@@ -630,7 +654,10 @@
    "predicted": 0.568,
    "due": 1796786917459,
    "prediction": "impact.ready_share >= 0.568 within 168 h",
-   "at": 1796182126550
+   "at": 1796182126550,
+   "outcome": "missed",
+   "settled_at": 1796817436360,
+   "reading": 0.5
   },
   {
    "key": "ready:sustainable-agriculture-practices",
@@ -641,7 +668,10 @@
    "predicted": 0.568,
    "due": 1796786917459,
    "prediction": "impact.ready_share >= 0.568 within 168 h",
-   "at": 1796182126550
+   "at": 1796182126550,
+   "outcome": "missed",
+   "settled_at": 1796817436360,
+   "reading": 0.5
   },
   {
    "key": "ready:f-gas-emission-reduction",
@@ -652,7 +682,10 @@
    "predicted": 0.568,
    "due": 1796786917459,
    "prediction": "impact.ready_share >= 0.568 within 168 h",
-   "at": 1796182126550
+   "at": 1796182126550,
+   "outcome": "missed",
+   "settled_at": 1796817436360,
+   "reading": 0.5
   },
   {
    "key": "ready:renewable-energy-subsidies",
@@ -663,7 +696,10 @@
    "predicted": 0.568,
    "due": 1796786917459,
    "prediction": "impact.ready_share >= 0.568 within 168 h",
-   "at": 1796182126550
+   "at": 1796182126550,
+   "outcome": "missed",
+   "settled_at": 1796817436360,
+   "reading": 0.5
   },
   {
    "key": "ready:emergency-shelter-provision",
@@ -674,7 +710,10 @@
    "predicted": 0.568,
    "due": 1796786917459,
    "prediction": "impact.ready_share >= 0.568 within 168 h",
-   "at": 1796182126550
+   "at": 1796182126550,
+   "outcome": "missed",
+   "settled_at": 1796817436360,
+   "reading": 0.5
   },
   {
    "key": "ready:lifestyle-intervention-program-for-diabetes",
@@ -685,7 +724,10 @@
    "predicted": 0.568,
    "due": 1796786917459,
    "prediction": "impact.ready_share >= 0.568 within 168 h",
-   "at": 1796182126550
+   "at": 1796182126550,
+   "outcome": "missed",
+   "settled_at": 1796817436360,
+   "reading": 0.5
   },
   {
    "key": "ready:migrant-rescue-operations",

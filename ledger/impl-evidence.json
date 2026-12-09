@@ -1,6 +1,6 @@
 {
  "schema": "ps-impl-evidence/1",
- "at": "2026-12-08T23:44:44.895Z",
+ "at": "2026-12-09T11:57:13.390Z",
  "note": "Real papers with a DOI that resolved at Crossref and an abstract that names the intervention. A lead to read, never a finding.",
  "items": {
   "emissions-market": {
@@ -202,7 +202,7 @@
    ]
   },
   "teacher-training-programs": {
-   "at": "2026-12-02T03:26:44.999Z",
+   "at": "2026-12-09T11:55:28.913Z",
    "query": "Implement Teacher Training Programs Increase Trained",
    "hits": [
     {
@@ -229,22 +229,22 @@
    ]
   },
   "sustainable-agriculture-practices": {
-   "at": "2026-12-02T03:27:00.851Z",
+   "at": "2026-12-09T11:55:44.331Z",
    "query": "Implement sustainable agriculture practices reduce nitrous",
    "hits": [
-    {
-     "title": "The Minderoo-Monaco Commission on Plastics and Human Health",
-     "year": 2023,
-     "doi": "10.5334/aogh.4056",
-     "url": "https://doi.org/10.5334/aogh.4056",
-     "abstract": "BackgroundPlastics have conveyed great benefits to humanity and made possible some of the most significant advances of modern civilization in fields as diverse as medicine, electronics, aerospace, construction, food packaging, and sports. It is now clear, however, that plastics are also responsible for significant harms to human health, the economy, and the earth's environment. These harms occur at every stage of the plastic life cycle, from extraction of the coal, oil, and gas that are its main feedstocks through to ultimate disposal into the environment. The extent of these harms not been systematically assessed, their magnitude not fully quantified, and their economic costs not comprehens"
-    },
     {
      "title": "Agricultural diversification promotes multiple ecosystem services without compromising yield",
      "year": 2020,
      "doi": "10.1126/sciadv.aba1715",
      "url": "https://doi.org/10.1126/sciadv.aba1715",
      "abstract": "Enhancing biodiversity in cropping systems is suggested to promote ecosystem services, thereby reducing dependency on agronomic inputs while maintaining high crop yields. We assess the impact of several diversification practices in cropping systems on above- and belowground biodiversity and ecosystem services by reviewing 98 meta-analyses and performing a second-order meta-analysis based on 5160 original studies comprising 41,946 comparisons between diversified and simplified practices. Overall, diversification enhances biodiversity, pollination, pest control, nutrient cycling, soil fertility, and water regulation without compromising crop yields. Practices targeting aboveground biodiversity"
+    },
+    {
+     "title": "The Minderoo-Monaco Commission on Plastics and Human Health",
+     "year": 2023,
+     "doi": "10.5334/aogh.4056",
+     "url": "https://doi.org/10.5334/aogh.4056",
+     "abstract": "BackgroundPlastics have conveyed great benefits to humanity and made possible some of the most significant advances of modern civilization in fields as diverse as medicine, electronics, aerospace, construction, food packaging, and sports. It is now clear, however, that plastics are also responsible for significant harms to human health, the economy, and the earth's environment. These harms occur at every stage of the plastic life cycle, from extraction of the coal, oil, and gas that are its main feedstocks through to ultimate disposal into the environment. The extent of these harms not been systematically assessed, their magnitude not fully quantified, and their economic costs not comprehens"
     },
     {
      "title": "Life cycle environmental emissions and health damages from the Canadian healthcare system: An economic-environmental-epidemiological analysis",
@@ -256,7 +256,7 @@
    ]
   },
   "f-gas-emission-reduction": {
-   "at": "2026-12-02T03:27:22.966Z",
+   "at": "2026-12-09T11:56:05.704Z",
    "query": "Reduce F-gas emissions from industrial processes",
    "hits": [
     {
@@ -283,7 +283,7 @@
    ]
   },
   "renewable-energy-subsidies": {
-   "at": "2026-12-02T03:27:38.327Z",
+   "at": "2026-12-09T11:56:36.646Z",
    "query": "Implement renewable energy subsidies reduce greenhouse",
    "hits": [
     {
@@ -310,7 +310,7 @@
    ]
   },
   "emergency-shelter-provision": {
-   "at": "2026-12-02T03:28:00.161Z",
+   "at": "2026-12-09T11:56:45.893Z",
    "query": "Provide emergency shelter internally displaced persons",
    "hits": [
     {
@@ -321,23 +321,23 @@
      "abstract": "There has been an unprecedented upsurge in the number of refugees worldwide, the majority being located in low-income countries with limited resources in mental health care. This paper considers contemporary issues in the refugee mental health field, including developments in research, conceptual models, social and psychological interventions, and policy. Prevalence data yielded by cross-sectional epidemiological studies do not allow a clear distinction to be made between situational forms of distress and frank mental disorder, a shortcoming that may be addressed by longitudinal studies. An evolving ecological model of research focuses on the dynamic inter-relationship of past traumatic expe"
     },
     {
-     "title": "The impact of conflict on infectious disease: a systematic literature review",
-     "year": 2024,
-     "doi": "10.1186/s13031-023-00568-z",
-     "url": "https://doi.org/10.1186/s13031-023-00568-z",
-     "abstract": "BackgroundConflict situations, armed or not, have been associated with emergence and transmission of infectious diseases. This review aims to identify the pathways through which infectious diseases emerge within conflict situations and to outline appropriate infectious disease preparedness and response strategies.MethodsA systematic review was performed representing published evidence from January 2000 to October 2023. Ovid Medline and Embase were utilised to obtain literature on infectious diseases in any conflict settings. The systematic review adhered to PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-analysis). No geographical restrictions were imposed.FindingsOur revie"
-    },
-    {
      "title": "Psychological therapies for the treatment of mental disorders in low- and middle-income countries affected by humanitarian crises",
      "year": 2018,
      "doi": "10.1002/14651858.cd011849.pub2",
      "url": "https://doi.org/10.1002/14651858.cd011849.pub2",
      "abstract": "BackgroundPeople living in humanitarian settings in low- and middle-income countries (LMICs) are exposed to a constellation of stressors that make them vulnerable to developing mental disorders. Mental disorders with a higher prevalence in these settings include post-traumatic stress disorder (PTSD) and major depressive, anxiety, somatoform (e.g. medically unexplained physical symptoms (MUPS)), and related disorders. A range of psychological therapies are used to manage symptoms of mental disorders in this population.ObjectivesTo compare the effectiveness and acceptability of psychological therapies versus control conditions (wait list, treatment as usual, attention placebo, psychological pl"
+    },
+    {
+     "title": "The impact of conflict on infectious disease: a systematic literature review",
+     "year": 2024,
+     "doi": "10.1186/s13031-023-00568-z",
+     "url": "https://doi.org/10.1186/s13031-023-00568-z",
+     "abstract": "BackgroundConflict situations, armed or not, have been associated with emergence and transmission of infectious diseases. This review aims to identify the pathways through which infectious diseases emerge within conflict situations and to outline appropriate infectious disease preparedness and response strategies.MethodsA systematic review was performed representing published evidence from January 2000 to October 2023. Ovid Medline and Embase were utilised to obtain literature on infectious diseases in any conflict settings. The systematic review adhered to PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-analysis). No geographical restrictions were imposed.FindingsOur revie"
     }
    ]
   },
   "lifestyle-intervention-program-for-diabetes": {
-   "at": "2026-12-02T03:28:32.290Z",
+   "at": "2026-12-09T11:57:13.390Z",
    "query": "Implement lifestyle intervention program reduce diabetes",
    "hits": [
     {
@@ -694,5 +694,30 @@
    ]
   }
  },
- "log": []
+ "log": [
+  {
+   "id": "teacher-training-programs",
+   "event": "kept 3 of 8"
+  },
+  {
+   "id": "sustainable-agriculture-practices",
+   "event": "kept 3 of 8"
+  },
+  {
+   "id": "f-gas-emission-reduction",
+   "event": "kept 3 of 8"
+  },
+  {
+   "id": "renewable-energy-subsidies",
+   "event": "kept 3 of 8"
+  },
+  {
+   "id": "emergency-shelter-provision",
+   "event": "kept 3 of 8"
+  },
+  {
+   "id": "lifestyle-intervention-program-for-diabetes",
+   "event": "kept 3 of 8"
+  }
+ ]
 }
