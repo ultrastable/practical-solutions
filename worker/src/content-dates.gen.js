@@ -45,6 +45,7 @@ export const DATES = {
  "solution:latrine-subsidy": "2026-11-21T11:07:20+00:00",
  "solution:leak-detection-and-repair-for-methane-emissions": "2026-12-01T23:14:56.570Z",
  "solution:lifestyle-intervention-program-for-diabetes": "2026-12-01T23:04:57.917Z",
+ "solution:livestock-feed-optimization": "2026-12-09T21:07:50.231Z",
  "solution:manure-management-practices": "2026-12-02T04:04:25.251Z",
  "solution:mentorship-for-female-teachers": "2026-12-02T03:32:38.610Z",
  "solution:mentorship-initiatives-for-female-teachers": "2026-12-01T22:53:40.794Z",
