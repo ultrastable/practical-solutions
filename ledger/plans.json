@@ -131,11 +131,6 @@
    "at": "2026-12-06T18:17:14.283Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 369 - posts follow the hierarchy, sound human, end on a question, carry the disclosure and fit each channel | error: |-"
   },
-  "tuberculosis-intervention": {
-   "n": 1,
-   "at": "2026-12-08T23:47:39.517Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
-  },
   "wb-en-ghg-ch4-pi-mt-ce-ar5": {
    "n": 1,
    "at": "2026-12-08T23:48:03.860Z",
@@ -147,18 +142,23 @@
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
   },
   "kmc": {
-   "n": 1,
-   "at": "2026-12-09T05:51:39.726Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow' | not ok 358 - every user story passes against the rendered site | error: |-"
+   "n": 2,
+   "at": "2026-12-09T11:58:35.987Z",
+   "why": "backfill refused: each step needs a time window, an action and a named owner"
   },
   "pph-bundle": {
    "n": 1,
-   "at": "2026-12-09T05:52:56.581Z",
+   "at": "2026-12-09T12:01:30.459Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow'"
+  },
+  "tuberculosis-intervention": {
+   "n": 1,
+   "at": "2026-12-09T12:02:10.724Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow'"
   },
   "wb-en-ghg-ch4-zg-ar5": {
    "n": 1,
-   "at": "2026-12-09T05:53:22.553Z",
+   "at": "2026-12-09T12:02:38.715Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow'"
   }
  },
@@ -481,5 +481,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-09T05:53:22.557Z"
+ "at": "2026-12-09T12:02:38.718Z"
 }
