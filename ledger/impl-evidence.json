@@ -1,6 +1,6 @@
 {
  "schema": "ps-impl-evidence/1",
- "at": "2026-12-10T03:34:28.196Z",
+ "at": "2026-12-10T18:51:22.507Z",
  "note": "Real papers with a DOI that resolved at Crossref and an abstract that names the intervention. A lead to read, never a finding.",
  "items": {
   "emissions-market": {
@@ -694,30 +694,5 @@
    ]
   }
  },
- "log": [
-  {
-   "id": "emissions-market",
-   "event": "kept 2 of 8"
-  },
-  {
-   "id": "tb-community-screening",
-   "event": "kept 3 of 8"
-  },
-  {
-   "id": "smartphones-for-women",
-   "event": "kept 2 of 8"
-  },
-  {
-   "id": "clean-cooking",
-   "event": "kept 1 of 8"
-  },
-  {
-   "id": "tuberculosis-intervention",
-   "event": "kept 1 of 8"
-  },
-  {
-   "id": "immunisation",
-   "event": "kept 3 of 8"
-  }
- ]
+ "log": []
 }
