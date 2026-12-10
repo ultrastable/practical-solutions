@@ -1,20 +1,20 @@
 {
- "at": "2026-12-09T11:57:16.363Z",
+ "at": "2026-12-10T03:34:39.208Z",
  "readings": {
   "impact.ready_share": 0.5,
   "impact.held_back": 3,
   "impact.problems_covered": 0.952,
   "impact.problems_seeking": 777,
   "impact.catalogue_size": 81,
-  "reach.views_30d": 27470
+  "reach.views_30d": 28204
  },
  "assessments": [
   {
    "id": "impact.ready_share",
-   "status": "falling",
+   "status": "plateau",
    "gap": 0.127,
    "value": 0.5,
-   "change": -0.0718
+   "change": 0
   },
   {
    "id": "impact.held_back",
@@ -32,24 +32,24 @@
   },
   {
    "id": "impact.problems_seeking",
-   "status": "rising",
+   "status": "plateau",
    "gap": 39,
    "value": 777,
-   "change": 0.0217
+   "change": 0
   },
   {
    "id": "impact.catalogue_size",
-   "status": "rising",
+   "status": "plateau",
    "gap": 9,
    "value": 81,
-   "change": 0.1778
+   "change": 0
   },
   {
    "id": "reach.views_30d",
    "status": "rising",
-   "gap": 2748,
-   "value": 27470,
-   "change": 0.3005
+   "gap": 2821,
+   "value": 28204,
+   "change": 0.2682
   }
  ],
  "series": {
@@ -320,7 +320,7 @@
    },
    {
     "at": 1796817436360,
-    "v": 27470
+    "v": 28204
    }
   ],
   "impact.problems_seeking": [
@@ -738,7 +738,10 @@
    "predicted": 0.517,
    "due": 1796871697281,
    "prediction": "impact.ready_share >= 0.517 within 168 h",
-   "at": 1796266906117
+   "at": 1796266906117,
+   "outcome": "missed",
+   "settled_at": 1796873672842,
+   "reading": 0.5
   },
   {
    "key": "ready:renewable-energy-integration",
@@ -749,7 +752,10 @@
    "predicted": 0.517,
    "due": 1796871697281,
    "prediction": "impact.ready_share >= 0.517 within 168 h",
-   "at": 1796266906117
+   "at": 1796266906117,
+   "outcome": "missed",
+   "settled_at": 1796873672842,
+   "reading": 0.5
   },
   {
    "key": "ready:electric-vehicle-incentives",
@@ -760,7 +766,10 @@
    "predicted": 0.517,
    "due": 1796871697281,
    "prediction": "impact.ready_share >= 0.517 within 168 h",
-   "at": 1796266906117
+   "at": 1796266906117,
+   "outcome": "missed",
+   "settled_at": 1796873672842,
+   "reading": 0.5
   },
   {
    "key": "ready:mentorship-for-female-teachers",
@@ -771,7 +780,10 @@
    "predicted": 0.517,
    "due": 1796871697281,
    "prediction": "impact.ready_share >= 0.517 within 168 h",
-   "at": 1796266906117
+   "at": 1796266906117,
+   "outcome": "missed",
+   "settled_at": 1796873672842,
+   "reading": 0.5
   },
   {
    "key": "ready:renewable-energy-subsidies-wb-en-ghg-all-mt-ce-a",
@@ -782,7 +794,10 @@
    "predicted": 0.517,
    "due": 1796871697281,
    "prediction": "impact.ready_share >= 0.517 within 168 h",
-   "at": 1796266906117
+   "at": 1796266906117,
+   "outcome": "missed",
+   "settled_at": 1796873672842,
+   "reading": 0.5
   },
   {
    "key": "ready:inclusive-school-infrastructure",
@@ -793,7 +808,10 @@
    "predicted": 0.517,
    "due": 1796871697281,
    "prediction": "impact.ready_share >= 0.517 within 168 h",
-   "at": 1796266906117
+   "at": 1796266906117,
+   "outcome": "missed",
+   "settled_at": 1796873672842,
+   "reading": 0.5
   },
   {
    "key": "ready:renewable-energy-subsidies-wb-en-ghg-co2-mt-ce-a",
@@ -871,6 +889,72 @@
    "due": 1797002336092,
    "prediction": "impact.ready_share >= 0.517 within 168 h",
    "at": 1796397537505
+  },
+  {
+   "key": "held:emissions-market",
+   "lever": "held",
+   "metric": "impact.held_back",
+   "op": "<=",
+   "base": 3,
+   "predicted": 2,
+   "due": 1797478472842,
+   "prediction": "impact.held_back <= 2 within 168 h",
+   "at": 1796873679208
+  },
+  {
+   "key": "held:tb-community-screening",
+   "lever": "held",
+   "metric": "impact.held_back",
+   "op": "<=",
+   "base": 3,
+   "predicted": 2,
+   "due": 1797478472842,
+   "prediction": "impact.held_back <= 2 within 168 h",
+   "at": 1796873679208
+  },
+  {
+   "key": "held:smartphones-for-women",
+   "lever": "held",
+   "metric": "impact.held_back",
+   "op": "<=",
+   "base": 3,
+   "predicted": 2,
+   "due": 1797478472842,
+   "prediction": "impact.held_back <= 2 within 168 h",
+   "at": 1796873679208
+  },
+  {
+   "key": "seek:wb-sm-pop-opip-ea",
+   "lever": "solve-sought",
+   "metric": "impact.problems_seeking",
+   "op": "<=",
+   "base": 777,
+   "predicted": 767.25,
+   "due": 1797478472842,
+   "prediction": "impact.problems_seeking <= 767.25 within 168 h",
+   "at": 1796873679208
+  },
+  {
+   "key": "seek:wb-sm-pop-opip-eo",
+   "lever": "solve-sought",
+   "metric": "impact.problems_seeking",
+   "op": "<=",
+   "base": 777,
+   "predicted": 767.25,
+   "due": 1797478472842,
+   "prediction": "impact.problems_seeking <= 767.25 within 168 h",
+   "at": 1796873679208
+  },
+  {
+   "key": "seek:wb-sm-pop-idpc",
+   "lever": "solve-sought",
+   "metric": "impact.problems_seeking",
+   "op": "<=",
+   "base": 777,
+   "predicted": 767.25,
+   "due": 1797478472842,
+   "prediction": "impact.problems_seeking <= 767.25 within 168 h",
+   "at": 1796873679208
   }
  ]
 }

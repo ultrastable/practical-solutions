@@ -1,10 +1,10 @@
 {
  "schema": "ps-impl-evidence/1",
- "at": "2026-12-09T11:57:13.390Z",
+ "at": "2026-12-10T03:34:28.196Z",
  "note": "Real papers with a DOI that resolved at Crossref and an abstract that names the intervention. A lead to read, never a finding.",
  "items": {
   "emissions-market": {
-   "at": "2026-12-03T03:01:27.229Z",
+   "at": "2026-12-10T03:33:12.652Z",
    "query": "regulated pollution market continuous monitoring",
    "hits": [
     {
@@ -24,7 +24,7 @@
    ]
   },
   "tb-community-screening": {
-   "at": "2026-12-03T03:01:28.246Z",
+   "at": "2026-12-10T03:33:37.761Z",
    "query": "Test adult high-burden community once symptoms",
    "hits": [
     {
@@ -51,7 +51,7 @@
    ]
   },
   "smartphones-for-women": {
-   "at": "2026-12-03T03:01:28.728Z",
+   "at": "2026-12-10T03:33:43.260Z",
    "query": "Give women smartphone",
    "hits": [
     {
@@ -71,7 +71,7 @@
    ]
   },
   "clean-cooking": {
-   "at": "2026-12-03T03:01:29.156Z",
+   "at": "2026-12-10T03:33:43.658Z",
    "query": "Clean-fuel stoves",
    "hits": [
     {
@@ -97,7 +97,7 @@
    ]
   },
   "immunisation": {
-   "at": "2026-12-03T03:01:31.191Z",
+   "at": "2026-12-10T03:34:28.196Z",
    "query": "Reliable immunisation camps small incentive",
    "hits": [
     {
@@ -162,7 +162,7 @@
    "hits": []
   },
   "tuberculosis-intervention": {
-   "at": "2026-12-03T03:01:30.382Z",
+   "at": "2026-12-10T03:34:09.371Z",
    "query": "Improve TB Outcomes",
    "hits": [
     {
@@ -696,27 +696,27 @@
  },
  "log": [
   {
-   "id": "teacher-training-programs",
+   "id": "emissions-market",
+   "event": "kept 2 of 8"
+  },
+  {
+   "id": "tb-community-screening",
    "event": "kept 3 of 8"
   },
   {
-   "id": "sustainable-agriculture-practices",
-   "event": "kept 3 of 8"
+   "id": "smartphones-for-women",
+   "event": "kept 2 of 8"
   },
   {
-   "id": "f-gas-emission-reduction",
-   "event": "kept 3 of 8"
+   "id": "clean-cooking",
+   "event": "kept 1 of 8"
   },
   {
-   "id": "renewable-energy-subsidies",
-   "event": "kept 3 of 8"
+   "id": "tuberculosis-intervention",
+   "event": "kept 1 of 8"
   },
   {
-   "id": "emergency-shelter-provision",
-   "event": "kept 3 of 8"
-  },
-  {
-   "id": "lifestyle-intervention-program-for-diabetes",
+   "id": "immunisation",
    "event": "kept 3 of 8"
   }
  ]
