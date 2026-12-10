@@ -141,25 +141,25 @@
    "at": "2026-12-08T23:48:29.163Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
   },
-  "kmc": {
-   "n": 3,
-   "at": "2026-12-09T21:03:22.463Z",
-   "why": "backfill refused: padding phrase \"capacity-building\" carries no action"
-  },
-  "pph-bundle": {
-   "n": 1,
-   "at": "2026-12-09T21:07:12.525Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
-  },
   "tuberculosis-intervention": {
    "n": 1,
    "at": "2026-12-09T21:07:50.195Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
   },
+  "kmc": {
+   "n": 1,
+   "at": "2026-12-10T03:37:43.195Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow' | not ok 358 - every user story passes against the rendered site | error: |-"
+  },
+  "pph-bundle": {
+   "n": 1,
+   "at": "2026-12-10T03:38:15.785Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow'"
+  },
   "wb-en-ghg-ch4-zg-ar5": {
    "n": 1,
-   "at": "2026-12-09T21:08:53.722Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
+   "at": "2026-12-10T03:38:47.865Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow'"
   }
  },
  "declined": {},
@@ -481,5 +481,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-09T21:08:53.724Z"
+ "at": "2026-12-10T03:38:47.868Z"
 }
