@@ -200,6 +200,18 @@
   "renewable-energy-integration": {
    "at": "2026-12-09T18:55:34.535Z",
    "outcome": "no change proposed: The entry is accurate and up-to-date according to the provided sources."
+  },
+  "renewable-energy-subsidies": {
+   "at": "2026-12-10T20:50:38.134Z",
+   "outcome": "no change proposed: The provided sources do not contain information that contradicts or updates the existing entry, so no corrections are proposed."
+  },
+  "renewable-energy-subsidies-wb-en-ghg-all-mt-ce-a": {
+   "at": "2026-12-10T20:50:38.134Z",
+   "outcome": "no change proposed: The entry's claim, limits, works_where, takes, and first_test fields are consistent with the information provided in the sources."
+  },
+  "renewable-energy-subsidies-wb-en-ghg-ch4-mt-ce-a": {
+   "at": "2026-12-10T20:50:38.134Z",
+   "outcome": "no change proposed: None of the provided sources contain information about renewable energy subsidies, methane emission reductions, limits set by IEA/UNEP, or related testing, so no field can be verified or corrected."
   }
  },
  "proposals": [
@@ -1221,7 +1233,7 @@
    "last": "Unexpected token 'O', \"OK\r\n\" is not valid JSON"
   },
   "mistral-small-3.1": {
-   "calls": 17,
+   "calls": 18,
    "errors": 0
   },
   "gemma-4": {
@@ -1255,12 +1267,12 @@
    "last": "worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
   },
   "gpt-oss-120b": {
-   "calls": 42,
+   "calls": 43,
    "errors": 2,
    "last": "empty"
   },
   "llama-3.3-70b": {
-   "calls": 13,
+   "calls": 14,
    "errors": 0
   }
  },
@@ -1707,11 +1719,23 @@
    "none": 2,
    "panel_failures": 0,
    "failures": []
+  },
+  {
+   "at": "2026-12-10T20:50:38.134Z",
+   "examined": 3,
+   "proposed": 0,
+   "accepted": 0,
+   "uncertain": 0,
+   "rejected": 0,
+   "pending": 0,
+   "none": 3,
+   "panel_failures": 0,
+   "failures": []
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-12-09T18:55:34.535Z"
+ "at": "2026-12-10T20:50:38.134Z"
 }
