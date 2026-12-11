@@ -141,11 +141,6 @@
    "at": "2026-12-11T03:34:23.955Z",
    "why": "no usable source for \"scholarships female teacher education enrollment\""
   },
-  "kmc": {
-   "n": 3,
-   "at": "2026-12-11T11:08:51.011Z",
-   "why": "backfill refused: each step needs a time window, an action and a named owner"
-  },
   "sdg-6-4-2": {
    "n": 1,
    "at": "2026-12-11T03:38:04.275Z",
@@ -196,19 +191,24 @@
    "at": "2026-12-11T03:41:41.231Z",
    "why": "no usable source for \"adult female literacy education outcomes\""
   },
-  "pph-bundle": {
-   "n": 1,
-   "at": "2026-12-11T11:12:16.310Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
-  },
   "tuberculosis-intervention": {
    "n": 1,
    "at": "2026-12-11T11:12:38.480Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
   },
+  "kmc": {
+   "n": 1,
+   "at": "2026-12-11T20:58:01.723Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 358 - every user story passes against the rendered site | error: |-"
+  },
+  "pph-bundle": {
+   "n": 1,
+   "at": "2026-12-11T20:58:20.900Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
+  },
   "wb-en-ghg-ch4-zg-ar5": {
    "n": 1,
-   "at": "2026-12-11T11:12:58.627Z",
+   "at": "2026-12-11T20:58:41.317Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
   }
  },
@@ -531,5 +531,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-11T11:12:58.629Z"
+ "at": "2026-12-11T20:58:41.321Z"
 }
