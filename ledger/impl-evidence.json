@@ -1,6 +1,6 @@
 {
  "schema": "ps-impl-evidence/1",
- "at": "2026-12-10T18:51:22.507Z",
+ "at": "2026-12-11T11:07:50.578Z",
  "note": "Real papers with a DOI that resolved at Crossref and an abstract that names the intervention. A lead to read, never a finding.",
  "items": {
   "emissions-market": {
@@ -84,7 +84,7 @@
    ]
   },
   "cash": {
-   "at": "2026-12-04T04:45:37.812Z",
+   "at": "2026-12-11T11:07:12.631Z",
    "query": "Give unconditional cash directly poor",
    "hits": [
     {
@@ -124,7 +124,7 @@
    ]
   },
   "rural-electrification": {
-   "at": "2026-12-04T04:45:41.623Z",
+   "at": "2026-12-11T11:07:23.777Z",
    "query": "Subsidise grid connections rural",
    "hits": [
     {
@@ -137,7 +137,7 @@
    ]
   },
   "graduation": {
-   "at": "2026-12-04T04:45:55.308Z",
+   "at": "2026-12-11T11:07:35.215Z",
    "query": "graduation approach bundle asset training savings",
    "hits": [
     {
@@ -157,7 +157,7 @@
    ]
   },
   "latrine-subsidy": {
-   "at": "2026-12-04T04:46:35.088Z",
+   "at": "2026-12-11T11:07:36.804Z",
    "query": "Subsidise hygienic latrines poorest alongside community",
    "hits": []
   },
@@ -175,7 +175,7 @@
    ]
   },
   "reducing-newborn-deaths": {
-   "at": "2026-12-04T04:46:36.219Z",
+   "at": "2026-12-11T11:07:50.164Z",
    "query": "Reduce Newborn Deaths",
    "hits": [
     {
@@ -364,7 +364,7 @@
    ]
   },
   "migrant-rescue-operations": {
-   "at": "2026-12-04T04:46:44.081Z",
+   "at": "2026-12-11T11:07:50.578Z",
    "query": "Conduct migrant rescue operations reduce deaths",
    "hits": [
     {
@@ -694,5 +694,30 @@
    ]
   }
  },
- "log": []
+ "log": [
+  {
+   "id": "cash",
+   "event": "kept 1 of 8"
+  },
+  {
+   "id": "rural-electrification",
+   "event": "kept 1 of 8"
+  },
+  {
+   "id": "graduation",
+   "event": "kept 2 of 8"
+  },
+  {
+   "id": "latrine-subsidy",
+   "event": "kept 0 of 0"
+  },
+  {
+   "id": "reducing-newborn-deaths",
+   "event": "kept 3 of 8"
+  },
+  {
+   "id": "migrant-rescue-operations",
+   "event": "kept 3 of 8"
+  }
+ ]
 }

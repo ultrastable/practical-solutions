@@ -1,12 +1,12 @@
 {
- "at": "2026-12-10T18:51:36.757Z",
+ "at": "2026-12-11T11:07:57.731Z",
  "readings": {
   "impact.ready_share": 0.5,
   "impact.held_back": 3,
   "impact.problems_covered": 0.952,
   "impact.problems_seeking": 777,
   "impact.catalogue_size": 81,
-  "reach.views_30d": 28957
+  "reach.views_30d": 29879
  },
  "assessments": [
   {
@@ -47,9 +47,9 @@
   {
    "id": "reach.views_30d",
    "status": "rising",
-   "gap": 2896,
-   "value": 28957,
-   "change": 0.2848
+   "gap": 2988,
+   "value": 29879,
+   "change": 0.2404
   }
  ],
  "series": {
@@ -340,7 +340,7 @@
    },
    {
     "at": 1796928688924,
-    "v": 28957
+    "v": 29879
    }
   ],
   "impact.problems_seeking": [
@@ -846,7 +846,10 @@
    "predicted": 0.517,
    "due": 1796964408395,
    "prediction": "impact.ready_share >= 0.517 within 168 h",
-   "at": 1796359616947
+   "at": 1796359616947,
+   "outcome": "missed",
+   "settled_at": 1796987275388,
+   "reading": 0.5
   },
   {
    "key": "ready:faostat-sustainable-agriculture-practices",
@@ -857,7 +860,10 @@
    "predicted": 0.517,
    "due": 1796964408395,
    "prediction": "impact.ready_share >= 0.517 within 168 h",
-   "at": 1796359616947
+   "at": 1796359616947,
+   "outcome": "missed",
+   "settled_at": 1796987275388,
+   "reading": 0.5
   },
   {
    "key": "ready:country-led-development-planning",
@@ -868,7 +874,10 @@
    "predicted": 0.517,
    "due": 1796964408395,
    "prediction": "impact.ready_share >= 0.517 within 168 h",
-   "at": 1796359616947
+   "at": 1796359616947,
+   "outcome": "missed",
+   "settled_at": 1796987275388,
+   "reading": 0.5
   },
   {
    "key": "ready:regenerative-agriculture-practices",
@@ -879,7 +888,10 @@
    "predicted": 0.517,
    "due": 1796964408395,
    "prediction": "impact.ready_share >= 0.517 within 168 h",
-   "at": 1796359616947
+   "at": 1796359616947,
+   "outcome": "missed",
+   "settled_at": 1796987275388,
+   "reading": 0.5
   },
   {
    "key": "ready:ilo-vocational-training-for-un-women",
@@ -890,7 +902,10 @@
    "predicted": 0.517,
    "due": 1796964408395,
    "prediction": "impact.ready_share >= 0.517 within 168 h",
-   "at": 1796359616947
+   "at": 1796359616947,
+   "outcome": "missed",
+   "settled_at": 1796987275388,
+   "reading": 0.5
   },
   {
    "key": "ready:manure-management-practices",
@@ -901,7 +916,10 @@
    "predicted": 0.517,
    "due": 1796964408395,
    "prediction": "impact.ready_share >= 0.517 within 168 h",
-   "at": 1796359616947
+   "at": 1796359616947,
+   "outcome": "missed",
+   "settled_at": 1796987275388,
+   "reading": 0.5
   },
   {
    "key": "ready:job-training-programs",
@@ -1045,6 +1063,28 @@
    "due": 1797533488924,
    "prediction": "impact.ready_share >= 0.517 within 168 h",
    "at": 1796928696757
+  },
+  {
+   "key": "ready:tuberculosis-intervention",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.517,
+   "due": 1797592075388,
+   "prediction": "impact.ready_share >= 0.517 within 168 h",
+   "at": 1796987277731
+  },
+  {
+   "key": "ready:reducing-newborn-deaths",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.517,
+   "due": 1797592075388,
+   "prediction": "impact.ready_share >= 0.517 within 168 h",
+   "at": 1796987277731
   }
  ]
 }
