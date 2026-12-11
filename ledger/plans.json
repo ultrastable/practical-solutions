@@ -142,14 +142,9 @@
    "why": "no usable source for \"scholarships female teacher education enrollment\""
   },
   "kmc": {
-   "n": 2,
-   "at": "2026-12-11T03:32:08.579Z",
+   "n": 3,
+   "at": "2026-12-11T11:08:51.011Z",
    "why": "backfill refused: each step needs a time window, an action and a named owner"
-  },
-  "wb-en-ghg-ch4-zg-ar5": {
-   "n": 2,
-   "at": "2026-12-11T03:33:36.908Z",
-   "why": "no usable source for \"leak detection reduces methane leaks\""
   },
   "sdg-6-4-2": {
    "n": 1,
@@ -203,13 +198,18 @@
   },
   "pph-bundle": {
    "n": 1,
-   "at": "2026-12-11T03:43:25.979Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow'"
+   "at": "2026-12-11T11:12:16.310Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
   },
   "tuberculosis-intervention": {
    "n": 1,
-   "at": "2026-12-11T03:43:52.166Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow'"
+   "at": "2026-12-11T11:12:38.480Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
+  },
+  "wb-en-ghg-ch4-zg-ar5": {
+   "n": 1,
+   "at": "2026-12-11T11:12:58.627Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
   }
  },
  "declined": {},
@@ -531,5 +531,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-11T03:43:52.169Z"
+ "at": "2026-12-11T11:12:58.629Z"
 }
