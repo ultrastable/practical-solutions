@@ -212,6 +212,18 @@
   "renewable-energy-subsidies-wb-en-ghg-ch4-mt-ce-a": {
    "at": "2026-12-10T20:50:38.134Z",
    "outcome": "no change proposed: None of the provided sources contain information about renewable energy subsidies, methane emission reductions, limits set by IEA/UNEP, or related testing, so no field can be verified or corrected."
+  },
+  "renewable-energy-subsidies-wb-en-ghg-co2-mt-ce-a": {
+   "at": "2026-12-11T21:55:54.821Z",
+   "outcome": "no change proposed: None of the sources provide relevant information to correct or update the entry."
+  },
+  "renewable-energy-subsidies-wb-en-ghg-co2-zg-ar5": {
+   "at": "2026-12-11T21:55:54.821Z",
+   "outcome": "rejected"
+  },
+  "supplementary-nutrition-programs": {
+   "at": "2026-12-11T21:55:54.821Z",
+   "outcome": "rejected"
   }
  },
  "proposals": [
@@ -1195,6 +1207,63 @@
    "status": "rejected",
    "reason": "evidence check failed: the old text is not found exactly once in the source file",
    "at": "2026-12-09T18:55:34.535Z"
+  },
+  {
+   "id": "2168452901aa",
+   "entry": "renewable-energy-subsidies-wb-en-ghg-co2-zg-ar5",
+   "field": "claim",
+   "old": "Renewable energy subsidies can reduce CO2 emissions by 10% by 2030, as stated in the International Renewable Energy Agency (IRENA) report.",
+   "new": "A well-designed declining-subsidy scheme for photovoltaic waste recycling can reduce global greenhouse gas emissions by up to 3.32 billion tonnes CO₂‑equivalent by 2060, according to recent analysis.",
+   "source": {
+    "url": "https://europepmc.org/article/MED/42587151",
+    "title": "Towards an equitable future of global photovoltaic waste recycling."
+   },
+   "quote": "reducing greenhouse gas emissions by up to 3.32 billion tonnes of CO 2 -equivalent",
+   "why": "The entry’s claim of a 10% CO₂ reduction by 2030 from renewable subsidies is not supported; source 3 shows subsidies for PV recycling can achieve a quantified emissions reduction.",
+   "proposer": {
+    "id": "gpt-oss-120b",
+    "vendor": "openai",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: the old text is not found exactly once in the source file",
+   "at": "2026-12-11T21:55:54.821Z"
+  },
+  {
+   "id": "af697caf9ed9",
+   "entry": "supplementary-nutrition-programs",
+   "field": "claim",
+   "old": "Supplementary Nutrition Programs can reduce undernourishment by 10% as shown in a study by the World Health Organization",
+   "new": "School-based supplementary nutrition programs have been shown to reduce wasting by up to 45% in Pakistan, according to a scoping review of interventions.",
+   "source": {
+    "url": "https://europepmc.org/article/MED/43058826",
+    "title": "School-based nutrition interventions in the Islamic Republic of Pakistan: A scoping review."
+   },
+   "quote": "Direct food-based interventions, including school feeding programs and fortified foods, demonstrated the greatest impact on child nutritional status, with reductions in wasting of up to 45% (p).",
+   "why": "The original claim of a 10% reduction by WHO is not supported by any source; source 4 provides evidence of a larger impact from similar programs.",
+   "proposer": {
+    "id": "gpt-oss-120b",
+    "vendor": "openai",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "the quote is not in the abstract",
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: the quote is not in the abstract; the old text is not found exactly once in the source file",
+   "at": "2026-12-11T21:55:54.821Z"
   }
  ],
  "health": {
@@ -1233,7 +1302,7 @@
    "last": "Unexpected token 'O', \"OK\r\n\" is not valid JSON"
   },
   "mistral-small-3.1": {
-   "calls": 18,
+   "calls": 19,
    "errors": 0
   },
   "gemma-4": {
@@ -1267,7 +1336,7 @@
    "last": "worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
   },
   "gpt-oss-120b": {
-   "calls": 43,
+   "calls": 45,
    "errors": 2,
    "last": "empty"
   },
@@ -1731,11 +1800,23 @@
    "none": 3,
    "panel_failures": 0,
    "failures": []
+  },
+  {
+   "at": "2026-12-11T21:55:54.821Z",
+   "examined": 3,
+   "proposed": 2,
+   "accepted": 0,
+   "uncertain": 0,
+   "rejected": 2,
+   "pending": 0,
+   "none": 1,
+   "panel_failures": 0,
+   "failures": []
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-12-10T20:50:38.134Z"
+ "at": "2026-12-11T21:55:54.821Z"
 }
