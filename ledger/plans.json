@@ -198,17 +198,17 @@
   },
   "kmc": {
    "n": 1,
-   "at": "2026-12-11T20:58:01.723Z",
+   "at": "2026-12-12T06:13:10.332Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 358 - every user story passes against the rendered site | error: |-"
   },
   "pph-bundle": {
    "n": 1,
-   "at": "2026-12-11T20:58:20.900Z",
+   "at": "2026-12-12T06:13:33.057Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
   },
   "wb-en-ghg-ch4-zg-ar5": {
    "n": 1,
-   "at": "2026-12-11T20:58:41.317Z",
+   "at": "2026-12-12T06:14:07.071Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
   }
  },
@@ -531,5 +531,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-11T20:58:41.321Z"
+ "at": "2026-12-12T06:14:07.072Z"
 }
