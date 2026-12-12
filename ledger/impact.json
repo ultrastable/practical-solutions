@@ -1,12 +1,12 @@
 {
- "at": "2026-12-11T11:07:57.731Z",
+ "at": "2026-12-12T06:10:07.405Z",
  "readings": {
   "impact.ready_share": 0.5,
   "impact.held_back": 3,
   "impact.problems_covered": 0.952,
   "impact.problems_seeking": 777,
   "impact.catalogue_size": 81,
-  "reach.views_30d": 29879
+  "reach.views_30d": 30734
  },
  "assessments": [
   {
@@ -47,9 +47,9 @@
   {
    "id": "reach.views_30d",
    "status": "rising",
-   "gap": 2988,
-   "value": 29879,
-   "change": 0.2404
+   "gap": 3074,
+   "value": 30734,
+   "change": 0.259
   }
  ],
  "series": {
@@ -109,6 +109,10 @@
    {
     "at": 1796928688924,
     "v": 0.5
+   },
+   {
+    "at": 1797055807401,
+    "v": 0.5
    }
   ],
   "impact.held_back": [
@@ -166,6 +170,10 @@
    },
    {
     "at": 1796928688924,
+    "v": 3
+   },
+   {
+    "at": 1797055807401,
     "v": 3
    }
   ],
@@ -225,6 +233,10 @@
    {
     "at": 1796928688924,
     "v": 0.952
+   },
+   {
+    "at": 1797055807401,
+    "v": 0.952
    }
   ],
   "impact.catalogue_size": [
@@ -282,6 +294,10 @@
    },
    {
     "at": 1796928688924,
+    "v": 81
+   },
+   {
+    "at": 1797055807401,
     "v": 81
    }
   ],
@@ -341,6 +357,10 @@
    {
     "at": 1796928688924,
     "v": 29879
+   },
+   {
+    "at": 1797055807401,
+    "v": 30734
    }
   ],
   "impact.problems_seeking": [
@@ -398,6 +418,10 @@
    },
    {
     "at": 1796928688924,
+    "v": 777
+   },
+   {
+    "at": 1797055807401,
     "v": 777
    }
   ]
@@ -930,7 +954,10 @@
    "predicted": 0.517,
    "due": 1797002336092,
    "prediction": "impact.ready_share >= 0.517 within 168 h",
-   "at": 1796397537505
+   "at": 1796397537505,
+   "outcome": "missed",
+   "settled_at": 1797055807401,
+   "reading": 0.5
   },
   {
    "key": "held:emissions-market",
