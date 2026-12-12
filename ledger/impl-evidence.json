@@ -1,6 +1,6 @@
 {
  "schema": "ps-impl-evidence/1",
- "at": "2026-12-12T06:10:01.193Z",
+ "at": "2026-12-12T22:41:01.123Z",
  "note": "Real papers with a DOI that resolved at Crossref and an abstract that names the intervention. A lead to read, never a finding.",
  "items": {
   "emissions-market": {
@@ -391,7 +391,7 @@
    ]
   },
   "renewable-energy-integration": {
-   "at": "2026-12-04T15:17:59.843Z",
+   "at": "2026-12-12T22:40:34.829Z",
    "query": "Reduce carbon dioxide emissions from power",
    "hits": [
     {
@@ -465,7 +465,7 @@
    ]
   },
   "renewable-energy-subsidies-wb-en-ghg-all-mt-ce-a": {
-   "at": "2026-12-04T15:18:33.935Z",
+   "at": "2026-12-12T22:40:39.732Z",
    "query": "Implement Renewable Energy Subsidies Reduce Greenhouse",
    "hits": [
     {
@@ -546,7 +546,7 @@
    ]
   },
   "faostat-sustainable-agriculture-practices": {
-   "at": "2026-12-04T22:42:55.317Z",
+   "at": "2026-12-12T22:40:45.334Z",
    "query": "Implement sustainable agriculture practices reduce nitrous",
    "hits": [
     {
@@ -573,7 +573,7 @@
    ]
   },
   "country-led-development-planning": {
-   "at": "2026-12-04T22:42:56.919Z",
+   "at": "2026-12-12T22:40:51.555Z",
    "query": "Implement country-led development planning increase Net",
    "hits": [
     {
@@ -600,7 +600,7 @@
    ]
   },
   "regenerative-agriculture-practices": {
-   "at": "2026-12-04T22:42:57.935Z",
+   "at": "2026-12-12T22:40:52.572Z",
    "query": "Implement Regenerative Agriculture Practices Reduce Nitrous",
    "hits": [
     {
@@ -627,7 +627,7 @@
    ]
   },
   "ilo-vocational-training-for-un-women": {
-   "at": "2026-12-04T22:43:04.742Z",
+   "at": "2026-12-12T22:41:01.123Z",
    "query": "Implement Vocational Training Programs reduce vulnerable",
    "hits": [
     {
@@ -697,43 +697,27 @@
  "log": [
   {
    "id": "renewable-energy-integration",
-   "event": "search failed: HTTP 500"
-  },
-  {
-   "id": "electric-vehicle-incentives",
-   "event": "kept 3 of 8"
-  },
-  {
-   "id": "mentorship-for-female-teachers",
-   "event": "kept 3 of 8"
+   "event": "kept 2 of 8"
   },
   {
    "id": "renewable-energy-subsidies-wb-en-ghg-all-mt-ce-a",
-   "event": "search failed: HTTP 500"
-  },
-  {
-   "id": "inclusive-school-infrastructure",
-   "event": "kept 3 of 8"
-  },
-  {
-   "id": "renewable-energy-subsidies-wb-en-ghg-co2-mt-ce-a",
    "event": "kept 3 of 8"
   },
   {
    "id": "faostat-sustainable-agriculture-practices",
-   "event": "deferred: request budget"
+   "event": "kept 3 of 8"
   },
   {
    "id": "country-led-development-planning",
-   "event": "deferred: request budget"
+   "event": "kept 3 of 8"
   },
   {
    "id": "regenerative-agriculture-practices",
-   "event": "deferred: request budget"
+   "event": "kept 3 of 8"
   },
   {
    "id": "ilo-vocational-training-for-un-women",
-   "event": "deferred: request budget"
+   "event": "kept 2 of 8"
   },
   {
    "id": "manure-management-practices",
