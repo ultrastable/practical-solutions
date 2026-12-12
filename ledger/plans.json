@@ -131,16 +131,6 @@
    "at": "2026-12-11T03:34:49.756Z",
    "why": "no usable source for \"cash transfers improve health outcomes\""
   },
-  "wb-en-ghg-ch4-pi-mt-ce-ar5": {
-   "n": 1,
-   "at": "2026-12-08T23:48:03.860Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
-  },
-  "wb-se-pre-tcaq-fe-zs": {
-   "n": 2,
-   "at": "2026-12-11T03:34:23.955Z",
-   "why": "no usable source for \"scholarships female teacher education enrollment\""
-  },
   "sdg-6-4-2": {
    "n": 1,
    "at": "2026-12-11T03:38:04.275Z",
@@ -190,11 +180,6 @@
    "n": 1,
    "at": "2026-12-11T03:41:41.231Z",
    "why": "no usable source for \"adult female literacy education outcomes\""
-  },
-  "tuberculosis-intervention": {
-   "n": 1,
-   "at": "2026-12-11T11:12:38.480Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
   },
   "kmc": {
    "n": 1,
@@ -417,6 +402,18 @@
    "problem": "wb-sl-emp-vuln-zs",
    "at": "2026-12-02T04:04:03.469Z",
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "carbon-capture-and-storage-for-power-industry",
+   "problem": "wb-en-ghg-ch4-pi-mt-ce-ar5",
+   "at": "2026-12-12T11:11:07.665Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "mentorship-initiatives-for-female-teachers",
+   "problem": "wb-se-pre-tcaq-fe-zs",
+   "at": "2026-12-12T11:11:58.417Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
  "backfilled": [
@@ -529,7 +526,12 @@
    "id": "reducing-newborn-deaths",
    "at": "2026-12-01T22:42:41.882Z",
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "tuberculosis-intervention",
+   "at": "2026-12-12T11:09:53.852Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-12T06:14:07.072Z"
+ "at": "2026-12-12T11:11:58.417Z"
 }

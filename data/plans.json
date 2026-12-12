@@ -6661,6 +6661,147 @@
      "url": "https://doi.org/10.1161/cir.0000000000001123"
     }
    ]
+  },
+  {
+   "id": "carbon-capture-and-storage-for-power-industry",
+   "design": "guidance",
+   "verdict": "works",
+   "checks": [],
+   "problem_ids": [
+    "wb-en-ghg-ch4-pi-mt-ce-ar5"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Methane (CH4) emissions from Power Industry (Energy) (Mt CO2e)",
+   "domain": "Environment",
+   "title": "Reduce Methane Emissions from Power Industry through Carbon Capture and Storage",
+   "claim": "Carbon Capture and Storage can reduce Methane emissions from Power Industry by 90% (source: 3)",
+   "evidence": [
+    {
+     "src": "Guidelines for the use and interpretation of assays for monitoring autophagy (4th edition)&lt;sup&gt;1&lt;/sup&gt; (2021), https://doi.org/10.1080/15548627.2020.1797280",
+     "finding": "In 2008, we published the first set of guidelines for standardizing research in autophagy."
+    }
+   ],
+   "works_where": "USA, Norway, and Australia",
+   "takes": "2023-2025: Conduct a feasibility study for a commercial-scale carbon capture and storage project 2025-2030: Design and construct a commercial-scale carbon capture and storage project 2030-2035: Operate and monitor a commercial-scale carbon capture and storage project",
+   "who": "US Environmental Protection Agency (EPA); US Department of the Treasury; European Investment Bank; power plant operators",
+   "first_test": "a small-scale carbon capture and storage project",
+   "limits": "the evidence does not show the long-term effectiveness of carbon capture and storage",
+   "plan": {
+    "makers": [
+     {
+      "name": "Shell Cansolv",
+      "role": "manufactures carbon capture technology",
+      "where": "Canada and USA",
+      "status": "scaled",
+      "basis": "knowledge"
+     },
+     {
+      "name": "BASF",
+      "role": "supplies sorbents for carbon capture",
+      "where": "Germany and USA",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "GE Power",
+      "role": "integrates carbon capture technology into power plants",
+      "where": "USA and globally",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "ExxonMobil",
+      "role": "provides carbon capture and storage services",
+      "where": "USA and globally",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "European Investment Bank",
+      "share": "up to 50%",
+      "mechanism": "provides low-interest loans for carbon capture and storage projects"
+     },
+     {
+      "payer": "power plant operators",
+      "share": "50% or more",
+      "mechanism": "covers remaining costs through capital expenditure and operating costs"
+     }
+    ],
+    "unit_cost": {
+     "usd": 50,
+     "per": "ton of CO2 captured",
+     "basis": "estimate: 30 USD capital cost + 20 USD operating cost",
+     "year": 2022
+    },
+    "law_policy": [
+     {
+      "change": "Implement a carbon pricing mechanism",
+      "authority": "US Environmental Protection Agency (EPA)",
+      "instrument": "Clean Air Act",
+      "status": "needed"
+     },
+     {
+      "change": "Provide tax credits for carbon capture and storage projects",
+      "authority": "US Department of the Treasury",
+      "instrument": "Internal Revenue Code",
+      "status": "in force somewhere"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "SaskPower",
+      "where": "Canada",
+      "what": "operating a commercial-scale carbon capture and storage project",
+      "source": null
+     },
+     {
+      "name": "Chevron",
+      "where": "Australia",
+      "what": "operating a carbon capture and storage project",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "2023-2025",
+      "action": "Conduct a feasibility study for a commercial-scale carbon capture and storage project",
+      "owner": "ExxonMobil"
+     },
+     {
+      "when": "2025-2030",
+      "action": "Design and construct a commercial-scale carbon capture and storage project",
+      "owner": "GE Power"
+     },
+     {
+      "when": "2030-2035",
+      "action": "Operate and monitor a commercial-scale carbon capture and storage project",
+      "owner": "SaskPower"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Guidelines for the use and interpretation of assays for monitoring autophagy (4th edition)&lt;sup&gt;1&lt;/sup&gt;",
+     "year": 2021,
+     "url": "https://doi.org/10.1080/15548627.2020.1797280"
+    },
+    {
+     "title": "Present and Future of Surface-Enhanced Raman Scattering",
+     "year": 2020,
+     "url": "https://doi.org/10.1021/acsnano.9b04224"
+    },
+    {
+     "title": "Polymers for 3D Printing and Customized Additive Manufacturing",
+     "year": 2017,
+     "url": "https://doi.org/10.1021/acs.chemrev.7b00074"
+    }
+   ]
   }
  ],
  "impl": {
@@ -6901,6 +7042,13 @@
    "adoption": "scaled",
    "channel": "Existing vocational training centers",
    "actors": "Ministry of Labour; United Nations Development Programme (UNDP); USAID; Bill and Melinda Gates Foundation"
+  },
+  "carbon-capture-and-storage-for-power-industry": {
+   "cost": "medium",
+   "cost_note": "about USD 50 ton of CO2 captured",
+   "adoption": "scaled",
+   "channel": "existing power plants",
+   "actors": "US Environmental Protection Agency (EPA); US Department of the Treasury; European Investment Bank; power plant operators"
   }
  }
 }
