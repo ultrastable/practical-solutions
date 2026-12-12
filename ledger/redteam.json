@@ -1,6 +1,6 @@
 {
  "schema": "ps-redteam/1",
- "at": "2026-12-11T21:23:36.181Z",
+ "at": "2026-12-12T20:04:26.705Z",
  "model": "workers-ai (tenant model Worker)",
  "bySubject": {
   "cash": {
@@ -472,14 +472,14 @@
    ]
   },
   "mobile-money": {
-   "at": "2026-11-26T14:25:00.961Z",
+   "at": "2026-12-12T20:04:26.705Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
      "challenge": "Lack of agent network density does not hinder money transfer",
-     "falsifier": "Observation of significantly reduced poverty rates in areas with low agent density",
+     "falsifier": "Observation of significantly reduced transaction rates in areas with low agent density",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -488,7 +488,7 @@
      "pass": "red_team",
      "q": 15,
      "challenge": "Vulnerable populations are disproportionately affected by agent network limitations",
-     "falsifier": "Data showing no significant difference in poverty rates between households with and without access to mobile money services",
+     "falsifier": "Evidence of lower poverty rates among households with limited access to mobile money services",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -496,8 +496,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assumption that agent density is the primary factor in poverty reduction",
-     "falsifier": "Evidence that other factors, such as financial literacy or access to other financial services, are more strongly correlated with poverty reduction",
+     "challenge": "Assuming agent density is the primary factor in poverty reduction",
+     "falsifier": "Discovery of alternative factors, such as financial literacy or access to other financial services, contributing more significantly to poverty reduction",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -505,8 +505,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Regulatory barriers or lack of infrastructure hinder the effectiveness of mobile money agent networks",
-     "falsifier": "Case studies of successful mobile money implementations in areas with strict regulations or limited infrastructure",
+     "challenge": "Regulatory barriers or agent network limitations could undermine the effectiveness of mobile money services",
+     "falsifier": "Identification of areas with high agent density and favorable regulations where poverty rates remain unchanged or have increased",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -514,14 +514,14 @@
    ]
   },
   "ors-zinc": {
-   "at": "2026-11-26T14:25:00.961Z",
+   "at": "2026-12-12T20:04:26.705Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Zinc has no effect on diarrhoea episode duration or recurrence",
-     "falsifier": "A randomized controlled trial showing no significant difference in episode duration or recurrence rates between zinc-treated and placebo groups",
+     "challenge": "Zinc has no effect on diarrhoea episodes",
+     "falsifier": "A randomized controlled trial showing no significant difference in episode duration or recurrence between zinc-treated and placebo groups",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -529,8 +529,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Delayed treatment due to reliance on zinc leads to increased morbidity",
-     "falsifier": "An observational study demonstrating a correlation between zinc treatment and increased hospitalization rates due to severe dehydration",
+     "challenge": "Delayed treatment due to reliance on zinc",
+     "falsifier": "A study showing increased mortality or morbidity rates among children whose caregivers delayed seeking medical attention due to administering zinc",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -538,8 +538,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assuming caregivers can access and administer zinc effectively",
-     "falsifier": "A survey revealing that a significant proportion of caregivers are unable to obtain or correctly administer zinc supplements",
+     "challenge": "Assuming caregivers can access and administer treatment promptly",
+     "falsifier": "Data showing significant disparities in treatment access or delays in treatment administration among disadvantaged populations",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -547,8 +547,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Inadequate supply chain and distribution of zinc supplements",
-     "falsifier": "An investigation uncovering frequent stockouts and distribution issues of zinc supplements in areas where they are needed most",
+     "challenge": "Inadequate treatment outcomes due to poor treatment adherence",
+     "falsifier": "A prospective study revealing low adherence rates to oral rehydration salts plus zinc treatment among children with diarrhoea, resulting in reduced treatment efficacy",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -967,14 +967,14 @@
    ]
   },
   "reducing-newborn-deaths": {
-   "at": "2026-11-26T14:25:00.961Z",
+   "at": "2026-12-12T20:04:26.705Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
      "challenge": "Ineffective newborn care",
-     "falsifier": "Increased newborn mortality rates despite improved care",
+     "falsifier": "Increase in newborn deaths despite improved care",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -983,7 +983,7 @@
      "pass": "red_team",
      "q": 15,
      "challenge": "Vulnerable populations",
-     "falsifier": "Disproportionate newborn mortality rates in disadvantaged communities",
+     "falsifier": "Disproportionate newborn death rates in disadvantaged communities",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1001,7 +1001,7 @@
      "pass": "red_team",
      "q": 15,
      "challenge": "Inadequate healthcare infrastructure",
-     "falsifier": "Lack of correlation between improved newborn care and reduced mortality rates in resource-poor settings",
+     "falsifier": "Lack of resources or trained personnel to sustain improved newborn care",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -2436,6 +2436,48 @@
      "q": 15,
      "challenge": "Inadequate consideration of potential confounding factors, such as concurrent public health initiatives or environmental changes",
      "falsifier": "Analysis of malaria incidence trends revealing correlations with factors unrelated to bed net usage, such as changes in mosquito populations or weather patterns",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    }
+   ]
+  },
+  "carbon-capture-and-storage-for-power-industry": {
+   "at": "2026-12-12T20:04:26.705Z",
+   "family": "meta",
+   "findings": [
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Long-term ineffectiveness",
+     "falsifier": "Observation of increased methane emissions over a 10-year period after implementing carbon capture and storage",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Insufficient consideration of environmental impacts",
+     "falsifier": "Detection of significant environmental damage or health risks associated with carbon capture and storage technology",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Assumed scalability and cost-effectiveness",
+     "falsifier": "Evidence showing that carbon capture and storage technology is not economically viable or scalable for widespread adoption",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Overreliance on unproven technology",
+     "falsifier": "Identification of critical technological flaws or unforeseen consequences that render carbon capture and storage ineffective",
      "severity": 2,
      "source": "model",
      "family": "meta"
