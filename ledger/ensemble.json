@@ -224,6 +224,18 @@
   "supplementary-nutrition-programs": {
    "at": "2026-12-11T21:55:54.821Z",
    "outcome": "rejected"
+  },
+  "carbon-capture-and-storage-for-power-industry": {
+   "at": "2026-12-12T20:42:38.307Z",
+   "outcome": "rejected"
+  },
+  "sustainable-agriculture-practices": {
+   "at": "2026-12-12T20:42:38.307Z",
+   "outcome": "no change proposed: None of the provided sources mention a 10‑20% reduction in nitrous oxide emissions by 2050 from sustainable agriculture practices or cite the IPCC, so the entry cannot be verified or corrected against"
+  },
+  "teacher-training-programs": {
+   "at": "2026-12-12T20:42:38.307Z",
+   "outcome": "no change proposed: None of the provided sources address teacher training programs for upper secondary education, the claimed 25% increase, the specified limits, implementation timeline, or the pilot test, so no field ca"
   }
  },
  "proposals": [
@@ -1264,6 +1276,36 @@
    "status": "rejected",
    "reason": "evidence check failed: the quote is not in the abstract; the old text is not found exactly once in the source file",
    "at": "2026-12-11T21:55:54.821Z"
+  },
+  {
+   "id": "730acfe6fee6",
+   "entry": "carbon-capture-and-storage-for-power-industry",
+   "field": "claim",
+   "old": "Carbon Capture and Storage can reduce Methane emissions from Power Industry by 90% (source: 3)",
+   "new": "Carbon Capture and Storage's impact on methane emissions from the power industry remains uncertain (source: 4)",
+   "source": {
+    "url": "https://europepmc.org/article/MED/42894506",
+    "title": "A scientometric review of blue hydrogen production."
+   },
+   "quote": "Emerging topics include ... methane leakage",
+   "why": "The original 90% reduction claim is not supported by source 3, which discusses poultry production, and source 4 only notes methane leakage as an emerging issue, indicating uncertainty.",
+   "proposer": {
+    "id": "gpt-oss-120b",
+    "vendor": "openai",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "the quote is not in the abstract",
+     "numbers not in the abstract: 4",
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: the quote is not in the abstract; numbers not in the abstract: 4; the old text is not found exactly once in the source file",
+   "at": "2026-12-12T20:42:38.307Z"
   }
  ],
  "health": {
@@ -1336,7 +1378,7 @@
    "last": "worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
   },
   "gpt-oss-120b": {
-   "calls": 45,
+   "calls": 48,
    "errors": 2,
    "last": "empty"
   },
@@ -1377,17 +1419,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-17T17:48:56.425Z",
-   "examined": 3,
-   "proposed": 2,
-   "accepted": 0,
-   "uncertain": 0,
-   "rejected": 0,
-   "pending": 2,
-   "none": 1,
-   "panel_failures": 0
-  },
   {
    "at": "2026-11-17T18:01:45.400Z",
    "examined": 3,
@@ -1812,11 +1843,23 @@
    "none": 1,
    "panel_failures": 0,
    "failures": []
+  },
+  {
+   "at": "2026-12-12T20:42:38.307Z",
+   "examined": 3,
+   "proposed": 1,
+   "accepted": 0,
+   "uncertain": 0,
+   "rejected": 1,
+   "pending": 0,
+   "none": 2,
+   "panel_failures": 0,
+   "failures": []
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-12-11T21:55:54.821Z"
+ "at": "2026-12-12T20:42:38.307Z"
 }
