@@ -1,6 +1,6 @@
 {
  "schema": "ps-impl-evidence/1",
- "at": "2026-12-12T22:41:01.123Z",
+ "at": "2026-12-13T13:49:23.123Z",
  "note": "Real papers with a DOI that resolved at Crossref and an abstract that names the intervention. A lead to read, never a finding.",
  "items": {
   "emissions-market": {
@@ -647,7 +647,7 @@
    ]
   },
   "manure-management-practices": {
-   "at": "2026-12-04T22:43:05.325Z",
+   "at": "2026-12-13T13:49:22.980Z",
    "query": "Implement manure management practices reduce methane",
    "hits": [
     {
@@ -696,36 +696,12 @@
  },
  "log": [
   {
-   "id": "renewable-energy-integration",
-   "event": "kept 2 of 8"
-  },
-  {
-   "id": "renewable-energy-subsidies-wb-en-ghg-all-mt-ce-a",
-   "event": "kept 3 of 8"
-  },
-  {
-   "id": "faostat-sustainable-agriculture-practices",
-   "event": "kept 3 of 8"
-  },
-  {
-   "id": "country-led-development-planning",
-   "event": "kept 3 of 8"
-  },
-  {
-   "id": "regenerative-agriculture-practices",
-   "event": "kept 3 of 8"
-  },
-  {
-   "id": "ilo-vocational-training-for-un-women",
-   "event": "kept 2 of 8"
-  },
-  {
    "id": "manure-management-practices",
-   "event": "deferred: request budget"
+   "event": "kept 3 of 8"
   },
   {
    "id": "job-training-programs",
-   "event": "deferred: request budget"
+   "event": "search failed: HTTP 503"
   }
  ]
 }
