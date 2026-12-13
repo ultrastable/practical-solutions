@@ -42,8 +42,8 @@
    "outcome": "accepted"
   },
   "itn": {
-   "at": "2026-11-22T13:19:07.695Z",
-   "outcome": "no change proposed: The entry accurately reflects the information provided in the sources, with no discrepancies or outdated information identified."
+   "at": "2026-12-13T19:53:36.439Z",
+   "outcome": "uncertain"
   },
   "kmc": {
    "at": "2026-11-22T13:19:07.695Z",
@@ -236,6 +236,14 @@
   "teacher-training-programs": {
    "at": "2026-12-12T20:42:38.307Z",
    "outcome": "no change proposed: None of the provided sources address teacher training programs for upper secondary education, the claimed 25% increase, the specified limits, implementation timeline, or the pilot test, so no field ca"
+  },
+  "un-industrial-development-organization-ccs": {
+   "at": "2026-12-13T19:53:36.439Z",
+   "outcome": "no sources: Europe PMC HTTP 503"
+  },
+  "who-recommended-insecticide-treated-bed-nets": {
+   "at": "2026-12-13T19:53:36.439Z",
+   "outcome": "rejected"
   }
  },
  "proposals": [
@@ -1306,6 +1314,76 @@
    "status": "rejected",
    "reason": "evidence check failed: the quote is not in the abstract; numbers not in the abstract: 4; the old text is not found exactly once in the source file",
    "at": "2026-12-12T20:42:38.307Z"
+  },
+  {
+   "id": "e7351cf3de05",
+   "entry": "who-recommended-insecticide-treated-bed-nets",
+   "field": "claim",
+   "old": "Insecticide-treated bed nets can reduce malaria incidence by 50% and deaths by 55%, according to the World Health Organization.",
+   "new": "Higher insecticide‑treated net coverage is associated with lower malaria incidence, as councils with >80% ITN access report consistently lower incidence than those with <50% access.",
+   "source": {
+    "url": "https://europepmc.org/article/MED/42911940",
+    "title": "Strategies and approaches to vector control effectiveness toward the elimination of malaria in mainland Tanzania: An implementation case study analysis."
+   },
+   "quote": "Councils with ITN access above 80% consistently reported lower malaria incidence rates, whereas those with access below 50% were generally associated with higher malaria burden.",
+   "why": "The original claim of specific 50% incidence and 55% death reductions is not supported by the cited sources.",
+   "proposer": {
+    "id": "gpt-oss-120b",
+    "vendor": "openai",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "markup or control characters",
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: markup or control characters; the old text is not found exactly once in the source file",
+   "at": "2026-12-13T19:53:36.439Z"
+  },
+  {
+   "id": "18c58846581a",
+   "entry": "itn",
+   "field": "takes",
+   "old": "Net procurement, a household census, distribution every 3 years, resistance monitoring to pick the net type.",
+   "new": "Net procurement, a household census, distribution every 2–3 years, resistance monitoring to pick the net type.",
+   "source": {
+    "url": "https://europepmc.org/article/MED/42911940",
+    "title": "Strategies and approaches to vector control effectiveness toward the elimination of malaria in mainland Tanzania: An implementation case study analysis."
+   },
+   "quote": "assuming a Tanzania-specific median net lifespan of 2.15 years.",
+   "why": "The observed median net lifespan indicates replacement should occur roughly every 2–3 years rather than a fixed 3‑year interval.",
+   "proposer": {
+    "id": "gpt-oss-120b",
+    "vendor": "openai",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "checks": {
+    "ok": true,
+    "failed": []
+   },
+   "votes": [
+    {
+     "id": "llama-3.3-70b",
+     "vendor": "meta",
+     "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+     "verdict": "supports",
+     "reason": "The abstract mentions a Tanzania-specific median net lifespan of 2.15 years, which falls within the range of 2-3 years in the new wording."
+    },
+    {
+     "id": "mistral-small-3.1",
+     "vendor": "mistral",
+     "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+     "verdict": "contradicts",
+     "reason": "The abstract specifies a median net lifespan of 2.15 years, which does not support a distribution range of 2–3 years."
+    }
+   ],
+   "status": "uncertain",
+   "reason": "models disagree: 1 supports, 1 contradicts, 0 unclear",
+   "at": "2026-12-13T19:53:36.439Z"
   }
  ],
  "health": {
@@ -1344,7 +1422,7 @@
    "last": "Unexpected token 'O', \"OK\r\n\" is not valid JSON"
   },
   "mistral-small-3.1": {
-   "calls": 19,
+   "calls": 20,
    "errors": 0
   },
   "gemma-4": {
@@ -1378,12 +1456,12 @@
    "last": "worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
   },
   "gpt-oss-120b": {
-   "calls": 48,
+   "calls": 50,
    "errors": 2,
    "last": "empty"
   },
   "llama-3.3-70b": {
-   "calls": 14,
+   "calls": 15,
    "errors": 0
   }
  },
@@ -1416,41 +1494,16 @@
     "mistral": "supports",
     "google": "supports"
    }
+  },
+  {
+   "id": "18c58846581a",
+   "votes": {
+    "meta": "supports",
+    "mistral": "contradicts"
+   }
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-17T18:01:45.400Z",
-   "examined": 3,
-   "proposed": 2,
-   "accepted": 0,
-   "uncertain": 0,
-   "rejected": 1,
-   "pending": 1,
-   "none": 1,
-   "panel_failures": 0,
-   "failures": [
-    "mistral-small: Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-    "deepseek-v3: Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-    "phi-4: Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-    "grok-3-mini: Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-    "command-a: Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-    "deepseek-v3: Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-    "phi-4: Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-    "grok-3-mini: Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-    "command-a: Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-    "phi-4: Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-    "grok-3-mini: Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-    "command-a: Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-    "gemma-3: substituted by llama-3.3-fp8",
-    "gpt-4.1-mini: Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-    "mistral-small: Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-    "deepseek-v3: Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-    "phi-4: Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-    "grok-3-mini: Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-    "command-a: Unexpected token 'O', \"OK\r\n\" is not valid JSON"
-   ]
-  },
   {
    "at": "2026-11-17T19:04:41.635Z",
    "examined": 3,
@@ -1855,11 +1908,23 @@
    "none": 2,
    "panel_failures": 0,
    "failures": []
+  },
+  {
+   "at": "2026-12-13T19:53:36.439Z",
+   "examined": 3,
+   "proposed": 2,
+   "accepted": 0,
+   "uncertain": 1,
+   "rejected": 1,
+   "pending": 0,
+   "none": 0,
+   "panel_failures": 0,
+   "failures": []
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-12-12T20:42:38.307Z"
+ "at": "2026-12-13T19:53:36.439Z"
 }
