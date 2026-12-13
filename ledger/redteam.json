@@ -1,6 +1,6 @@
 {
  "schema": "ps-redteam/1",
- "at": "2026-12-12T20:04:26.705Z",
+ "at": "2026-12-13T19:29:25.697Z",
  "model": "workers-ai (tenant model Worker)",
  "bySubject": {
   "cash": {
@@ -556,7 +556,7 @@
    ]
   },
   "rural-electrification": {
-   "at": "2026-11-27T14:18:22.671Z",
+   "at": "2026-12-13T19:29:25.697Z",
    "family": "meta",
    "findings": [
     {
@@ -571,8 +571,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Ignoring potential harm to households who do not receive subsidies",
-     "falsifier": "Evidence of widening income inequality between subsidised and non-subsidised households",
+     "challenge": "Potential harm to taxpayers or other beneficiaries due to high cost per household",
+     "falsifier": "Evidence of subsidised connections being cost-effective or having long-term benefits that outweigh the costs",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -589,8 +589,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Overlooking alternative technologies or support systems that could be more effective",
-     "falsifier": "Comparison study showing that mini-grids or solar panels with productive-use support have greater positive effects on income or schooling",
+     "challenge": "Potential failure to consider alternative technologies or support systems",
+     "falsifier": "Comparison study showing that alternative technologies (e.g., mini-grids, solar) or productive-use support have greater positive effects on rural households",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -640,14 +640,14 @@
    ]
   },
   "cash-birth-certificate": {
-   "at": "2026-11-27T14:18:22.671Z",
+   "at": "2026-12-13T19:29:25.697Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
      "challenge": "Conditioning cash transfers on birth certificates does not increase registration",
-     "falsifier": "A study showing no significant difference in registration rates between conditional and unconditional cash transfer programs",
+     "falsifier": "A significant increase in birth registration among households receiving unconditional cash transfers",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -655,8 +655,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Vulnerable families are excluded from benefits due to registration requirements",
-     "falsifier": "Data showing a significant proportion of eligible families are unable to access cash transfers due to birth certificate requirements",
+     "challenge": "Vulnerable families are excluded from cash transfers due to registration requirements",
+     "falsifier": "No significant difference in cash transfer receipt rates between families with and without access to registry offices",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -664,8 +664,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assuming all families have equal access to registration services",
-     "falsifier": "Evidence of disparities in access to registration services among different socioeconomic groups",
+     "challenge": "Assuming all families have equal access to registry offices",
+     "falsifier": "A significant correlation between distance to registry offices and birth registration rates among cash transfer recipients",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -673,8 +673,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Inadequate support for families in registering their children",
-     "falsifier": "A review revealing that free registration and application assistance were not effectively implemented or utilized",
+     "challenge": "The trial's results may not be generalizable to other provinces or contexts",
+     "falsifier": "Replication of the trial's findings in multiple provinces with diverse socioeconomic and demographic characteristics",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -682,7 +682,7 @@
    ]
   },
   "cytisine": {
-   "at": "2026-11-27T14:18:22.671Z",
+   "at": "2026-12-13T19:29:25.697Z",
    "family": "meta",
    "findings": [
     {
@@ -698,7 +698,7 @@
      "pass": "red_team",
      "q": 15,
      "challenge": "Cytisine's side effects outweigh its benefits",
-     "falsifier": "A study demonstrating a significant increase in severe side effects, such as seizures or allergic reactions, associated with cytisine use",
+     "falsifier": "A study demonstrating a significant increase in hospitalizations due to cytisine's side effects",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -706,8 +706,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Cytisine's effectiveness is dependent on brief behavioral support",
-     "falsifier": "A trial showing cytisine is ineffective without intensive behavioral support, contradicting the assumption that brief support is sufficient",
+     "challenge": "Cytisine's effectiveness is not generalizable to all populations",
+     "falsifier": "A trial showing cytisine is ineffective in a specific demographic group",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -715,8 +715,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Lack of licensing in every country indicates inadequate safety or efficacy",
-     "falsifier": "Regulatory records revealing cytisine's licensing was denied due to concerns over safety, efficacy, or manufacturing quality",
+     "challenge": "Cytisine's licensing status affects its efficacy",
+     "falsifier": "A comparison of cytisine's efficacy in licensed vs. unlicensed countries showing a significant difference",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1009,13 +1009,13 @@
    ]
   },
   "tuberculosis-intervention": {
-   "at": "2026-11-26T14:25:00.961Z",
+   "at": "2026-12-13T19:29:25.697Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Incidence increases despite improved treatment outcomes",
+     "challenge": "Incidence increase despite improved treatment outcomes",
      "falsifier": "Rising TB incidence rates in regions with high treatment success rates",
      "severity": 2,
      "source": "model",
@@ -1024,8 +1024,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Vulnerable populations, such as those with HIV co-infection, may not benefit from improved treatment outcomes",
-     "falsifier": "No significant reduction in TB incidence among HIV-positive individuals despite improved treatment outcomes",
+     "challenge": "Vulnerable populations not benefiting from improved treatment outcomes",
+     "falsifier": "Disproportionate TB incidence and mortality rates among low-income or marginalized communities",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1033,8 +1033,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assuming improved treatment outcomes directly lead to reduced incidence, without considering antibiotic resistance",
-     "falsifier": "Emergence of drug-resistant TB strains in areas with high treatment success rates",
+     "challenge": "Assuming improved treatment outcomes directly reduce incidence",
+     "falsifier": "Discovery of a significant time lag between improved treatment outcomes and incidence reduction",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1042,8 +1042,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Inadequate consideration of co-infection with HIV and antibiotic resistance in treatment outcome improvement strategies",
-     "falsifier": "High rates of TB treatment failure due to antibiotic resistance or HIV co-infection in areas with improved treatment outcomes",
+     "challenge": "Overlooking the impact of antibiotic resistance and co-infection with HIV",
+     "falsifier": "Emergence of widespread antibiotic-resistant TB strains or high co-infection rates with HIV in areas with improved treatment outcomes",
      "severity": 2,
      "source": "model",
      "family": "meta"
