@@ -1,6 +1,6 @@
 {
  "schema": "ps-impl-evidence/1",
- "at": "2026-12-13T13:49:23.123Z",
+ "at": "2026-12-14T05:53:11.040Z",
  "note": "Real papers with a DOI that resolved at Crossref and an abstract that names the intervention. A lead to read, never a finding.",
  "items": {
   "emissions-market": {
@@ -674,7 +674,7 @@
    ]
   },
   "job-training-programs": {
-   "at": "2026-12-04T22:43:12.264Z",
+   "at": "2026-12-14T05:53:11.039Z",
    "query": "Implement Job Training Programs Reduce Vulnerable",
    "hits": [
     {
@@ -696,12 +696,8 @@
  },
  "log": [
   {
-   "id": "manure-management-practices",
-   "event": "kept 3 of 8"
-  },
-  {
    "id": "job-training-programs",
-   "event": "search failed: HTTP 503"
+   "event": "kept 2 of 8"
   }
  ]
 }
