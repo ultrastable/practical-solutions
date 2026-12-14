@@ -46,16 +46,16 @@
    "outcome": "uncertain"
   },
   "kmc": {
-   "at": "2026-11-22T13:19:07.695Z",
-   "outcome": "no change proposed: The provided sources describe different studies or protocols and do not contradict the specific details of the study mentioned in the entry."
+   "at": "2026-12-14T22:30:48.338Z",
+   "outcome": "rejected"
   },
   "mobile-money": {
-   "at": "2026-11-23T15:56:01.196Z",
-   "outcome": "no change proposed: The entry accurately reflects the information provided in the sources, with no discrepancies or outdated information identified."
+   "at": "2026-12-14T22:30:48.338Z",
+   "outcome": "rejected"
   },
   "ors-zinc": {
-   "at": "2026-11-23T15:56:01.196Z",
-   "outcome": "no change proposed: All fields are supported by the cited abstracts."
+   "at": "2026-12-14T22:30:48.338Z",
+   "outcome": "no change proposed: The entry already agrees with the sources, which do not provide any information that contradicts or updates the existing fields."
   },
   "rural-electrification": {
    "at": "2026-11-23T15:56:01.196Z",
@@ -1384,6 +1384,62 @@
    "status": "uncertain",
    "reason": "models disagree: 1 supports, 1 contradicts, 0 unclear",
    "at": "2026-12-13T19:53:36.439Z"
+  },
+  {
+   "id": "2ad39962a02d",
+   "entry": "kmc",
+   "field": "claim",
+   "old": "Skin-to-skin contact with a parent, begun immediately after birth for babies weighing 1.0 to 1.8 kg, cut deaths in the first 28 days by about a quarter.",
+   "new": "Skin-to-skin contact with a parent, begun immediately after birth for preterm and low‑birth‑weight infants, improves survival by about a third.",
+   "source": {
+    "url": "https://europepmc.org/article/MED/42744379",
+    "title": "Effect of Kangaroo Mother Care during the first 72 hours of life on early growth and breastfeeding in normal birthweight newborns: protocol for a randomised controlled trial."
+   },
+   "quote": "Kangaroo Mother Care (KMC)... improves survival by 32% and conferring multiple clinical and neurodevelopmental benefits.",
+   "why": "The source reports a 32% survival improvement, not a quarter reduction, and applies to preterm/low‑birth‑weight infants rather than the specific 1.0–1.8 kg range.",
+   "proposer": {
+    "id": "gpt-oss-120b",
+    "vendor": "openai",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "the quote is not in the abstract"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: the quote is not in the abstract",
+   "at": "2026-12-14T22:30:48.338Z"
+  },
+  {
+   "id": "a556635a915a",
+   "entry": "mobile-money",
+   "field": "claim",
+   "old": "Where a mobile money service built a dense agent network, households sent and received money more easily; one study estimates it lifted about 2% of Kenyan households out of poverty.",
+   "new": "Mobile money improves household welfare, especially for women and youth, with benefits driven by active usage rather than mere account ownership.",
+   "source": {
+    "url": "https://europepmc.org/article/MED/42566426",
+    "title": "Mobile money, and the welfare of women and youths in fragile states: Evidence from Mozambique."
+   },
+   "quote": "Results show that mobile money improves household welfare, with effects driven by active usage rather than mere account ownership.",
+   "why": "The original claim about a 2% poverty lift in Kenya is not supported; source 2 provides evidence of welfare gains from mobile money in Mozambique.",
+   "proposer": {
+    "id": "gpt-oss-120b",
+    "vendor": "openai",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: the old text is not found exactly once in the source file",
+   "at": "2026-12-14T22:30:48.338Z"
   }
  ],
  "health": {
@@ -1456,12 +1512,12 @@
    "last": "worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
   },
   "gpt-oss-120b": {
-   "calls": 50,
+   "calls": 52,
    "errors": 2,
    "last": "empty"
   },
   "llama-3.3-70b": {
-   "calls": 15,
+   "calls": 16,
    "errors": 0
   }
  },
@@ -1504,32 +1560,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-17T19:04:41.635Z",
-   "examined": 3,
-   "proposed": 1,
-   "accepted": 0,
-   "uncertain": 0,
-   "rejected": 1,
-   "pending": 0,
-   "none": 2,
-   "panel_failures": 0,
-   "failures": [
-    "gemma-4: empty",
-    "qwen3-30b: empty",
-    "glm-5.3-flash: worker-ai HTTP 500",
-    "kimi-k2.6: worker-ai HTTP 500",
-    "deepseek-v4-flash: worker-ai HTTP 500",
-    "nemotron-3: empty",
-    "gpt-oss-120b: empty",
-    "qwen3-30b: empty",
-    "glm-5.3-flash: worker-ai HTTP 500",
-    "kimi-k2.6: worker-ai HTTP 500",
-    "deepseek-v4-flash: worker-ai HTTP 500",
-    "nemotron-3: empty",
-    "gpt-oss-120b: empty"
-   ]
-  },
   {
    "at": "2026-11-17T19:19:50.543Z",
    "examined": 3,
@@ -1920,11 +1950,23 @@
    "none": 0,
    "panel_failures": 0,
    "failures": []
+  },
+  {
+   "at": "2026-12-14T22:30:48.338Z",
+   "examined": 3,
+   "proposed": 2,
+   "accepted": 0,
+   "uncertain": 0,
+   "rejected": 2,
+   "pending": 0,
+   "none": 1,
+   "panel_failures": 0,
+   "failures": []
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-12-13T19:53:36.439Z"
+ "at": "2026-12-14T22:30:48.338Z"
 }
