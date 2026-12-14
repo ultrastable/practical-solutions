@@ -1,6 +1,6 @@
 {
  "schema": "ps-redteam/1",
- "at": "2026-12-13T19:29:25.697Z",
+ "at": "2026-12-14T21:34:10.718Z",
  "model": "workers-ai (tenant model Worker)",
  "bySubject": {
   "cash": {
@@ -598,14 +598,14 @@
    ]
   },
   "tarl": {
-   "at": "2026-11-27T14:18:22.671Z",
+   "at": "2026-12-14T21:34:10.718Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Does grouping by grade actually lead to better outcomes than grouping by skill?",
-     "falsifier": "A study showing higher reading and arithmetic scores in grade-level grouped classes compared to skill-level grouped classes",
+     "challenge": "Does sorting children by grade rather than skill lead to better reading and arithmetic outcomes?",
+     "falsifier": "A study showing higher gains in reading and arithmetic when children are taught in grade-level groups rather than skill-level groups",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -613,8 +613,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Are certain students, such as those with special needs or English language learners, disproportionately disadvantaged by the skill-grouping approach?",
-     "falsifier": "Data showing a significant decrease in academic performance or increased frustration among students with special needs or English language learners in skill-level grouped classes",
+     "challenge": "Are certain students, such as those with special needs or English language learners, disproportionately disadvantaged by the skill-based grouping approach?",
+     "falsifier": "Data showing that students with special needs or English language learners perform significantly worse in skill-based groups compared to grade-level groups",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -622,8 +622,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Is the assumption that teachers can effectively identify and group students by skill level accurate?",
-     "falsifier": "Observations of teachers struggling to accurately assess student skills or inconsistent grouping practices across classrooms",
+     "challenge": "Is the assumption that teachers can accurately assess student skills and group them effectively a valid one?",
+     "falsifier": "Research indicating that teacher assessments of student skills are often inaccurate or biased, leading to ineffective grouping",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -631,8 +631,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Are there potential implementation challenges or sustainability issues that could undermine the effectiveness of the program?",
-     "falsifier": "Reports of inadequate training or support for teachers, or lack of resources and infrastructure to maintain the program over time",
+     "challenge": "What factors might contribute to the programme's failure to sustain gains over time or during rollout?",
+     "falsifier": "An evaluation revealing that the programme's reliance on protected class time is unsustainable in many schools, leading to inconsistent implementation and faded gains",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -724,13 +724,13 @@
    ]
   },
   "latrine-subsidy": {
-   "at": "2026-11-28T13:34:34.383Z",
+   "at": "2026-12-14T21:34:10.718Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Subsidies do not increase latrine ownership",
+     "challenge": "Subsidies have no effect on latrine ownership",
      "falsifier": "A randomized controlled trial showing no significant increase in latrine ownership among subsidized households",
      "severity": 2,
      "source": "model",
@@ -740,7 +740,7 @@
      "pass": "red_team",
      "q": 15,
      "challenge": "Subsidies benefit the wealthy at the expense of the poor",
-     "falsifier": "Data showing that a disproportionate number of subsidies are being claimed by wealthier households",
+     "falsifier": "Data showing that subsidies primarily benefit households above the poverty line",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -748,8 +748,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Latrine ownership leads to safely managed waste",
-     "falsifier": "Studies demonstrating that latrine ownership does not necessarily translate to proper waste management",
+     "challenge": "Latrine ownership equals safely managed waste",
+     "falsifier": "Studies demonstrating a significant gap between latrine ownership and proper waste management practices",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -757,8 +757,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Lack of community engagement and education undermines subsidy effectiveness",
-     "falsifier": "Evaluation reports highlighting inadequate community mobilization and education as a major factor in the failure of subsidy programs",
+     "challenge": "Community mobilization alone is sufficient for increased latrine adoption",
+     "falsifier": "A trial showing that community mobilization without subsidies leads to significant and sustained increases in latrine ownership",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -766,14 +766,14 @@
    ]
   },
   "pph-bundle": {
-   "at": "2026-11-28T13:34:34.383Z",
+   "at": "2026-12-14T21:34:10.718Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Ineffective treatment",
-     "falsifier": "Increased incidence of severe bleeding, surgery for bleeding, and death from bleeding in hospitals using calibrated drapes and bundled first-response treatment",
+     "challenge": "Ineffective Treatment",
+     "falsifier": "Increased incidence of severe bleeding, surgery for bleeding, and death from bleeding in hospitals using calibrated drapes and bundle treatment",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -781,8 +781,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Inequitable access to treatment",
-     "falsifier": "Disproportionate rates of severe bleeding, surgery for bleeding, and death from bleeding among patients without access to calibrated drapes and bundled first-response treatment",
+     "challenge": "Vulnerable Populations",
+     "falsifier": "Disproportionate adverse outcomes in low-resource hospitals or areas with limited access to calibrated drapes and necessary drugs",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -790,17 +790,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assumed availability of resources",
-     "falsifier": "Hospitals unable to maintain a steady supply of calibrated drapes and necessary drugs, resulting in inconsistent application of the treatment protocol",
-     "severity": 2,
-     "source": "model",
-     "family": "meta"
-    },
-    {
-     "pass": "red_team",
-     "q": 15,
-     "challenge": "Inadequate training or protocol adherence",
-     "falsifier": "Instances of severe bleeding, surgery for bleeding, and death from bleeding due to healthcare provider errors or deviations from the calibrated drape and bundled first-response treatment protocol",
+     "challenge": "Supply Chain Reliability",
+     "falsifier": "Frequent stockouts or supply chain disruptions of calibrated drapes and essential medications in hospitals",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -808,14 +799,14 @@
    ]
   },
   "smartphones-for-women": {
-   "at": "2026-11-28T13:34:34.383Z",
+   "at": "2026-12-14T21:34:10.718Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "No increase in household spending",
-     "falsifier": "Observation of no significant difference in household spending between smartphone recipients and non-recipients",
+     "challenge": "Alternative explanations for increased spending",
+     "falsifier": "Observation of decreased household spending among women who received smartphones",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -823,8 +814,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Dependence on smartphones for financial transactions",
-     "falsifier": "Evidence of increased financial vulnerability among households that rely heavily on smartphones for transactions",
+     "challenge": "Unintended consequences of smartphone provision",
+     "falsifier": "Evidence of financial distress or decreased well-being among women who lost or could not maintain their smartphones",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -832,8 +823,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assumption that smartphone access leads to internet use",
-     "falsifier": "Data showing that most smartphone recipients do not use their devices to access the internet",
+     "challenge": "Assumed relationship between smartphone ownership and internet use",
+     "falsifier": "Data showing no correlation between smartphone ownership and actual internet usage among low-income households",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -841,8 +832,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Lack of infrastructure support for long-term smartphone use",
-     "falsifier": "Observation of high rates of smartphone abandonment due to lack of access to charging facilities, maintenance, or replacement parts",
+     "challenge": "Sustainability of smartphone provision program",
+     "falsifier": "Findings from a pre-mortem analysis indicating that the program's design or implementation would inevitably lead to low phone retention rates",
      "severity": 2,
      "source": "model",
      "family": "meta"
