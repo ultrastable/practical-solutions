@@ -176,21 +176,6 @@
    "at": "2026-12-13T02:59:53.102Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow' | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording"
   },
-  "kmc": {
-   "n": 1,
-   "at": "2026-12-13T13:53:09.028Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 358 - every user story passes against the rendered site | error: |-"
-  },
-  "pph-bundle": {
-   "n": 1,
-   "at": "2026-12-13T13:53:38.228Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
-  },
-  "wb-en-ghg-ch4-zg-ar5": {
-   "n": 1,
-   "at": "2026-12-13T13:54:14.856Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow'"
-  },
   "tuberculosis-intervention": {
    "n": 1,
    "at": "2026-12-13T17:49:53.932Z",
@@ -205,6 +190,21 @@
    "n": 1,
    "at": "2026-12-13T17:50:35.097Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
+  },
+  "kmc": {
+   "n": 1,
+   "at": "2026-12-14T05:57:16.373Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 358 - every user story passes against the rendered site | error: |-"
+  },
+  "pph-bundle": {
+   "n": 1,
+   "at": "2026-12-14T05:58:32.280Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow'"
+  },
+  "wb-en-ghg-ch4-zg-ar5": {
+   "n": 1,
+   "at": "2026-12-14T05:58:57.069Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
   }
  },
  "declined": {},
@@ -538,5 +538,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-13T17:50:35.099Z"
+ "at": "2026-12-14T05:58:57.071Z"
 }
