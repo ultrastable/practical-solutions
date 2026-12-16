@@ -26,6 +26,7 @@ export const DATES = {
  "solution:emissions-market": "2026-11-21T11:07:20+00:00",
  "solution:f-gas-emission-reduction": "2026-12-01T22:09:35.243Z",
  "solution:faostat-sustainable-agriculture-practices": "2026-12-02T03:46:47.363Z",
+ "solution:financial-inclusion-programs": "2026-12-16T12:32:51.255Z",
  "solution:financial-inclusion-programs-for-remittances": "2026-12-02T03:50:49.604Z",
  "solution:friendship-bench": "2026-11-21T11:07:20+00:00",
  "solution:graduation": "2026-11-21T11:07:20+00:00",
