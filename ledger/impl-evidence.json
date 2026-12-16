@@ -1,6 +1,6 @@
 {
  "schema": "ps-impl-evidence/1",
- "at": "2026-12-16T11:54:40.832Z",
+ "at": "2026-12-16T21:22:31.104Z",
  "note": "Real papers with a DOI that resolved at Crossref and an abstract that names the intervention. A lead to read, never a finding.",
  "items": {
   "emissions-market": {
@@ -694,5 +694,30 @@
    ]
   }
  },
- "log": []
+ "log": [
+  {
+   "id": "teacher-training-programs",
+   "event": "search failed: HTTP 503"
+  },
+  {
+   "id": "sustainable-agriculture-practices",
+   "event": "search failed: HTTP 503"
+  },
+  {
+   "id": "f-gas-emission-reduction",
+   "event": "search failed: HTTP 503"
+  },
+  {
+   "id": "renewable-energy-subsidies",
+   "event": "search failed: HTTP 503"
+  },
+  {
+   "id": "emergency-shelter-provision",
+   "event": "search failed: HTTP 503"
+  },
+  {
+   "id": "lifestyle-intervention-program-for-diabetes",
+   "event": "search failed: HTTP 503"
+  }
+ ]
 }
