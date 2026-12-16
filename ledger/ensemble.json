@@ -58,16 +58,16 @@
    "outcome": "no change proposed: The entry already agrees with the sources, which do not provide any information that contradicts or updates the existing fields."
   },
   "rural-electrification": {
-   "at": "2026-11-23T15:56:01.196Z",
-   "outcome": "no change proposed: None of the provided sources discuss subsidised grid connections for rural households in Kenya, so there is no basis to confirm or correct any entry fields."
-  },
-  "tarl": {
-   "at": "2026-11-24T15:51:04.930Z",
+   "at": "2026-12-16T01:07:14.066Z",
    "outcome": "no sources: Europe PMC HTTP 500"
   },
+  "tarl": {
+   "at": "2026-12-16T01:07:14.066Z",
+   "outcome": "no change proposed: None of the sources provide information relevant to the entry's fields."
+  },
   "vita": {
-   "at": "2026-11-24T15:51:04.930Z",
-   "outcome": "no change proposed: None of the provided sources contradict or update any of the entry's fields."
+   "at": "2026-12-16T01:07:14.066Z",
+   "outcome": "no change proposed: The provided abstracts do not contradict any of the entry's fields nor supply evidence that any field is wrong, out of date, or imprecise."
   },
   "women-leaders": {
    "at": "2026-11-24T15:51:04.930Z",
@@ -1478,7 +1478,7 @@
    "last": "Unexpected token 'O', \"OK\r\n\" is not valid JSON"
   },
   "mistral-small-3.1": {
-   "calls": 20,
+   "calls": 21,
    "errors": 0
   },
   "gemma-4": {
@@ -1512,7 +1512,7 @@
    "last": "worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
   },
   "gpt-oss-120b": {
-   "calls": 52,
+   "calls": 53,
    "errors": 2,
    "last": "empty"
   },
@@ -1560,32 +1560,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-17T19:19:50.543Z",
-   "examined": 3,
-   "proposed": 1,
-   "accepted": 0,
-   "uncertain": 1,
-   "rejected": 0,
-   "pending": 0,
-   "none": 2,
-   "panel_failures": 0,
-   "failures": [
-    "gemma-4: empty",
-    "qwen3-30b: empty",
-    "glm-5.3-flash: worker-ai HTTP 500",
-    "kimi-k2.6: worker-ai HTTP 500",
-    "deepseek-v4-flash: worker-ai HTTP 500",
-    "nemotron-3: empty",
-    "qwen3-30b: empty",
-    "glm-5.3-flash: worker-ai HTTP 500",
-    "kimi-k2.6: worker-ai HTTP 500",
-    "deepseek-v4-flash: worker-ai HTTP 500",
-    "nemotron-3: empty",
-    "deepseek-v4-flash: worker-ai HTTP 500",
-    "nemotron-3: empty"
-   ]
-  },
   {
    "at": "2026-11-17T19:30:56.255Z",
    "examined": 3,
@@ -1962,11 +1936,23 @@
    "none": 1,
    "panel_failures": 0,
    "failures": []
+  },
+  {
+   "at": "2026-12-16T01:07:14.066Z",
+   "examined": 3,
+   "proposed": 0,
+   "accepted": 0,
+   "uncertain": 0,
+   "rejected": 0,
+   "pending": 0,
+   "none": 2,
+   "panel_failures": 0,
+   "failures": []
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-12-14T22:30:48.338Z"
+ "at": "2026-12-16T01:07:14.066Z"
 }
