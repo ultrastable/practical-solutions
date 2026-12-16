@@ -2,12 +2,12 @@
  "schema": "ps-ensemble/1",
  "examined": {
   "cash": {
-   "at": "2026-11-25T15:33:56.374Z",
-   "outcome": "accepted"
+   "at": "2026-12-16T15:57:03.140Z",
+   "outcome": "no sources: Europe PMC HTTP 503"
   },
   "chlorine": {
-   "at": "2026-11-25T15:33:56.374Z",
-   "outcome": "no change proposed: No source directly contradicts or updates any field; the entry's statements are not shown to be wrong, out of date, or imprecise by the provided abstracts."
+   "at": "2026-12-16T15:57:03.140Z",
+   "outcome": "no sources: Europe PMC HTTP 503"
   },
   "clean-cooking": {
    "at": "2026-11-25T15:33:56.374Z",
@@ -70,8 +70,8 @@
    "outcome": "no change proposed: The provided abstracts do not contradict any of the entry's fields nor supply evidence that any field is wrong, out of date, or imprecise."
   },
   "women-leaders": {
-   "at": "2026-11-24T15:51:04.930Z",
-   "outcome": "no change proposed: None of the provided sources discuss reservation of village‑council leadership seats for women, so no field can be verified or corrected."
+   "at": "2026-12-16T15:57:03.140Z",
+   "outcome": "no sources: Europe PMC HTTP 500"
   },
   "cytisine": {
    "at": "2026-11-28T14:09:50.261Z",
@@ -1561,18 +1561,6 @@
  ],
  "runs": [
   {
-   "at": "2026-11-17T19:30:56.255Z",
-   "examined": 3,
-   "proposed": 0,
-   "accepted": 0,
-   "uncertain": 0,
-   "rejected": 0,
-   "pending": 0,
-   "none": 3,
-   "panel_failures": 0,
-   "failures": []
-  },
-  {
    "at": "2026-11-18T11:14:33.506Z",
    "examined": 3,
    "proposed": 0,
@@ -1948,11 +1936,23 @@
    "none": 2,
    "panel_failures": 0,
    "failures": []
+  },
+  {
+   "at": "2026-12-16T15:57:03.140Z",
+   "examined": 3,
+   "proposed": 0,
+   "accepted": 0,
+   "uncertain": 0,
+   "rejected": 0,
+   "pending": 0,
+   "none": 0,
+   "panel_failures": 0,
+   "failures": []
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-12-16T01:07:14.066Z"
+ "at": "2026-12-16T15:57:03.140Z"
 }
