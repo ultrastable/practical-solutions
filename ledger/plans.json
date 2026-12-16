@@ -12,9 +12,9 @@
    "why": "no usable source for \"agriculture training enhances food availability\""
   },
   "wb-sn-itk-msfi-zs": {
-   "n": 1,
-   "at": "2026-12-01T23:02:17.503Z",
-   "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:cash-transfer-programs-for-food-insecurity'"
+   "n": 2,
+   "at": "2026-12-16T21:44:46.968Z",
+   "why": "no usable source for \"agriculture training enhances food availability\""
   },
   "wb-se-sec-tcaq-up-ma-zs": {
    "n": 1,
@@ -87,9 +87,9 @@
    "why": "no usable source for \"mentorship job placement youth employment\""
   },
   "wb-dt-oda-odat-mp-zs": {
-   "n": 1,
-   "at": "2026-12-02T03:57:29.178Z",
-   "why": "padding phrase \"capacity building\" carries no action"
+   "n": 2,
+   "at": "2026-12-16T21:45:05.905Z",
+   "why": "no usable source for \"sector funding imports efficiency\""
   },
   "wb-dt-oda-odat-gi-zs": {
    "n": 1,
@@ -112,9 +112,9 @@
    "why": "no usable source for \"sustainable land use conservation outcomes\""
   },
   "wb-se-pre-tcaq-zs": {
-   "n": 1,
-   "at": "2026-12-06T01:04:22.040Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
+   "n": 2,
+   "at": "2026-12-16T21:43:49.296Z",
+   "why": "no usable source for \"incentives for preprimary teachers recruitment\""
   },
   "sdg-6-4-2": {
    "n": 2,
@@ -137,44 +137,39 @@
    "why": "no usable source for \"wind farms boost renewable energy\""
   },
   "wb-iq-cpa-tran-xq": {
-   "n": 1,
-   "at": "2026-12-11T03:39:54.805Z",
-   "why": "no usable source for \"e government transparency public sector\""
+   "n": 2,
+   "at": "2026-12-16T21:47:46.525Z",
+   "why": "no usable source for \"e government transparency accountability\""
   },
   "sdg-14-5-1": {
-   "n": 1,
-   "at": "2026-12-11T03:40:25.641Z",
-   "why": "no usable source for \"coastal zone management marine protection\""
+   "n": 2,
+   "at": "2026-12-16T21:50:39.075Z",
+   "why": "no usable source for \"sustainable fishing practices marine ecosystem\""
   },
   "sdg-7-a-1": {
-   "n": 1,
-   "at": "2026-12-11T03:40:55.643Z",
-   "why": "no usable source for \"international renewable energy credit trading\""
+   "n": 2,
+   "at": "2026-12-16T21:50:56.745Z",
+   "why": "no usable source for \"renewable energy policy network support\""
   },
   "wb-si-pov-gaps": {
-   "n": 1,
-   "at": "2026-12-11T03:41:04.314Z",
+   "n": 2,
+   "at": "2026-12-16T21:51:27.576Z",
    "why": "no usable source for \"vocational training employment outcomes\""
   },
   "sdg-16-1-1": {
-   "n": 1,
-   "at": "2026-12-11T03:41:30.812Z",
-   "why": "no usable source for \"lowers recidivism and homicide\""
+   "n": 2,
+   "at": "2026-12-16T21:51:56.492Z",
+   "why": "no usable source for \"reduces firearm related homicide rates\""
   },
   "wb-se-adt-litr-fe-zs": {
-   "n": 1,
-   "at": "2026-12-11T03:41:41.231Z",
-   "why": "no usable source for \"adult female literacy education outcomes\""
+   "n": 2,
+   "at": "2026-12-16T21:52:16.363Z",
+   "why": "no usable source for \"community literacy initiatives female empowerment\""
   },
   "who-finprotection-imp-prel-level-million": {
    "n": 3,
    "at": "2026-12-16T21:27:21.277Z",
    "why": "no usable source for \"expense caps limit financial burden\""
-  },
-  "tuberculosis-intervention": {
-   "n": 1,
-   "at": "2026-12-16T11:58:01.819Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
   },
   "wb-en-ghg-ch4-zg-ar5": {
    "n": 2,
@@ -187,14 +182,69 @@
    "why": "no usable source for \"scholarships female teacher education enrollment\""
   },
   "wb-en-ghg-n2o-pi-mt-ce-ar5": {
-   "n": 1,
-   "at": "2026-12-16T12:32:51.212Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
+   "n": 2,
+   "at": "2026-12-16T21:44:08.283Z",
+   "why": "no usable source for \"energy efficiency reduces N2O output\""
   },
   "wb-bx-trf-pwkr-dt-gd-zs": {
    "n": 2,
    "at": "2026-12-16T21:29:58.514Z",
    "why": "no usable source for \"digital payment remittance expansion\""
+  },
+  "wb-sl-emp-vuln-ma-zs": {
+   "n": 1,
+   "at": "2026-12-16T21:45:26.314Z",
+   "why": "no usable source for \"apprenticeship programs labor market integration\""
+  },
+  "sdg-2-1-1": {
+   "n": 1,
+   "at": "2026-12-16T21:46:23.181Z",
+   "why": "no usable source for \"community gardens increase food access\""
+  },
+  "wb-er-ptd-totl-zs": {
+   "n": 1,
+   "at": "2026-12-16T21:48:34.729Z",
+   "why": "no usable source for \"sustainable land use conservation outcomes\""
+  },
+  "sdg-15-1-2": {
+   "n": 1,
+   "at": "2026-12-16T21:48:38.885Z",
+   "why": "no usable source for \"sustainable land use biodiversity conservation\""
+  },
+  "wb-en-atm-pm25-mc-m3": {
+   "n": 1,
+   "at": "2026-12-16T21:49:36.063Z",
+   "why": "no usable source for \"congestion pricing reduces urban pollution\""
+  },
+  "wb-eg-elc-rnwx-zs": {
+   "n": 1,
+   "at": "2026-12-16T21:49:39.918Z",
+   "why": "no usable source for \"wind farm incentives electricity generation\""
+  },
+  "sdg-6-1-1": {
+   "n": 1,
+   "at": "2026-12-16T21:52:36.313Z",
+   "why": "no usable source for \"community water management safe drinking\""
+  },
+  "sdg-11-6-2": {
+   "n": 1,
+   "at": "2026-12-16T21:52:40.518Z",
+   "why": "no usable source for \"mitigating urban particulate matter pollution\""
+  },
+  "wb-eg-elc-accs-ru-zs": {
+   "n": 1,
+   "at": "2026-12-16T21:52:58.359Z",
+   "why": "no usable source for \"microgrid installations rural electricity\""
+  },
+  "wb-fx-own-totl-40-zs": {
+   "n": 1,
+   "at": "2026-12-16T21:53:17.806Z",
+   "why": "no usable source for \"microfinance financial inclusion rates\""
+  },
+  "tuberculosis-intervention": {
+   "n": 1,
+   "at": "2026-12-16T21:54:28.207Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 271 - an entry with no plan says so instead of showing padding | error: \"Cannot read properties of undefined (reading 'problem_ids')\" | not ok 358 - every user story passes against the rendered site | error: |-"
   }
  },
  "declined": {},
@@ -538,5 +588,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-16T21:32:53.416Z"
+ "at": "2026-12-16T21:54:28.208Z"
 }
