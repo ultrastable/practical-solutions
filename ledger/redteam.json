@@ -1,17 +1,17 @@
 {
  "schema": "ps-redteam/1",
- "at": "2026-12-14T21:34:10.718Z",
+ "at": "2026-12-16T00:43:54.699Z",
  "model": "workers-ai (tenant model Worker)",
  "bySubject": {
   "cash": {
-   "at": "2026-11-29T13:44:59.687Z",
+   "at": "2026-12-16T00:43:54.699Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
      "challenge": "No improvement in dietary intake",
-     "falsifier": "A randomized controlled trial showing no significant difference in dietary intake between households receiving unconditional cash transfers and those not receiving them",
+     "falsifier": "A randomized controlled trial showing no significant difference in household dietary intake between recipients and non-recipients of unconditional cash transfers",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -19,8 +19,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Inflation harms local businesses",
-     "falsifier": "Data showing a significant increase in local business closures or revenue decline following the implementation of unconditional cash transfers",
+     "challenge": "Inflation hurts local businesses",
+     "falsifier": "Data showing a significant increase in local business closures or revenue decline following the introduction of unconditional cash transfers",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -28,8 +28,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assumption of effective targeting",
-     "falsifier": "An audit revealing a high rate of targeting errors, such as cash transfers being received by non-poor households",
+     "challenge": "Assuming perfect targeting",
+     "falsifier": "Evidence of significant targeting errors, such as a large proportion of cash transfers going to non-poor households",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -38,7 +38,7 @@
      "pass": "red_team",
      "q": 15,
      "challenge": "Long-term dependence on cash transfers",
-     "falsifier": "A long-term study showing that households receiving unconditional cash transfers are no more likely to have increased their income or assets than those not receiving them",
+     "falsifier": "A longitudinal study showing that households receiving unconditional cash transfers exhibit decreased income-earning activities or asset accumulation over time",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -46,14 +46,14 @@
    ]
   },
   "chlorine": {
-   "at": "2026-11-29T13:44:59.687Z",
+   "at": "2026-12-16T00:43:54.699Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Ineffective Chlorine Dosing",
-     "falsifier": "Increased child mortality rates in areas with free, automatic, or supervised chlorine dosing at community water points",
+     "challenge": "Increased child mortality with chlorination",
+     "falsifier": "Observation of higher child mortality rates in communities with free, automatic or supervised chlorine dosing at community water points",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -61,8 +61,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assumed Universal Access",
-     "falsifier": "Significant portions of the population lacking access to community water points with chlorine dosing",
+     "challenge": "Vulnerable populations not using dispensers",
+     "falsifier": "Evidence of no reduction in child mortality among households that do not use the chlorine dispensers",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -70,8 +70,17 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Ineffective Distribution",
-     "falsifier": "Widespread malfunction or inadequate maintenance of chlorine dispensers at community water points",
+     "challenge": "Assumed high usage of dispensers",
+     "falsifier": "Discovery of low dispenser usage rates due to lack of maintenance, user preference, or other factors",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Ineffective chlorination in certain contexts",
+     "falsifier": "Studies showing no significant reduction in child mortality in areas where households already treat water or sources are piped and treated",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -841,13 +850,13 @@
    ]
   },
   "tb-community-screening": {
-   "at": "2026-11-28T13:34:34.383Z",
+   "at": "2026-12-16T00:43:54.699Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Ineffective reduction in tuberculosis",
+     "challenge": "Ineffective Reduction",
      "falsifier": "No significant decrease in tuberculosis cases after three yearly rounds of sputum testing",
      "severity": 2,
      "source": "model",
@@ -856,8 +865,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Unnecessary testing and resource waste",
-     "falsifier": "High rates of false positives or unnecessary treatment among asymptomatic individuals",
+     "challenge": "Assumed Cost-Effectiveness",
+     "falsifier": "Rapid tests are not cost-effective in low-prevalence settings, leading to wasted resources",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -865,17 +874,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assumed high prevalence of tuberculosis",
-     "falsifier": "Low prevalence of tuberculosis in the tested population, making the cost per case excessively high",
-     "severity": 2,
-     "source": "model",
-     "family": "meta"
-    },
-    {
-     "pass": "red_team",
-     "q": 15,
-     "challenge": "Inadequate testing methodology or implementation",
-     "falsifier": "Poor test sensitivity or specificity, or inadequate training of testing personnel",
+     "challenge": "Inadequate Implementation",
+     "falsifier": "Poor adherence to the testing protocol or inadequate follow-up care for those testing positive",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -883,13 +883,13 @@
    ]
   },
   "vita": {
-   "at": "2026-11-29T13:44:59.687Z",
+   "at": "2026-12-16T00:43:54.699Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "No effect on mortality",
+     "challenge": "Vitamin A supplementation has no effect on child mortality",
      "falsifier": "A randomized controlled trial showing no significant difference in child mortality between vitamin A supplemented and non-supplemented groups",
      "severity": 2,
      "source": "model",
@@ -898,8 +898,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assumed deficiency levels",
-     "falsifier": "Surveys indicating that the target population has sufficient vitamin A levels, making supplementation unnecessary",
+     "challenge": "Vitamin A supplementation may harm children with adequate or excessive vitamin A levels",
+     "falsifier": "Reports of vitamin A toxicity or adverse effects in children who received high-dose capsules despite having sufficient vitamin A levels",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -907,8 +907,17 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Inadequate dosing or administration",
-     "falsifier": "Investigations revealing that the high-dose capsules were not administered correctly, or that the dosage was inadequate to produce the desired effect",
+     "challenge": "Assuming that high-dose vitamin A capsules are the most effective and efficient way to address deficiency",
+     "falsifier": "Studies showing that alternative interventions, such as food fortification or frequent low-dose supplementation, are more effective or cost-effective than high-dose capsules",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Inadequate monitoring and evaluation of vitamin A supplementation programs",
+     "falsifier": "Audits or evaluations revealing poor program implementation, inadequate coverage, or insufficient monitoring of outcomes",
      "severity": 2,
      "source": "model",
      "family": "meta"
