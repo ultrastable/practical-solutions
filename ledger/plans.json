@@ -2,9 +2,9 @@
  "schema": "ps-plans-ledger/1",
  "failed": {
   "wb-se-sec-tcaq-fe-zs": {
-   "n": 1,
-   "at": "2026-12-01T22:54:08.034Z",
-   "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:mentorship-initiatives-for-female-teachers'"
+   "n": 2,
+   "at": "2026-12-16T21:55:16.508Z",
+   "why": "no usable source for \"incentives female teacher recruitment education\""
   },
   "sdg-2-1-2": {
    "n": 4,
@@ -22,9 +22,9 @@
    "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:teacher-training-programs-wb-se-sec-tcaq-up-ma-z'"
   },
   "who-finprotection-imp-np-rel-level-sh": {
-   "n": 1,
-   "at": "2026-12-01T23:08:15.702Z",
-   "why": "held back by the test suite: not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:community-based-health-insurance-who-finprotecti'"
+   "n": 2,
+   "at": "2026-12-16T21:55:52.863Z",
+   "why": "no usable source for \"expense caps limit financial burden\""
   },
   "who-finprotection-imp-prel-level-sh": {
    "n": 1,
@@ -37,9 +37,9 @@
    "why": "held back by the test suite: not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:teacher-training-programs-wb-se-sec-tcaq-zs'"
   },
   "wb-en-ghg-ch4-fe-mt-ce-ar5": {
-   "n": 1,
-   "at": "2026-12-01T23:15:16.018Z",
-   "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:leak-detection-and-repair-for-methane-emissions'"
+   "n": 2,
+   "at": "2026-12-16T21:56:11.974Z",
+   "why": "no usable source for \"natural gas compressor emissions reductions\""
   },
   "wb-se-prm-tcaq-fe-zs": {
    "n": 1,
@@ -92,9 +92,9 @@
    "why": "no usable source for \"sector funding imports efficiency\""
   },
   "wb-dt-oda-odat-gi-zs": {
-   "n": 1,
-   "at": "2026-12-02T04:03:30.947Z",
-   "why": "padding phrase \"capacity building\" carries no action"
+   "n": 2,
+   "at": "2026-12-16T21:56:30.745Z",
+   "why": "no usable source for \"donor alignment gross capital formation\""
   },
   "who-nutoverweightprev": {
    "n": 1,
@@ -245,6 +245,91 @@
    "n": 1,
    "at": "2026-12-16T21:54:28.207Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 271 - an entry with no plan says so instead of showing padding | error: \"Cannot read properties of undefined (reading 'problem_ids')\" | not ok 358 - every user story passes against the rendered site | error: |-"
+  },
+  "wb-sg-gen-parl-zs": {
+   "n": 1,
+   "at": "2026-12-16T21:57:08.986Z",
+   "why": "no usable source for \"women candidates campaign finance equality\""
+  },
+  "wb-sl-uem-neet-me-zs": {
+   "n": 1,
+   "at": "2026-12-16T21:57:44.243Z",
+   "why": "no usable source for \"apprenticeship schemes youth employment\""
+  },
+  "sdg-15-4-1": {
+   "n": 1,
+   "at": "2026-12-16T21:58:30.126Z",
+   "why": "no usable source for \"sustainable land use mountain ecosystems\""
+  },
+  "wb-er-mrn-ptmr-zs": {
+   "n": 1,
+   "at": "2026-12-16T21:59:24.126Z",
+   "why": "no usable source for \"coastal protection marine ecosystem\""
+  },
+  "wb-eg-elc-rnew-zs": {
+   "n": 1,
+   "at": "2026-12-16T21:59:43.425Z",
+   "why": "no usable source for \"feed in tariffs renewable output\""
+  },
+  "sdg-7-2-1": {
+   "n": 1,
+   "at": "2026-12-16T22:00:30.391Z",
+   "why": "no usable source for \"feed in tariffs renewable energy growth\""
+  },
+  "wb-si-pov-umic": {
+   "n": 1,
+   "at": "2026-12-16T22:00:49.106Z",
+   "why": "no usable source for \"vocational training employment poverty\""
+  },
+  "wb-bx-trf-pwkr-cd-dt": {
+   "n": 1,
+   "at": "2026-12-16T22:01:12.359Z",
+   "why": "no usable source for \"migrant worker remittance services\""
+  },
+  "wb-fx-own-totl-pl-zs": {
+   "n": 1,
+   "at": "2026-12-16T22:01:21.791Z",
+   "why": "no usable source for \"microfinance institution support account access\""
+  },
+  "sdg-17-8-1": {
+   "n": 1,
+   "at": "2026-12-16T22:01:37.505Z",
+   "why": "no usable source for \"low cost internet plans adoption\""
+  },
+  "wb-it-net-user-zs": {
+   "n": 1,
+   "at": "2026-12-16T22:01:41.869Z",
+   "why": "no usable source for \"low cost internet plans adoption\""
+  },
+  "sdg-12-a-1": {
+   "n": 1,
+   "at": "2026-12-16T22:02:00.927Z",
+   "why": "no usable source for \"rural electrification programs renewable energy\""
+  },
+  "wb-ic-frm-brib-zs": {
+   "n": 1,
+   "at": "2026-12-16T22:02:22.722Z",
+   "why": "no usable source for \"whistleblower protection reduces corruption incidence\""
+  },
+  "sdg-16-5-2": {
+   "n": 1,
+   "at": "2026-12-16T22:02:49.557Z",
+   "why": "no usable source for \"laws increase bribery reporting\""
+  },
+  "sdg-11-5-1": {
+   "n": 1,
+   "at": "2026-12-16T22:03:29.680Z",
+   "why": "no usable source for \"emergency preparedness training disaster response\""
+  },
+  "sdg-13-1-1": {
+   "n": 1,
+   "at": "2026-12-16T22:04:01.245Z",
+   "why": "no usable source for \"resilient infrastructure reduces casualties\""
+  },
+  "sdg-2-2-3": {
+   "n": 1,
+   "at": "2026-12-16T22:04:59.407Z",
+   "why": "no usable source for \"nutrition education improves anaemia outcomes\""
   }
  },
  "declined": {},
@@ -588,5 +673,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-16T21:54:28.208Z"
+ "at": "2026-12-16T22:04:59.407Z"
 }
