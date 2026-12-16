@@ -7,8 +7,8 @@
    "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:mentorship-initiatives-for-female-teachers'"
   },
   "sdg-2-1-2": {
-   "n": 3,
-   "at": "2026-12-16T12:30:34.542Z",
+   "n": 4,
+   "at": "2026-12-16T21:27:46.381Z",
    "why": "no usable source for \"agriculture training enhances food availability\""
   },
   "wb-sn-itk-msfi-zs": {
@@ -72,9 +72,9 @@
    "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 101 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow' | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence"
   },
   "wb-se-prm-cmpt-zs": {
-   "n": 3,
-   "at": "2026-12-16T12:30:39.844Z",
-   "why": "no usable source for \"school meals primary enrollment\""
+   "n": 4,
+   "at": "2026-12-16T21:28:48.079Z",
+   "why": "no usable source for \"teacher training student achievement\""
   },
   "wb-sh-dth-comm-zs": {
    "n": 1,
@@ -82,9 +82,9 @@
    "why": "held back by the test suite: not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:vaccination-programs'"
   },
   "wb-sl-uem-neet-ma-me-zs": {
-   "n": 3,
-   "at": "2026-12-16T12:30:45.385Z",
-   "why": "no usable source for \"job placement youth employment success\""
+   "n": 4,
+   "at": "2026-12-16T21:29:33.806Z",
+   "why": "no usable source for \"mentorship job placement youth employment\""
   },
   "wb-dt-oda-odat-mp-zs": {
    "n": 1,
@@ -107,9 +107,9 @@
    "why": "held back by the test suite: not ok 101 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow'"
   },
   "wb-er-lnd-ptld-zs": {
-   "n": 2,
-   "at": "2026-12-11T03:37:47.800Z",
-   "why": "no usable source for \"protected area expansion ecosystem services\""
+   "n": 3,
+   "at": "2026-12-16T21:30:32.907Z",
+   "why": "no usable source for \"sustainable land use conservation outcomes\""
   },
   "wb-se-pre-tcaq-zs": {
    "n": 1,
@@ -117,24 +117,24 @@
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
   },
   "sdg-6-4-2": {
-   "n": 1,
-   "at": "2026-12-11T03:38:04.275Z",
-   "why": "no usable source for \"efficient irrigation decreases water stress\""
+   "n": 2,
+   "at": "2026-12-16T21:31:13.114Z",
+   "why": "no usable source for \"watershed restoration improves availability\""
   },
   "sdg-15-5-1": {
-   "n": 1,
-   "at": "2026-12-11T03:38:36.954Z",
+   "n": 2,
+   "at": "2026-12-16T21:31:31.036Z",
    "why": "no usable source for \"protected area establishment species protection\""
   },
   "wb-en-atm-pm25-mc-zs": {
-   "n": 1,
-   "at": "2026-12-11T03:39:06.402Z",
-   "why": "no usable source for \"urban green spaces improve air quality\""
+   "n": 2,
+   "at": "2026-12-16T21:32:12.388Z",
+   "why": "no usable source for \"green roofs mitigate urban air pollution\""
   },
   "wb-eg-fec-rnew-zs": {
-   "n": 1,
-   "at": "2026-12-11T03:39:24.505Z",
-   "why": "no usable source for \"solar panel subsidy renewable energy\""
+   "n": 2,
+   "at": "2026-12-16T21:32:53.416Z",
+   "why": "no usable source for \"wind farms boost renewable energy\""
   },
   "wb-iq-cpa-tran-xq": {
    "n": 1,
@@ -166,20 +166,10 @@
    "at": "2026-12-11T03:41:41.231Z",
    "why": "no usable source for \"adult female literacy education outcomes\""
   },
-  "kmc": {
-   "n": 3,
-   "at": "2026-12-16T11:55:08.213Z",
-   "why": "backfill refused: padding phrase \"capacity building\" carries no action"
-  },
   "who-finprotection-imp-prel-level-million": {
-   "n": 2,
-   "at": "2026-12-16T12:30:31.156Z",
+   "n": 3,
+   "at": "2026-12-16T21:27:21.277Z",
    "why": "no usable source for \"expense caps limit financial burden\""
-  },
-  "pph-bundle": {
-   "n": 1,
-   "at": "2026-12-16T11:57:42.020Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
   },
   "tuberculosis-intervention": {
    "n": 1,
@@ -187,14 +177,14 @@
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
   },
   "wb-en-ghg-ch4-zg-ar5": {
-   "n": 1,
-   "at": "2026-12-16T11:58:22.123Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
+   "n": 2,
+   "at": "2026-12-16T21:24:14.826Z",
+   "why": "no usable source for \"leak detection reduces methane loss\""
   },
   "wb-se-pre-tcaq-fe-zs": {
-   "n": 1,
-   "at": "2026-12-16T12:32:22.129Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
+   "n": 2,
+   "at": "2026-12-16T21:24:57.644Z",
+   "why": "no usable source for \"scholarships female teacher education enrollment\""
   },
   "wb-en-ghg-n2o-pi-mt-ce-ar5": {
    "n": 1,
@@ -202,9 +192,9 @@
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
   },
   "wb-bx-trf-pwkr-dt-gd-zs": {
-   "n": 1,
-   "at": "2026-12-16T12:33:17.525Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow'"
+   "n": 2,
+   "at": "2026-12-16T21:29:58.514Z",
+   "why": "no usable source for \"digital payment remittance expansion\""
   }
  },
  "declined": {},
@@ -536,7 +526,17 @@
    "id": "reducing-newborn-deaths",
    "at": "2026-12-01T22:42:41.882Z",
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "kmc",
+   "at": "2026-12-16T21:23:19.001Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "pph-bundle",
+   "at": "2026-12-16T21:23:29.285Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-16T12:33:17.527Z"
+ "at": "2026-12-16T21:32:53.416Z"
 }

@@ -2333,6 +2333,172 @@
      "url": "https://doi.org/10.1016/s0140-6736(12)61728-0"
     }
    ]
+  },
+  "kmc": {
+   "plan": {
+    "makers": [
+     {
+      "name": "Medecins Sans Frontieres",
+      "role": "provides kangaroo mother care training and equipment",
+      "where": "various countries",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "UNICEF supply chain",
+      "role": "distributes kangaroo mother care equipment and materials",
+      "where": "globally",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "Local health workers trained by the WHO",
+      "role": "provide kangaroo mother care services",
+      "where": "health facilities in Ghana, India, Malawi, Nigeria and Tanzania",
+      "status": "piloting",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "UNICEF",
+      "share": "20% of costs",
+      "mechanism": "grants to support kangaroo mother care programs through their Maternal and Newborn Health Initiative"
+     },
+     {
+      "payer": "National health insurance schemes",
+      "share": "80% of costs",
+      "mechanism": "reimbursement to health facilities"
+     }
+    ],
+    "unit_cost": {
+     "usd": 12.5,
+     "per": "per baby cared for, including training and equipment",
+     "basis": "estimate: 10 USD training by UNICEF + 2.5 USD equipment from WHO",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "Mandate kangaroo mother care as a standard procedure for small babies in all healthcare facilities",
+      "authority": "World Health Organization (WHO)",
+      "instrument": "Guideline on kangaroo mother care",
+      "status": "in force somewhere"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "WHO",
+      "where": "Ghana, India, Malawi, Nigeria and Tanzania",
+      "what": "supports kangaroo mother care programs",
+      "source": 0
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-3",
+      "action": "Develop and distribute kangaroo mother care training materials to local health workers through the World Health Organization's regional offices",
+      "owner": "UNICEF"
+     },
+     {
+      "when": "months 3-9",
+      "action": "Conduct on-site training sessions for 1000 local health workers in kangaroo mother care techniques, facilitated by the United Nations Population Fund",
+      "owner": "World Health Organization"
+     },
+     {
+      "when": "months 9-18",
+      "action": "Monitor and evaluate the implementation of kangaroo mother care in participating health facilities, led by the Médecins Sans Frontières research team",
+      "owner": "Médecins Sans Frontières"
+     }
+    ]
+   },
+   "plan_sources": []
+  },
+  "pph-bundle": {
+   "plan": {
+    "makers": [
+     {
+      "name": "Medtronic",
+      "role": "manufactures and supplies calibrated drapes for measuring blood loss",
+      "where": "US and China factories, shipped worldwide",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "UNICEF Supply Division",
+      "role": "procures and supplies medical equipment to low-income countries",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "Ministry of Health community health worker programme",
+      "role": "provides maternal health services in public hospitals",
+      "where": "low-income countries",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "national Ministry of Health",
+      "share": "80% of procurement cost",
+      "mechanism": "annual budget allocation"
+     },
+     {
+      "payer": "global health partnerships",
+      "share": "20% of procurement cost",
+      "mechanism": "grant funding"
+     }
+    ],
+    "unit_cost": {
+     "usd": 5,
+     "per": "per calibrated drape",
+     "basis": "estimate: 2 USD drape + 3 USD shipping",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "Mandatory implementation of calibrated drapes for measuring blood loss during childbirth must be enforced in all healthcare facilities",
+      "authority": "US Department of Health and Human Services",
+      "instrument": "Maternal Health Care Regulation Act",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "USAID Maternal and Child Survival Program",
+      "where": "low-income countries",
+      "what": "supports maternal health services including postpartum hemorrhage prevention",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Procure and distribute 100,000 calibrated drapes to public hospitals in target countries",
+      "owner": "UNICEF Supply Division"
+     },
+     {
+      "when": "months 6-12",
+      "action": "Train 1,000 community health workers on use of calibrated drapes and management of postpartum hemorrhage",
+      "owner": "Ministry of Health community health worker programme"
+     },
+     {
+      "when": "months 12-24",
+      "action": "Evaluate reduction in maternal deaths from postpartum hemorrhage in intervention hospitals compared to control hospitals",
+      "owner": "independent evaluator"
+     }
+    ]
+   },
+   "plan_sources": []
   }
  },
  "solutions": [
