@@ -172,24 +172,9 @@
    "why": "no usable source for \"adult female literacy education outcomes\""
   },
   "kmc": {
-   "n": 2,
-   "at": "2026-12-15T23:45:43.629Z",
-   "why": "backfill refused: plan.steps needs at least three dated steps"
-  },
-  "pph-bundle": {
-   "n": 1,
-   "at": "2026-12-15T23:47:44.645Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
-  },
-  "tuberculosis-intervention": {
-   "n": 1,
-   "at": "2026-12-15T23:48:04.137Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
-  },
-  "wb-en-ghg-ch4-zg-ar5": {
-   "n": 1,
-   "at": "2026-12-15T23:48:24.961Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
+   "n": 3,
+   "at": "2026-12-16T11:55:08.213Z",
+   "why": "backfill refused: padding phrase \"capacity building\" carries no action"
   },
   "wb-se-pre-tcaq-fe-zs": {
    "n": 1,
@@ -205,6 +190,21 @@
    "n": 1,
    "at": "2026-12-16T01:19:00.653Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow' | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording"
+  },
+  "pph-bundle": {
+   "n": 1,
+   "at": "2026-12-16T11:57:42.020Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
+  },
+  "tuberculosis-intervention": {
+   "n": 1,
+   "at": "2026-12-16T11:58:01.819Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
+  },
+  "wb-en-ghg-ch4-zg-ar5": {
+   "n": 1,
+   "at": "2026-12-16T11:58:22.123Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |-"
   }
  },
  "declined": {},
@@ -538,5 +538,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-16T01:19:00.655Z"
+ "at": "2026-12-16T11:58:22.128Z"
 }
