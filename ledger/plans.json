@@ -745,6 +745,1086 @@
    "n": 1,
    "at": "2026-12-17T02:04:35.088Z",
    "why": "no candidate had usable sources"
+  },
+  "wb-sh-dyn-aids-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:27:35.534Z",
+   "why": "no usable source for \"condom use reduces HIV prevalence\""
+  },
+  "wb-en-ghg-all-pc-ce-ar5": {
+   "n": 1,
+   "at": "2026-12-17T02:27:39.021Z",
+   "why": "no usable source for \"energy efficiency standards co2 reduction\""
+  },
+  "wb-sh-dth-1519": {
+   "n": 1,
+   "at": "2026-12-17T02:27:41.684Z",
+   "why": "no usable source for \"life skills training adolescent mortality\""
+  },
+  "wb-sh-hiv-1524-ma-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:27:44.636Z",
+   "why": "no usable source for \"antiretroviral therapy HIV transmission prevention\""
+  },
+  "wb-en-ghg-n2o-ic-mt-ce-ar5": {
+   "n": 1,
+   "at": "2026-12-17T02:27:48.102Z",
+   "why": "no usable source for \"combustion optimization reduces N2O emissions\""
+  },
+  "wb-se-sec-tcaq-ma-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:27:50.600Z",
+   "why": "no usable source for \"male teacher recruitment incentives education\""
+  },
+  "who-ncd-hyp-prevalence-c": {
+   "n": 1,
+   "at": "2026-12-17T02:27:53.105Z",
+   "why": "no usable source for \"physical activity hypertension management\""
+  },
+  "wb-en-ghg-n2o-bu-mt-ce-ar5": {
+   "n": 1,
+   "at": "2026-12-17T02:27:55.697Z",
+   "why": "no usable source for \"renewable energy lowers N2O emissions\""
+  },
+  "wb-se-sec-enrr": {
+   "n": 1,
+   "at": "2026-12-17T02:27:58.534Z",
+   "why": "no usable source for \"teacher training secondary education enrollment\""
+  },
+  "who-whs4-100": {
+   "n": 1,
+   "at": "2026-12-17T02:28:00.891Z",
+   "why": "no usable source for \"community vaccination campaigns dtp3 rates\""
+  },
+  "wb-en-ghg-co2-pc-ce-ar5": {
+   "n": 1,
+   "at": "2026-12-17T02:28:03.159Z",
+   "why": "no usable source for \"carbon pricing mechanisms co2 emissions\""
+  },
+  "wb-se-ter-enrr": {
+   "n": 1,
+   "at": "2026-12-17T02:28:05.698Z",
+   "why": "no usable source for \"financial aid counseling boosts college enrollment\""
+  },
+  "who-whs8-110": {
+   "n": 1,
+   "at": "2026-12-17T02:28:08.343Z",
+   "why": "no usable source for \"community health workers vaccine coverage\""
+  },
+  "wb-en-ghg-co2-lu-df-mt-ce-ar5": {
+   "n": 1,
+   "at": "2026-12-17T02:28:11.777Z",
+   "why": "no usable source for \"agroforestry mitigates climate change\""
+  },
+  "wb-se-sec-cmpt-lo-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:28:14.109Z",
+   "why": "no usable source for \"school meals education completion\""
+  },
+  "wb-sh-imm-meas": {
+   "n": 1,
+   "at": "2026-12-17T02:28:17.811Z",
+   "why": "no usable source for \"health worker training immunization\""
+  },
+  "wb-en-ghg-ch4-bu-mt-ce-ar5": {
+   "n": 1,
+   "at": "2026-12-17T02:28:20.097Z",
+   "why": "no usable source for \"renewable energy methane emission reduction\""
+  },
+  "wb-se-sec-tcaq-lo-ma-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:28:23.265Z",
+   "why": "no usable source for \"teacher recruitment incentives male teachers\""
+  },
+  "wb-sp-dyn-cdrt-in": {
+   "n": 1,
+   "at": "2026-12-17T02:28:25.971Z",
+   "why": "no usable source for \"maternal child health mortality decrease\""
+  },
+  "wb-eg-cft-accs-ru-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:28:29.703Z",
+   "why": "no usable source for \"LPG subsidies increase clean fuel adoption\""
+  },
+  "wb-se-adt-litr-ma-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:28:32.496Z",
+   "why": "no usable source for \"community based literacy education\""
+  },
+  "wb-sh-imm-idpt": {
+   "n": 1,
+   "at": "2026-12-17T02:28:36.832Z",
+   "why": "no usable source for \"mobile clinics vaccination uptake\""
+  },
+  "wb-eg-cft-accs-ur-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:28:39.045Z",
+   "why": "no usable source for \"biogas plants reduce emissions\""
+  },
+  "wb-se-sec-nenr": {
+   "n": 1,
+   "at": "2026-12-17T02:28:42.045Z",
+   "why": "no usable source for \"teacher training student outcomes\""
+  },
+  "who-finprotection-imp-np-365-level-million": {
+   "n": 1,
+   "at": "2026-12-17T02:28:44.534Z",
+   "why": "no usable source for \"microinsurance improves financial protection\""
+  },
+  "wb-eg-cft-accs-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:28:47.817Z",
+   "why": "no usable source for \"improved cookstove reduced indoor pollution\""
+  },
+  "wb-sh-dyn-1519": {
+   "n": 1,
+   "at": "2026-12-17T02:28:50.837Z",
+   "why": "no usable source for \"life skills education reduce adolescent mortality\""
+  },
+  "who-whosis-000002": {
+   "n": 1,
+   "at": "2026-12-17T02:28:53.887Z",
+   "why": "no usable source for \"healthcare access increases healthy life\""
+  },
+  "wb-se-prm-tcaq-ma-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:28:57.326Z",
+   "why": "no usable source for \"male teacher mentorship programs effectiveness\""
+  },
+  "who-whosis-000007": {
+   "n": 1,
+   "at": "2026-12-17T02:28:59.567Z",
+   "why": "no usable source for \"community programs healthy life expectancy\""
+  },
+  "wb-se-adt-litr-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:29:01.851Z",
+   "why": "no usable source for \"community literacy programs effectiveness\""
+  },
+  "who-whosis-000015": {
+   "n": 1,
+   "at": "2026-12-17T02:29:04.063Z",
+   "why": "no usable source for \"geriatric care coordination mortality rates\""
+  },
+  "wb-sh-dyn-1014": {
+   "n": 1,
+   "at": "2026-12-17T02:29:06.434Z",
+   "why": "no usable source for \"violence prevention reduces adolescent deaths\""
+  },
+  "who-whosis-000001": {
+   "n": 1,
+   "at": "2026-12-17T02:29:08.728Z",
+   "why": "no usable source for \"prenatal care improves birth outcomes\""
+  },
+  "wb-sh-dth-0509": {
+   "n": 1,
+   "at": "2026-12-17T02:29:11.063Z",
+   "why": "no usable source for \"community education support child health\""
+  },
+  "who-nutrition-anaemia-children-num": {
+   "n": 1,
+   "at": "2026-12-17T02:29:13.784Z",
+   "why": "no usable source for \"malaria control reduces child anaemia\""
+  },
+  "wb-se-adt-1524-lt-ma-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:29:16.179Z",
+   "why": "no usable source for \"youth mentorship literacy improvement\""
+  },
+  "wb-sp-dyn-le00-in": {
+   "n": 1,
+   "at": "2026-12-17T02:29:18.726Z",
+   "why": "no usable source for \"health education life expectancy\""
+  },
+  "wb-sh-dyn-0509": {
+   "n": 1,
+   "at": "2026-12-17T02:29:21.632Z",
+   "why": "no usable source for \"School health improves child survival\""
+  },
+  "who-nutoverweightnum": {
+   "n": 1,
+   "at": "2026-12-17T02:29:24.153Z",
+   "why": "no usable source for \"community healthy eating child overweight\""
+  },
+  "wb-se-adt-1524-lt-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:29:26.924Z",
+   "why": "no usable source for \"mobile libraries youth literacy improvement\""
+  },
+  "who-nutrition-anaemia-pregnant-num": {
+   "n": 1,
+   "at": "2026-12-17T02:29:29.344Z",
+   "why": "no usable source for \"prenatal care improves maternal health\""
+  },
+  "wb-se-adt-1524-lt-fe-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:29:31.969Z",
+   "why": "no usable source for \"cash transfers female education attendance\""
+  },
+  "wb-sh-h2o-smdw-ur-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:29:34.186Z",
+   "why": "no usable source for \"household water filter safe drinking\""
+  },
+  "wb-se-pre-enrr": {
+   "n": 1,
+   "at": "2026-12-17T02:29:36.811Z",
+   "why": "no usable source for \"parent education child enrollment\""
+  },
+  "who-whs2-131": {
+   "n": 1,
+   "at": "2026-12-17T02:29:39.328Z",
+   "why": "no usable source for \"healthy diet NCD prevention strategies\""
+  },
+  "wb-se-prm-rept-ma-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:29:41.801Z",
+   "why": "no usable source for \"engagement strategies reduce repeaters\""
+  },
+  "who-ncd-hyp-prevalence-a": {
+   "n": 1,
+   "at": "2026-12-17T02:29:44.845Z",
+   "why": "no usable source for \"salt reduction decreases blood pressure\""
+  },
+  "wb-se-prm-rept-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:29:47.431Z",
+   "why": "no usable source for \"personalized learning reduces grade repetition\""
+  },
+  "who-lbw-prevalence": {
+   "n": 1,
+   "at": "2026-12-17T02:29:53.122Z",
+   "why": "no usable source for \"smoking cessation low birth weight\""
+  },
+  "wb-se-prm-rept-fe-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:29:55.601Z",
+   "why": "no usable source for \"summer bridge female education repeaters\""
+  },
+  "wb-sh-sta-brtw-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:29:57.950Z",
+   "why": "no usable source for \"smoking cessation low birthweight prevention\""
+  },
+  "wb-se-lpv-prim-fe": {
+   "n": 1,
+   "at": "2026-12-17T02:30:00.560Z",
+   "why": "no usable source for \"girls education literacy outcomes\""
+  },
+  "who-nutrition-anaemia-pregnant-prev": {
+   "n": 1,
+   "at": "2026-12-17T02:30:02.642Z",
+   "why": "no usable source for \"fortified food distribution anaemia decrease\""
+  },
+  "wb-se-lpv-prim-ma": {
+   "n": 1,
+   "at": "2026-12-17T02:30:05.378Z",
+   "why": "no usable source for \"catch up literacy skills\""
+  },
+  "wb-sp-dyn-amrt-fe": {
+   "n": 1,
+   "at": "2026-12-17T02:30:07.783Z",
+   "why": "no usable source for \"maternal healthcare reduces adult female mortality\""
+  },
+  "wb-se-prm-enrr": {
+   "n": 1,
+   "at": "2026-12-17T02:30:11.144Z",
+   "why": "no usable source for \"teacher training primary education enrollment\""
+  },
+  "wb-sh-dth-ncom-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:30:13.667Z",
+   "why": "no usable source for \"hypertension management reduces stroke risk\""
+  },
+  "sdg-4-1-2": {
+   "n": 1,
+   "at": "2026-12-17T02:30:15.908Z",
+   "why": "no usable source for \"school feeding education completion\""
+  },
+  "wb-sp-dyn-amrt-ma": {
+   "n": 1,
+   "at": "2026-12-17T02:30:21.425Z",
+   "why": "no usable source for \"cessation programs decrease male deaths\""
+  },
+  "sdg-4-1-1": {
+   "n": 1,
+   "at": "2026-12-17T02:30:23.816Z",
+   "why": "no usable source for \"personalized learning improves math outcomes\""
+  },
+  "who-uhc-sci-capacity": {
+   "n": 1,
+   "at": "2026-12-17T02:30:26.003Z",
+   "why": "no usable source for \"primary care upgrades enhance service capacity\""
+  },
+  "sdg-4-6-1": {
+   "n": 1,
+   "at": "2026-12-17T02:30:28.158Z",
+   "why": "no usable source for \"volunteer tutoring literacy rates\""
+  },
+  "wb-sh-anm-chld-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:30:30.576Z",
+   "why": "no usable source for \"micronutrient powder reduces child anemia\""
+  },
+  "who-ncd-hyp-control-a": {
+   "n": 1,
+   "at": "2026-12-17T02:30:33.159Z",
+   "why": "no usable source for \"medication adherence improves hypertension\""
+  },
+  "who-whs4-117": {
+   "n": 1,
+   "at": "2026-12-17T02:30:35.959Z",
+   "why": "no usable source for \"health worker training hepatitis B vaccination\""
+  },
+  "who-nutrition-anaemia-children-prev": {
+   "n": 1,
+   "at": "2026-12-17T02:30:39.193Z",
+   "why": "no usable source for \"micronutrient powder anaemia treatment\""
+  },
+  "who-ncd-hyp-treatment-a": {
+   "n": 1,
+   "at": "2026-12-17T02:30:42.744Z",
+   "why": "no usable source for \"community programs improve hypertension control\""
+  },
+  "sdg-3-b-1": {
+   "n": 1,
+   "at": "2026-12-17T02:30:45.933Z",
+   "why": "no usable source for \"mobile vaccination clinics vaccine uptake\""
+  },
+  "who-ncd-hyp-control-c": {
+   "n": 1,
+   "at": "2026-12-17T02:30:48.376Z",
+   "why": "no usable source for \"medication adherence improves hypertension\""
+  },
+  "who-uhc-sci-ncd": {
+   "n": 1,
+   "at": "2026-12-17T02:30:51.787Z",
+   "why": "no usable source for \"primary healthcare noncommunicable services\""
+  },
+  "who-ghed-oopsche-sha2011": {
+   "n": 1,
+   "at": "2026-12-17T02:30:54.853Z",
+   "why": "no usable source for \"government subsidies decrease health expenditure\""
+  },
+  "sdg-3-8-1": {
+   "n": 1,
+   "at": "2026-12-17T02:30:59.755Z",
+   "why": "no usable source for \"mobile clinics enhance healthcare coverage\""
+  },
+  "who-uhc-index-reported": {
+   "n": 1,
+   "at": "2026-12-17T02:31:03.090Z",
+   "why": "no usable source for \"mobile clinics expand health services\""
+  },
+  "wb-sh-dyn-ncom-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:31:05.890Z",
+   "why": "no usable source for \"tobacco control chronic disease prevention\""
+  },
+  "who-ncd-hyp-treatment-c": {
+   "n": 1,
+   "at": "2026-12-17T02:31:09.152Z",
+   "why": "no usable source for \"lifestyle interventions hypertension reduction\""
+  },
+  "who-whosis-000004": {
+   "n": 1,
+   "at": "2026-12-17T02:31:12.263Z",
+   "why": "no usable source for \"vaccination programs reduce mortality\""
+  },
+  "who-whs4-543": {
+   "n": 1,
+   "at": "2026-12-17T02:31:15.879Z",
+   "why": "no usable source for \"community health workers BCG immunization\""
+  },
+  "wb-sh-sta-stnt-me-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:31:18.687Z",
+   "why": "no usable source for \"nutrition education reduces child stunting\""
+  },
+  "who-nutstuntingprev": {
+   "n": 1,
+   "at": "2026-12-17T02:31:20.912Z",
+   "why": "no usable source for \"nutrition education child stunting\""
+  },
+  "who-malaria-est-mortality": {
+   "n": 1,
+   "at": "2026-12-17T02:31:23.544Z",
+   "why": "no usable source for \"artemisinin therapy reduces malaria deaths\""
+  },
+  "who-nutrition-wh-2": {
+   "n": 1,
+   "at": "2026-12-17T02:31:26.662Z",
+   "why": "no usable source for \"breastfeeding reduces child malnutrition\""
+  },
+  "who-nutwastingprev": {
+   "n": 1,
+   "at": "2026-12-17T02:31:29.407Z",
+   "why": "no usable source for \"community management reduces child malnutrition\""
+  },
+  "who-lbw-number": {
+   "n": 1,
+   "at": "2026-12-17T02:31:33.460Z",
+   "why": "no usable source for \"smoking cessation pregnancy birth weight\""
+  },
+  "wb-sh-sta-traf-p5": {
+   "n": 1,
+   "at": "2026-12-17T02:31:36.856Z",
+   "why": "no usable source for \"driver training decreases road accidents\""
+  },
+  "wb-sh-sta-wast-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:31:39.651Z",
+   "why": "no usable source for \"micronutrient supplementation child growth outcomes\""
+  },
+  "wb-sh-xpd-oopc-ch-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:31:41.877Z",
+   "why": "no usable source for \"public health subsidies decrease expenditure\""
+  },
+  "wb-sp-dyn-to65-ma-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:31:45.800Z",
+   "why": "no usable source for \"healthcare access increases longevity\""
+  },
+  "who-sdgpoison": {
+   "n": 1,
+   "at": "2026-12-17T02:31:48.621Z",
+   "why": "no usable source for \"public awareness reduces poisoning deaths\""
+  },
+  "who-vaccinecoverage-dtp1": {
+   "n": 1,
+   "at": "2026-12-17T02:31:51.082Z",
+   "why": "no usable source for \"community health workers dtp1 immunization\""
+  },
+  "who-nutsevwastingprev": {
+   "n": 1,
+   "at": "2026-12-17T02:31:54.818Z",
+   "why": "no usable source for \"breastfeeding promotion child nutrition outcomes\""
+  },
+  "sdg-3-8-2": {
+   "n": 1,
+   "at": "2026-12-17T02:31:57.639Z",
+   "why": "no usable source for \"community health centers reduce household health spending\""
+  },
+  "who-ncd-hyp-diagnosis-a": {
+   "n": 1,
+   "at": "2026-12-17T02:32:00.242Z",
+   "why": "no usable source for \"lifestyle programs hypertension management\""
+  },
+  "wb-sh-svr-wast-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:32:02.713Z",
+   "why": "no usable source for \"micronutrient supplementation child wasting reduction\""
+  },
+  "wb-sp-dyn-to65-fe-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:32:05.019Z",
+   "why": "no usable source for \"health education women survival rates\""
+  },
+  "who-childmort-deaths-10to14": {
+   "n": 1,
+   "at": "2026-12-17T02:32:07.357Z",
+   "why": "no usable source for \"prevention reduces adolescent injury\""
+  },
+  "wb-sh-sta-suic-ma-p5": {
+   "n": 1,
+   "at": "2026-12-17T02:32:09.707Z",
+   "why": "no usable source for \"outreach programs prevent suicides\""
+  },
+  "who-ncd-hyp-diagnosis-c": {
+   "n": 1,
+   "at": "2026-12-17T02:32:12.271Z",
+   "why": "no usable source for \"lifestyle intervention hypertension management\""
+  },
+  "who-finprotection-imp-np-365-level-sh": {
+   "n": 1,
+   "at": "2026-12-17T02:32:15.187Z",
+   "why": "no usable source for \"microfinance improves health outcomes\""
+  },
+  "who-rs-198": {
+   "n": 1,
+   "at": "2026-12-17T02:32:17.684Z",
+   "why": "no usable source for \"road safety training reduces accidents\""
+  },
+  "who-mdg-0000000029": {
+   "n": 1,
+   "at": "2026-12-17T02:32:20.387Z",
+   "why": "no usable source for \"VCT reduces HIV risk behavior\""
+  },
+  "wb-sh-dyn-nmrt": {
+   "n": 1,
+   "at": "2026-12-17T02:32:22.774Z",
+   "why": "no usable source for \"skilled birth attendance neonatal outcomes\""
+  },
+  "who-mh-12": {
+   "n": 1,
+   "at": "2026-12-17T02:32:25.244Z",
+   "why": "no usable source for \"DBT prevents suicidal attempts\""
+  },
+  "who-nut-bf-ebf-numth": {
+   "n": 1,
+   "at": "2026-12-17T02:32:27.778Z",
+   "why": "no usable source for \"lactation consultant exclusive breastfeeding duration\""
+  },
+  "sdg-3-4-2": {
+   "n": 1,
+   "at": "2026-12-17T02:32:31.302Z",
+   "why": "no usable source for \"Means restriction lowers suicide rates\""
+  },
+  "wb-sh-sta-suic-p5": {
+   "n": 1,
+   "at": "2026-12-17T02:32:33.683Z",
+   "why": "no usable source for \"means restriction education suicide rates\""
+  },
+  "who-whosis-000014": {
+   "n": 1,
+   "at": "2026-12-17T02:32:36.259Z",
+   "why": "no usable source for \"umbilical cord prolapse stillbirth\""
+  },
+  "who-mdg-0000000020": {
+   "n": 1,
+   "at": "2026-12-17T02:32:38.899Z",
+   "why": "no usable source for \"contact tracing reduces tuberculosis spread\""
+  },
+  "who-tb-c-dst-rlt-ret-pct": {
+   "n": 1,
+   "at": "2026-12-17T02:32:41.268Z",
+   "why": "no usable source for \"multidrug resistant tuberculosis prevention strategies\""
+  },
+  "wb-sp-dyn-imrt-in": {
+   "n": 1,
+   "at": "2026-12-17T02:32:43.529Z",
+   "why": "no usable source for \"skilled birth attendance infant mortality\""
+  },
+  "who-nutstuntingnum": {
+   "n": 1,
+   "at": "2026-12-17T02:32:45.947Z",
+   "why": "no usable source for \"nutrition education prevents child stunting\""
+  },
+  "wb-sh-alc-pcap-ma-li": {
+   "n": 1,
+   "at": "2026-12-17T02:32:48.058Z",
+   "why": "no usable source for \"motivational interviewing alcohol consumption\""
+  },
+  "wb-sh-tbs-cure-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:32:50.731Z",
+   "why": "no usable source for \"community based DOTS tuberculosis outcomes\""
+  },
+  "wb-sh-alc-pcap-li": {
+   "n": 1,
+   "at": "2026-12-17T02:32:53.061Z",
+   "why": "no usable source for \"alcohol taxation consumption decrease\""
+  },
+  "who-uhc-sci-infect": {
+   "n": 1,
+   "at": "2026-12-17T02:32:55.313Z",
+   "why": "no usable source for \"campaigns increase infectious disease awareness\""
+  },
+  "who-nutwastingnum": {
+   "n": 1,
+   "at": "2026-12-17T02:32:57.804Z",
+   "why": "no usable source for \"Breastfeeding improves child survival rates\""
+  },
+  "wb-sh-dyn-mort": {
+   "n": 1,
+   "at": "2026-12-17T02:33:00.758Z",
+   "why": "no usable source for \"breastfeeding reduces infant mortality rates\""
+  },
+  "sdg-3-3-2": {
+   "n": 1,
+   "at": "2026-12-17T02:33:03.091Z",
+   "why": "no usable source for \"contact tracing reduces tuberculosis spread\""
+  },
+  "wb-sh-tbs-incd": {
+   "n": 1,
+   "at": "2026-12-17T02:33:05.443Z",
+   "why": "no usable source for \"contact tracing reduces TB transmission\""
+  },
+  "wb-sh-sta-suic-fe-p5": {
+   "n": 1,
+   "at": "2026-12-17T02:33:09.081Z",
+   "why": "no usable source for \"mental health first aid reduces suicide\""
+  },
+  "wb-sh-prv-smok-ma": {
+   "n": 1,
+   "at": "2026-12-17T02:33:12.149Z",
+   "why": "no usable source for \"school programs prevent smoking\""
+  },
+  "who-finprotection-imp-np-310-level-million": {
+   "n": 1,
+   "at": "2026-12-17T02:33:15.587Z",
+   "why": "no usable source for \"microinsurance improves financial protection\""
+  },
+  "who-mdg-0000000026": {
+   "n": 1,
+   "at": "2026-12-17T02:33:17.658Z",
+   "why": "no usable source for \"prenatal care services maternal mortality\""
+  },
+  "wb-sh-sta-mmrt": {
+   "n": 1,
+   "at": "2026-12-17T02:33:20.095Z",
+   "why": "no usable source for \"emergency obstetric care maternal mortality\""
+  },
+  "wb-sh-h2o-basw-ur-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:33:23.167Z",
+   "why": "no usable source for \"household water treatment safe drinking water\""
+  },
+  "wb-sh-alc-pcap-fe-li": {
+   "n": 1,
+   "at": "2026-12-17T02:33:25.452Z",
+   "why": "no usable source for \"school programs prevent alcohol misuse\""
+  },
+  "who-nutsevwastingnum": {
+   "n": 1,
+   "at": "2026-12-17T02:33:28.050Z",
+   "why": "no usable source for \"community management acute malnutrition\""
+  },
+  "who-nutunderweightprev": {
+   "n": 1,
+   "at": "2026-12-17T02:33:30.259Z",
+   "why": "no usable source for \"community nutrition programs child underweight\""
+  },
+  "wb-sh-imm-hepb": {
+   "n": 1,
+   "at": "2026-12-17T02:33:32.675Z",
+   "why": "no usable source for \"immunization rates among infants\""
+  },
+  "wb-sh-sta-maln-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:33:35.019Z",
+   "why": "no usable source for \"community nutrition programs child underweight reduction\""
+  },
+  "who-m-est-tob-curr-std": {
+   "n": 1,
+   "at": "2026-12-17T02:33:37.402Z",
+   "why": "no usable source for \"media campaigns smoking cessation\""
+  },
+  "wb-sh-sta-smss-ur-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:33:39.708Z",
+   "why": "no usable source for \"on site sanitation upgrades\""
+  },
+  "wb-sh-sta-pois-p5-fe": {
+   "n": 1,
+   "at": "2026-12-17T02:33:42.455Z",
+   "why": "no usable source for \"medication safety education reduces poisoning\""
+  },
+  "who-nut-bf-ebf": {
+   "n": 1,
+   "at": "2026-12-17T02:33:44.895Z",
+   "why": "no usable source for \"prenatal breastfeeding education exclusive breastfeeding duration\""
+  },
+  "wb-sh-prv-smok": {
+   "n": 1,
+   "at": "2026-12-17T02:33:49.114Z",
+   "why": "no usable source for \"nicotine replacement therapy smoking\""
+  },
+  "who-tb-c-tbhiv-tsr": {
+   "n": 1,
+   "at": "2026-12-17T02:33:51.696Z",
+   "why": "no usable source for \"ART TB treatment success rates\""
+  },
+  "wb-sh-h2o-smdw-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:33:54.587Z",
+   "why": "no usable source for \"household water treatment safe drinking\""
+  },
+  "who-wsh-water-safely-managed": {
+   "n": 1,
+   "at": "2026-12-17T02:33:57.383Z",
+   "why": "no usable source for \"household water filters health outcomes\""
+  },
+  "who-vaccinecoverage-yfv": {
+   "n": 1,
+   "at": "2026-12-17T02:34:00.282Z",
+   "why": "no usable source for \"community based yellow fever vaccination\""
+  },
+  "wb-sh-dth-nmrt": {
+   "n": 1,
+   "at": "2026-12-17T02:34:03.311Z",
+   "why": "no usable source for \"prenatal corticosteroids reduce neonatal mortality\""
+  },
+  "wb-sh-dth-injr-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:34:05.380Z",
+   "why": "no usable source for \"violence prevention programs reduce deaths\""
+  },
+  "who-childmort-mortality-10to14": {
+   "n": 1,
+   "at": "2026-12-17T02:34:07.614Z",
+   "why": "no usable source for \"nutrition education improves child health\""
+  },
+  "wb-sh-sta-pois-p5": {
+   "n": 1,
+   "at": "2026-12-17T02:34:10.023Z",
+   "why": "no usable source for \"regulating toxic substances reduces poisoning\""
+  },
+  "wb-sh-dth-imrt": {
+   "n": 1,
+   "at": "2026-12-17T02:34:12.237Z",
+   "why": "no usable source for \"vaccination infant mortality reduction\""
+  },
+  "who-wsh-sanitation-safely-managed": {
+   "n": 1,
+   "at": "2026-12-17T02:34:15.126Z",
+   "why": "no usable source for \"subsidized latrine use sanitation services\""
+  },
+  "wb-sh-sta-smss-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:34:19.837Z",
+   "why": "no usable source for \"subsidized latrines sanitation access\""
+  },
+  "wb-sh-sta-smss-ru-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:34:23.405Z",
+   "why": "no usable source for \"subsidized latrine use rates\""
+  },
+  "wb-sp-ado-tfrt": {
+   "n": 1,
+   "at": "2026-12-17T02:34:25.704Z",
+   "why": "no usable source for \"family planning adolescent fertility outcomes\""
+  },
+  "wb-sh-h2o-smdw-ru-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:34:28.064Z",
+   "why": "no usable source for \"well drilling rural water quality\""
+  },
+  "wb-sh-dth-mort": {
+   "n": 1,
+   "at": "2026-12-17T02:34:30.290Z",
+   "why": "no usable source for \"imci reduces under five mortality\""
+  },
+  "who-nutunderweightnum": {
+   "n": 1,
+   "at": "2026-12-17T02:34:33.129Z",
+   "why": "no usable source for \"community nutrition programs underweight children\""
+  },
+  "wb-sh-sta-pois-p5-ma": {
+   "n": 1,
+   "at": "2026-12-17T02:34:36.691Z",
+   "why": "no usable source for \"medication lockboxes prevent overdose deaths\""
+  },
+  "who-sdgpm25": {
+   "n": 1,
+   "at": "2026-12-17T02:34:39.961Z",
+   "why": "no usable source for \"congestion charging decreases urban PM2.5\""
+  },
+  "who-hiv-0000000021": {
+   "n": 1,
+   "at": "2026-12-17T02:34:44.664Z",
+   "why": "no usable source for \"HIV testing pregnant women prevention\""
+  },
+  "wb-sh-mmr-dths": {
+   "n": 1,
+   "at": "2026-12-17T02:34:47.160Z",
+   "why": "no usable source for \"emergency obstetric care maternal mortality\""
+  },
+  "who-mort-maternalnum": {
+   "n": 1,
+   "at": "2026-12-17T02:34:49.958Z",
+   "why": "no usable source for \"emergency obstetric care maternal outcomes\""
+  },
+  "who-sdghpvreceived": {
+   "n": 1,
+   "at": "2026-12-17T02:34:52.615Z",
+   "why": "no usable source for \"education campaigns HPV vaccination\""
+  },
+  "wb-sh-hiv-1524-fe-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:34:56.599Z",
+   "why": "no usable source for \"sex education HIV risk behaviors\""
+  },
+  "who-tb-e-mort-exc-tbhiv-num": {
+   "n": 1,
+   "at": "2026-12-17T02:34:59.198Z",
+   "why": "no usable source for \"community based DOTS improves treatment outcomes\""
+  },
+  "who-finprotection-imp-np-310-level-sh": {
+   "n": 1,
+   "at": "2026-12-17T02:35:01.909Z",
+   "why": "no usable source for \"microfinance improves health outcomes\""
+  },
+  "who-phe-hhair-pop-clean-fuels": {
+   "n": 1,
+   "at": "2026-12-17T02:35:04.575Z",
+   "why": "no usable source for \"biogas plants decrease household pollution\""
+  },
+  "sdg-3-3-5": {
+   "n": 1,
+   "at": "2026-12-17T02:35:08.281Z",
+   "why": "no usable source for \"water sanitation hygiene tropical disease\""
+  },
+  "who-sdgntdtreatment": {
+   "n": 1,
+   "at": "2026-12-17T02:35:10.665Z",
+   "why": "no usable source for \"vector control programs NTD transmission\""
+  },
+  "wb-sh-hiv-pmtc-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:35:13.345Z",
+   "why": "no usable source for \"HIV testing pregnant women rates\""
+  },
+  "sdg-3-9-3": {
+   "n": 1,
+   "at": "2026-12-17T02:35:16.029Z",
+   "why": "no usable source for \"poisoning prevention awareness campaigns effective\""
+  },
+  "wb-sh-mmr-risk-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:35:18.643Z",
+   "why": "no usable source for \"emergency obstetric care maternal mortality\""
+  },
+  "wb-sh-mmr-risk": {
+   "n": 1,
+   "at": "2026-12-17T02:35:20.878Z",
+   "why": "no usable source for \"emergency obstetric care maternal outcomes\""
+  },
+  "wb-sh-h2o-basw-ru-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:35:23.473Z",
+   "why": "no usable source for \"water well construction rural\""
+  },
+  "wb-sh-prv-smok-fe": {
+   "n": 1,
+   "at": "2026-12-17T02:35:26.680Z",
+   "why": "no usable source for \"mass media smoking cessation women\""
+  },
+  "who-wsh-water-basic": {
+   "n": 1,
+   "at": "2026-12-17T02:35:29.518Z",
+   "why": "no usable source for \"household water filters reduce diarrhea incidence\""
+  },
+  "wb-sh-h2o-basw-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:35:31.918Z",
+   "why": "no usable source for \"water wells construction drinking water\""
+  },
+  "wb-sh-sta-hygn-ur-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:35:34.273Z",
+   "why": "no usable source for \"urban water expansion improves hygiene\""
+  },
+  "who-hiv-0000000024": {
+   "n": 1,
+   "at": "2026-12-17T02:35:36.825Z",
+   "why": "no usable source for \"pediatric ART clinics treatment coverage\""
+  },
+  "who-vaccinecoverage-mena-c": {
+   "n": 1,
+   "at": "2026-12-17T02:35:40.556Z",
+   "why": "no usable source for \"community outreach meningococcal vaccination\""
+  },
+  "who-tb-e-inc-rr-num": {
+   "n": 1,
+   "at": "2026-12-17T02:35:44.384Z",
+   "why": "no usable source for \"second line treatment improves outcomes\""
+  },
+  "who-hiv-0000000026": {
+   "n": 1,
+   "at": "2026-12-17T02:35:47.069Z",
+   "why": "no usable source for \"Condom use prevents HIV spread\""
+  },
+  "who-mdg-0000000017": {
+   "n": 1,
+   "at": "2026-12-17T02:35:49.840Z",
+   "why": "no usable source for \"BCG vaccine prevents tuberculosis infection\""
+  },
+  "wb-sh-sta-bass-ur-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:35:52.511Z",
+   "why": "no usable source for \"sewerage upgrades urban sanitation\""
+  },
+  "who-phe-hhair-prop-pop-clean-fuels": {
+   "n": 1,
+   "at": "2026-12-17T02:35:56.076Z",
+   "why": "no usable source for \"biogas plant clean energy cooking\""
+  },
+  "wb-sh-hiv-incd-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:35:58.394Z",
+   "why": "no usable source for \"sex education HIV risk\""
+  },
+  "who-mdg-0000000025": {
+   "n": 1,
+   "at": "2026-12-17T02:36:01.142Z",
+   "why": "no usable source for \"maternal health education skilled birth attendance\""
+  },
+  "wb-sh-sta-bass-ru-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:36:03.632Z",
+   "why": "no usable source for \"subsidized latrine use rural\""
+  },
+  "who-wsh-sanitation-basic": {
+   "n": 1,
+   "at": "2026-12-17T02:36:06.420Z",
+   "why": "no usable source for \"subsidized latrines sanitation access improvement\""
+  },
+  "wb-sh-hiv-incd-yg-p3": {
+   "n": 1,
+   "at": "2026-12-17T02:36:08.888Z",
+   "why": "no usable source for \"peer education HIV risk reduction\""
+  },
+  "who-tb-c-mdr-tsr": {
+   "n": 1,
+   "at": "2026-12-17T02:36:11.328Z",
+   "why": "no usable source for \"community based DOTS TB success\""
+  },
+  "sdg-3-1-2": {
+   "n": 1,
+   "at": "2026-12-17T02:36:13.745Z",
+   "why": "no usable source for \"maternal health education skilled birth\""
+  },
+  "wb-sh-sta-bass-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:36:16.170Z",
+   "why": "no usable source for \"subsidized latrine use rates\""
+  },
+  "who-mcv2": {
+   "n": 1,
+   "at": "2026-12-17T02:36:20.029Z",
+   "why": "no usable source for \"community outreach boosts vaccine uptake\""
+  },
+  "wb-sh-sta-anvc-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:36:22.346Z",
+   "why": "no usable source for \"telemedicine expands prenatal care access\""
+  },
+  "sdg-3-3-1": {
+   "n": 1,
+   "at": "2026-12-17T02:36:24.816Z",
+   "why": "no usable source for \"circumcision HIV transmission prevention\""
+  },
+  "wb-sh-sta-hygn-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:36:27.228Z",
+   "why": "no usable source for \"water supply upgrade handwashing access\""
+  },
+  "who-hiv-0000000006": {
+   "n": 1,
+   "at": "2026-12-17T02:36:29.767Z",
+   "why": "no usable source for \"condom distribution HIV transmission prevention\""
+  },
+  "who-sdghiv": {
+   "n": 1,
+   "at": "2026-12-17T02:36:32.725Z",
+   "why": "no usable source for \"Condom use prevents HIV infections\""
+  },
+  "who-whs4-129": {
+   "n": 1,
+   "at": "2026-12-17T02:36:35.033Z",
+   "why": "no usable source for \"health worker training hib immunization\""
+  },
+  "wb-sh-hiv-incd-tl-p3": {
+   "n": 1,
+   "at": "2026-12-17T02:36:38.868Z",
+   "why": "no usable source for \"sex education HIV risk reduction\""
+  },
+  "who-hiv-0000000023": {
+   "n": 1,
+   "at": "2026-12-17T02:36:41.452Z",
+   "why": "no usable source for \"peer support groups antiretroviral adherence\""
+  },
+  "who-tb-hiv-art-pct": {
+   "n": 1,
+   "at": "2026-12-17T02:36:43.979Z",
+   "why": "no usable source for \"HIV TB patient education outcomes\""
+  },
+  "wb-sh-sta-hygn-ru-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:36:46.320Z",
+   "why": "no usable source for \"soap distribution handwashing rates\""
+  },
+  "wb-sh-sgr-crsk-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:36:48.832Z",
+   "why": "no usable source for \"community care lowers surgical expenses\""
+  },
+  "who-wsh-hygiene-basic": {
+   "n": 1,
+   "at": "2026-12-17T02:36:51.149Z",
+   "why": "no usable source for \"school hygiene handwashing behavior\""
+  },
+  "who-finprotection-imp-p-365-level-million": {
+   "n": 1,
+   "at": "2026-12-17T02:36:54.716Z",
+   "why": "no usable source for \"microfinance improves health outcomes\""
+  },
+  "who-finprotection-imp-p310-level-million": {
+   "n": 1,
+   "at": "2026-12-17T02:36:57.436Z",
+   "why": "no usable source for \"microinsurance improves financial protection\""
+  },
+  "wb-sh-sta-brtc-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:36:59.673Z",
+   "why": "no usable source for \"community health workers birth attendance\""
+  },
+  "who-rotac": {
+   "n": 1,
+   "at": "2026-12-17T02:37:02.746Z",
+   "why": "no usable source for \"health worker training rotavirus\""
+  },
+  "wb-sh-tbs-dtec-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:37:05.440Z",
+   "why": "no usable source for \"community based screening tuberculosis detection\""
+  },
+  "who-si-pov-day1": {
+   "n": 1,
+   "at": "2026-12-17T02:37:08.140Z",
+   "why": "no usable source for \"vocational training employment rates\""
+  },
+  "who-tb-1": {
+   "n": 1,
+   "at": "2026-12-17T02:37:10.547Z",
+   "why": "no usable source for \"mHealth tuberculosis treatment outcomes\""
+  },
+  "who-pcv3": {
+   "n": 1,
+   "at": "2026-12-17T02:37:13.385Z",
+   "why": "no usable source for \"community vaccination pneumococcal rates\""
+  },
+  "who-finprotection-imp-p-365-level-sh": {
+   "n": 1,
+   "at": "2026-12-17T02:37:16.047Z",
+   "why": "no usable source for \"microfinance alleviates health costs poverty\""
+  },
+  "who-finprotection-imp-p310-level-sh": {
+   "n": 1,
+   "at": "2026-12-17T02:37:18.453Z",
+   "why": "no usable source for \"microinsurance improves financial protection\""
+  },
+  "who-tb-e-inc-tbhiv-100k": {
+   "n": 1,
+   "at": "2026-12-17T02:37:20.888Z",
+   "why": "no usable source for \"Contact tracing reduces tuberculosis spread\""
+  },
+  "wb-sh-sta-odfc-ru-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:37:23.510Z",
+   "why": "no usable source for \"subsidized latrines increase rural sanitation\""
+  },
+  "who-hiv-artcoverage": {
+   "n": 1,
+   "at": "2026-12-17T02:37:25.804Z",
+   "why": "no usable source for \"mobile reminders HIV therapy adherence\""
+  },
+  "who-tb-c-xdr-tsr": {
+   "n": 1,
+   "at": "2026-12-17T02:37:28.761Z",
+   "why": "no usable source for \"healthcare associated TB transmission reduction\""
+  },
+  "wb-sh-hiv-artc-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:37:31.806Z",
+   "why": "no usable source for \"mobile health clinics HIV care access\""
+  },
+  "who-finprotection-imp-np-190-level-million": {
+   "n": 1,
+   "at": "2026-12-17T02:37:33.463Z",
+   "why": "no candidate had usable sources"
   }
  },
  "declined": {},
@@ -1088,5 +2168,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-17T02:04:35.088Z"
+ "at": "2026-12-17T02:37:33.463Z"
 }
