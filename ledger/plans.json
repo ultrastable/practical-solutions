@@ -11,11 +11,6 @@
    "at": "2026-12-17T10:28:32.982Z",
    "why": "no usable source for \"community gardens increase food access\""
   },
-  "wb-sn-itk-msfi-zs": {
-   "n": 2,
-   "at": "2026-12-16T21:44:46.968Z",
-   "why": "no usable source for \"agriculture training enhances food availability\""
-  },
   "wb-se-sec-tcaq-up-ma-zs": {
    "n": 2,
    "at": "2026-12-17T01:54:41.406Z",
@@ -111,11 +106,6 @@
    "at": "2026-12-17T10:28:46.578Z",
    "why": "no usable source for \"protected area expansion ecosystem services\""
   },
-  "wb-se-pre-tcaq-zs": {
-   "n": 3,
-   "at": "2026-12-17T10:28:22.602Z",
-   "why": "no usable source for \"incentives for teachers preprimary education\""
-  },
   "wb-eg-fec-rnew-zs": {
    "n": 2,
    "at": "2026-12-16T21:32:53.416Z",
@@ -150,11 +140,6 @@
    "n": 2,
    "at": "2026-12-16T21:52:16.363Z",
    "why": "no usable source for \"community literacy initiatives female empowerment\""
-  },
-  "wb-en-ghg-n2o-pi-mt-ce-ar5": {
-   "n": 3,
-   "at": "2026-12-17T10:28:26.796Z",
-   "why": "no usable source for \"fuel switching reduces N2O pollution\""
   },
   "wb-bx-trf-pwkr-dt-gd-zs": {
    "n": 3,
@@ -1825,6 +1810,21 @@
    "n": 1,
    "at": "2026-12-17T16:40:23.131Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:community-based-health-insurance-who-finprotecti' | not ok 358 - every user story passes against the rendere"
+  },
+  "wb-se-pre-tcaq-zs": {
+   "n": 1,
+   "at": "2026-12-17T18:04:32.415Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow' | not ok 358 - every user story passes against the rendered site | error: |-"
+  },
+  "wb-en-ghg-n2o-pi-mt-ce-ar5": {
+   "n": 1,
+   "at": "2026-12-17T18:04:59.126Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
+  },
+  "wb-sn-itk-msfi-zs": {
+   "n": 1,
+   "at": "2026-12-17T18:05:29.360Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow' | not ok 358 - every user story passes against the rendered site | error: |-"
   }
  },
  "declined": {},
@@ -2168,5 +2168,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-17T16:40:23.133Z"
+ "at": "2026-12-17T18:05:29.362Z"
 }
