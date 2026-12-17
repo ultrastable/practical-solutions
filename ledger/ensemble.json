@@ -10,12 +10,12 @@
    "outcome": "no sources: Europe PMC HTTP 503"
   },
   "clean-cooking": {
-   "at": "2026-11-25T15:33:56.374Z",
-   "outcome": "rejected"
+   "at": "2026-12-17T11:38:56.753Z",
+   "outcome": "no change proposed: The entry accurately reflects the findings of the sources, particularly source 3, which discusses the mixed results and uncertainties surrounding the health benefits of clean-fuel stoves."
   },
   "deworming": {
-   "at": "2026-11-26T15:09:31.882Z",
-   "outcome": "rejected"
+   "at": "2026-12-17T11:38:56.753Z",
+   "outcome": "no change proposed: None of the provided sources directly address or contradict any specific field in the entry."
   },
   "emissions-market": {
    "at": "2026-11-27T15:01:47.445Z",
@@ -98,7 +98,7 @@
    "outcome": "no change proposed: None of the provided sources contain data about a smartphone distribution trial to women in low‑income Tanzanian households, so no field can be confirmed as wrong or outdated."
   },
   "reducing-newborn-deaths": {
-   "at": "2026-11-26T15:09:31.882Z",
+   "at": "2026-12-17T11:38:56.753Z",
    "outcome": "rejected"
   },
   "tuberculosis-intervention": {
@@ -1440,6 +1440,35 @@
    "status": "rejected",
    "reason": "evidence check failed: the old text is not found exactly once in the source file",
    "at": "2026-12-14T22:30:48.338Z"
+  },
+  {
+   "id": "4c9a5da5b0bf",
+   "entry": "reducing-newborn-deaths",
+   "field": "first_test",
+   "old": "Pilot improved newborn care in a district hospital",
+   "new": "Cross‑sectional assessment of health facility readiness for emergency obstetric and newborn care in Ugandan district hospitals (2026)",
+   "source": {
+    "url": "https://europepmc.org/article/MED/42921089",
+    "title": "Health facility readiness to provide quality emergency obstetric and newborn care in rural Uganda: a cross-sectional study."
+   },
+   "quote": "A cross‑sectional survey was conducted in all 42 district‑level public health facilities (health centre (HC) IIIs, HC IVs and general hospitals) offering childbirth services in Kasese and Bundibugyo districts.",
+   "why": "The entry’s claim of a pilot is not supported; source 2 describes a cross‑sectional assessment rather than a pilot intervention.",
+   "proposer": {
+    "id": "gpt-oss-120b",
+    "vendor": "openai",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "numbers not in the abstract: 2026",
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: numbers not in the abstract: 2026; the old text is not found exactly once in the source file",
+   "at": "2026-12-17T11:38:56.753Z"
   }
  ],
  "health": {
@@ -1478,7 +1507,7 @@
    "last": "Unexpected token 'O', \"OK\r\n\" is not valid JSON"
   },
   "mistral-small-3.1": {
-   "calls": 21,
+   "calls": 22,
    "errors": 0
   },
   "gemma-4": {
@@ -1512,7 +1541,7 @@
    "last": "worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
   },
   "gpt-oss-120b": {
-   "calls": 53,
+   "calls": 55,
    "errors": 2,
    "last": "empty"
   },
@@ -1560,22 +1589,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-18T11:14:33.506Z",
-   "examined": 3,
-   "proposed": 0,
-   "accepted": 0,
-   "uncertain": 0,
-   "rejected": 0,
-   "pending": 0,
-   "none": 3,
-   "panel_failures": 0,
-   "failures": [
-    "glm-5.3-flash: worker-ai HTTP 502",
-    "kimi-k2.6: worker-ai HTTP 502",
-    "deepseek-v4-flash: worker-ai HTTP 502"
-   ]
-  },
   {
    "at": "2026-11-18T11:24:54.426Z",
    "examined": 3,
@@ -1948,11 +1961,23 @@
    "none": 0,
    "panel_failures": 0,
    "failures": []
+  },
+  {
+   "at": "2026-12-17T11:38:56.753Z",
+   "examined": 3,
+   "proposed": 1,
+   "accepted": 0,
+   "uncertain": 0,
+   "rejected": 1,
+   "pending": 0,
+   "none": 2,
+   "panel_failures": 0,
+   "failures": []
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-12-16T15:57:03.140Z"
+ "at": "2026-12-17T11:38:56.753Z"
 }
