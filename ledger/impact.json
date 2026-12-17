@@ -1,12 +1,11 @@
 {
- "at": "2026-12-17T10:28:09.201Z",
+ "at": "2026-12-17T18:01:57.209Z",
  "readings": {
   "impact.ready_share": 0.508,
   "impact.held_back": 3,
   "impact.problems_covered": 0.952,
   "impact.problems_seeking": 776,
-  "impact.catalogue_size": 82,
-  "reach.views_30d": 36379
+  "impact.catalogue_size": 82
  },
  "assessments": [
   {
@@ -43,13 +42,6 @@
    "gap": 9,
    "value": 82,
    "change": 0.011
-  },
-  {
-   "id": "reach.views_30d",
-   "status": "rising",
-   "gap": 3638,
-   "value": 36379,
-   "change": 0.2043
   }
  ],
  "series": {
