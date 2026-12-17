@@ -1,12 +1,12 @@
 {
- "at": "2026-12-17T01:54:25.691Z",
+ "at": "2026-12-17T10:28:09.201Z",
  "readings": {
   "impact.ready_share": 0.508,
   "impact.held_back": 3,
   "impact.problems_covered": 0.952,
   "impact.problems_seeking": 776,
   "impact.catalogue_size": 82,
-  "reach.views_30d": 36052
+  "reach.views_30d": 36379
  },
  "assessments": [
   {
@@ -47,9 +47,9 @@
   {
    "id": "reach.views_30d",
    "status": "rising",
-   "gap": 3786,
-   "value": 36052,
-   "change": 0.197
+   "gap": 3638,
+   "value": 36379,
+   "change": 0.2043
   }
  ],
  "series": {
@@ -125,6 +125,10 @@
    {
     "at": 1797422085218,
     "v": 0.508
+   },
+   {
+    "at": 1797503289197,
+    "v": 0.508
    }
   ],
   "impact.held_back": [
@@ -198,6 +202,10 @@
    },
    {
     "at": 1797422085218,
+    "v": 3
+   },
+   {
+    "at": 1797503289197,
     "v": 3
    }
   ],
@@ -273,6 +281,10 @@
    {
     "at": 1797422085218,
     "v": 0.952
+   },
+   {
+    "at": 1797503289197,
+    "v": 0.952
    }
   ],
   "impact.catalogue_size": [
@@ -346,6 +358,10 @@
    },
    {
     "at": 1797422085218,
+    "v": 82
+   },
+   {
+    "at": 1797503289197,
     "v": 82
    }
   ],
@@ -421,6 +437,10 @@
    {
     "at": 1797422085218,
     "v": 36052
+   },
+   {
+    "at": 1797503289197,
+    "v": 36379
    }
   ],
   "impact.problems_seeking": [
@@ -494,6 +514,10 @@
    },
    {
     "at": 1797422085218,
+    "v": 776
+   },
+   {
+    "at": 1797503289197,
     "v": 776
    }
   ]
@@ -1040,7 +1064,10 @@
    "predicted": 2,
    "due": 1797478472842,
    "prediction": "impact.held_back <= 2 within 168 h",
-   "at": 1796873679208
+   "at": 1796873679208,
+   "outcome": "missed",
+   "settled_at": 1797503289197,
+   "reading": 3
   },
   {
    "key": "held:tb-community-screening",
@@ -1051,7 +1078,10 @@
    "predicted": 2,
    "due": 1797478472842,
    "prediction": "impact.held_back <= 2 within 168 h",
-   "at": 1796873679208
+   "at": 1796873679208,
+   "outcome": "missed",
+   "settled_at": 1797503289197,
+   "reading": 3
   },
   {
    "key": "held:smartphones-for-women",
@@ -1062,7 +1092,10 @@
    "predicted": 2,
    "due": 1797478472842,
    "prediction": "impact.held_back <= 2 within 168 h",
-   "at": 1796873679208
+   "at": 1796873679208,
+   "outcome": "missed",
+   "settled_at": 1797503289197,
+   "reading": 3
   },
   {
    "key": "seek:wb-sm-pop-opip-ea",
@@ -1073,7 +1106,10 @@
    "predicted": 767.25,
    "due": 1797478472842,
    "prediction": "impact.problems_seeking <= 767.25 within 168 h",
-   "at": 1796873679208
+   "at": 1796873679208,
+   "outcome": "missed",
+   "settled_at": 1797503289197,
+   "reading": 776
   },
   {
    "key": "seek:wb-sm-pop-opip-eo",
@@ -1084,7 +1120,10 @@
    "predicted": 767.25,
    "due": 1797478472842,
    "prediction": "impact.problems_seeking <= 767.25 within 168 h",
-   "at": 1796873679208
+   "at": 1796873679208,
+   "outcome": "missed",
+   "settled_at": 1797503289197,
+   "reading": 776
   },
   {
    "key": "seek:wb-sm-pop-idpc",
@@ -1095,7 +1134,10 @@
    "predicted": 767.25,
    "due": 1797478472842,
    "prediction": "impact.problems_seeking <= 767.25 within 168 h",
-   "at": 1796873679208
+   "at": 1796873679208,
+   "outcome": "missed",
+   "settled_at": 1797503289197,
+   "reading": 776
   },
   {
    "key": "ready:immunisation",

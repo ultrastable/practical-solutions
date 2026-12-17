@@ -1,6 +1,6 @@
 {
  "schema": "ps-impl-evidence/1",
- "at": "2026-12-17T01:54:19.607Z",
+ "at": "2026-12-17T10:28:03.727Z",
  "note": "Real papers with a DOI that resolved at Crossref and an abstract that names the intervention. A lead to read, never a finding.",
  "items": {
   "emissions-market": {
@@ -696,28 +696,52 @@
  },
  "log": [
   {
+   "id": "emissions-market",
+   "event": "search failed: HTTP 500"
+  },
+  {
+   "id": "tb-community-screening",
+   "event": "search failed: HTTP 500"
+  },
+  {
+   "id": "smartphones-for-women",
+   "event": "search failed: HTTP 500"
+  },
+  {
+   "id": "clean-cooking",
+   "event": "search failed: HTTP 500"
+  },
+  {
+   "id": "tuberculosis-intervention",
+   "event": "search failed: HTTP 500"
+  },
+  {
+   "id": "immunisation",
+   "event": "search failed: HTTP 500"
+  },
+  {
    "id": "teacher-training-programs",
-   "event": "search failed: HTTP 503"
+   "event": "deferred: request budget"
   },
   {
    "id": "sustainable-agriculture-practices",
-   "event": "search failed: HTTP 503"
+   "event": "deferred: request budget"
   },
   {
    "id": "f-gas-emission-reduction",
-   "event": "search failed: HTTP 503"
+   "event": "deferred: request budget"
   },
   {
    "id": "renewable-energy-subsidies",
-   "event": "search failed: HTTP 503"
+   "event": "deferred: request budget"
   },
   {
    "id": "emergency-shelter-provision",
-   "event": "search failed: HTTP 503"
+   "event": "deferred: request budget"
   },
   {
    "id": "lifestyle-intervention-program-for-diabetes",
-   "event": "search failed: HTTP 503"
+   "event": "deferred: request budget"
   }
  ]
 }
