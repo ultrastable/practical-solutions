@@ -171,16 +171,6 @@
    "at": "2026-12-16T21:27:21.277Z",
    "why": "no usable source for \"expense caps limit financial burden\""
   },
-  "wb-en-ghg-ch4-zg-ar5": {
-   "n": 2,
-   "at": "2026-12-16T21:24:14.826Z",
-   "why": "no usable source for \"leak detection reduces methane loss\""
-  },
-  "wb-se-pre-tcaq-fe-zs": {
-   "n": 2,
-   "at": "2026-12-16T21:24:57.644Z",
-   "why": "no usable source for \"scholarships female teacher education enrollment\""
-  },
   "wb-en-ghg-n2o-pi-mt-ce-ar5": {
    "n": 2,
    "at": "2026-12-16T21:44:08.283Z",
@@ -240,11 +230,6 @@
    "n": 1,
    "at": "2026-12-16T21:53:17.806Z",
    "why": "no usable source for \"microfinance financial inclusion rates\""
-  },
-  "tuberculosis-intervention": {
-   "n": 1,
-   "at": "2026-12-16T21:54:28.207Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 271 - an entry with no plan says so instead of showing padding | error: \"Cannot read properties of undefined (reading 'problem_ids')\" | not ok 358 - every user story passes against the rendered site | error: |-"
   },
   "wb-sg-gen-parl-zs": {
    "n": 1,
@@ -1825,6 +1810,21 @@
    "n": 1,
    "at": "2026-12-17T02:37:33.463Z",
    "why": "no candidate had usable sources"
+  },
+  "tuberculosis-intervention": {
+   "n": 1,
+   "at": "2026-12-17T09:57:22.933Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 271 - an entry with no plan says so instead of showing padding | error: \"Cannot read properties of undefined (reading 'problem_ids')\" | not ok 358 - every user story passes against the rendered site | error: |-"
+  },
+  "wb-en-ghg-ch4-zg-ar5": {
+   "n": 1,
+   "at": "2026-12-17T09:57:45.475Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 358 - every user story passes against the rendered site | error: |-"
+  },
+  "wb-se-pre-tcaq-fe-zs": {
+   "n": 1,
+   "at": "2026-12-17T09:58:22.949Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
   }
  },
  "declined": {},
@@ -2168,5 +2168,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-17T02:37:33.463Z"
+ "at": "2026-12-17T09:58:22.951Z"
 }
