@@ -48,6 +48,7 @@ export const DATES = {
  "solution:kmc": "2026-11-21T11:07:20+00:00",
  "solution:landfill-methane-capture": "2026-12-01T23:05:15.039Z",
  "solution:latrine-subsidy": "2026-11-21T11:07:20+00:00",
+ "solution:leak-detection-and-repair": "2026-12-17T22:27:03.523Z",
  "solution:leak-detection-and-repair-for-methane-emissions": "2026-12-01T23:14:56.570Z",
  "solution:lifestyle-intervention-program-for-diabetes": "2026-12-01T23:04:57.917Z",
  "solution:livestock-feed-optimization": "2026-12-09T21:07:50.231Z",

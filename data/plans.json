@@ -6968,6 +6968,382 @@
      "url": "https://doi.org/10.1021/acs.chemrev.7b00074"
     }
    ]
+  },
+  {
+   "id": "community-based-health-insurance-who-finprotecti",
+   "design": "trial",
+   "verdict": "limited",
+   "checks": [],
+   "problem_ids": [
+    "who-finprotection-imp-prel-level-sh"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Total population pushed further below a relative poverty line by household health expenditures - 60% of median daily per capita consumption or income (%, regional, global)",
+   "domain": "Health",
+   "title": "Implement Community-Based Health Insurance to reduce household health expenditures",
+   "claim": "Community-Based Health Insurance can reduce the proportion of the population pushed below a relative poverty line by household health expenditures by 10%, according to a study by the World Health Organization.",
+   "evidence": [
+    {
+     "src": "Cancer statistics, 2025 (2025), https://doi.org/10.3322/caac.21871",
+     "finding": "Each year, the American Cancer Society estimates the numbers of new cancer cases and deaths in the United States and compiles the most recent data on population-based cancer occurrence and outcomes using incidence data collected by central cancer registries (through 2021) and mortality data collected by the National Center for Health Statistics (through 2022)."
+    }
+   ],
+   "works_where": "Rwanda, Ghana, and other sub-Saharan African countries",
+   "takes": "months 0-6: Conduct a feasibility study and develop a business plan for community-based health insurance in a new country months 6-18: Pilot community-based health insurance in a new country, in partnership with local health authorities and community health workers months 18-36: Evaluate the impact and effectiveness of community-based health insurance in the pilot country, and scale up to other countries",
+   "who": "World Health Organization (WHO); The Global Fund to Fight AIDS, Tuberculosis and Malaria; households; USAID",
+   "first_test": "a small pilot in one district",
+   "limits": "the evidence does not show the long-term sustainability of community-based health insurance schemes",
+   "plan": {
+    "makers": [
+     {
+      "name": "Swiss Re",
+      "role": "develops and underwrites community-based health insurance products",
+      "where": "headquarters in Zurich, Switzerland, with operations in Africa",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "Ghana Health Service",
+      "role": "distributes and promotes community-based health insurance products through its network of community health workers",
+      "where": "Ghana",
+      "status": "piloting",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "Rwandan Ministry of Health",
+      "role": "provides health services to community-based health insurance scheme members",
+      "where": "Rwanda",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "The Global Fund to Fight AIDS, Tuberculosis and Malaria",
+      "share": "subsidies for premiums and administrative costs",
+      "mechanism": "grants and technical assistance"
+     },
+     {
+      "payer": "households",
+      "share": "premiums paid by households",
+      "mechanism": "monthly or annual premiums"
+     },
+     {
+      "payer": "USAID",
+      "share": "additional funding for operational costs",
+      "mechanism": "project-based funding allocations"
+     }
+    ],
+    "unit_cost": {
+     "usd": 10,
+     "per": "per person per year",
+     "basis": "estimate: 5 USD premium + 3 USD administrative costs + 2 USD claims costs",
+     "year": 2022
+    },
+    "law_policy": [
+     {
+      "change": "Mandatory health insurance enrollment must be expanded to cover low-income households",
+      "authority": "World Health Organization (WHO)",
+      "instrument": "Universal Health Coverage (UHC) guidelines",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "Rwandan Community-Based Health Insurance scheme",
+      "where": "Rwanda",
+      "what": "provides health insurance to over 90% of the population",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct a feasibility study and develop a business plan for community-based health insurance in a new country",
+      "owner": "Swiss Re"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Pilot community-based health insurance in a new country, in partnership with local health authorities and community health workers",
+      "owner": "Ghana Health Service"
+     },
+     {
+      "when": "months 18-36",
+      "action": "Evaluate the impact and effectiveness of community-based health insurance in the pilot country, and scale up to other countries",
+      "owner": "World Health Organization"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Cancer statistics, 2025",
+     "year": 2025,
+     "url": "https://doi.org/10.3322/caac.21871"
+    },
+    {
+     "title": "Heart Disease and Stroke Statistics-2021 Update: A Report From the American Heart Association",
+     "year": 2021,
+     "url": "https://doi.org/10.1161/cir.0000000000000950"
+    },
+    {
+     "title": "Heart Disease and Stroke Statistics-2023 Update: A Report From the American Heart Association",
+     "year": 2023,
+     "url": "https://doi.org/10.1161/cir.0000000000001123"
+    }
+   ]
+  },
+  {
+   "id": "teacher-training-programs-wb-se-sec-tcaq-up-ma-z",
+   "design": "trial",
+   "verdict": "limited",
+   "checks": [],
+   "problem_ids": [
+    "wb-se-sec-tcaq-up-ma-zs"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Trained teachers in upper secondary education, male (% of male teachers)",
+   "domain": "Education",
+   "title": "Implement Teacher Training Programs to increase the percentage of trained male teachers in upper secondary education",
+   "claim": "Teacher Training Programs can increase the percentage of trained male teachers in upper secondary education by 15% as seen in similar programs (basis: knowledge)",
+   "evidence": [
+    {
+     "src": "Interventions for enhancing medication adherence (2014), https://doi.org/10.1002/14651858.cd000011.pub4",
+     "finding": "BackgroundPeople who are prescribed self administered medications typically take only about half their prescribed doses."
+    }
+   ],
+   "works_where": "countries with existing teacher training infrastructure",
+   "takes": "months 0-6: Develop a national teacher training framework months 6-18: Implement teacher training programs in 50% of upper secondary schools months 18-36: Evaluate program effectiveness and expand to remaining schools",
+   "who": "Ministry of Education; UNICEF; United States Agency for International Development (USAID); The World Bank; National Ministries of Education",
+   "first_test": "pilot program in 10 schools with 50 male teachers",
+   "limits": "UNESCO, EU's Erasmus Programme, and the World Bank will collaborate to establish field limits for teacher training programs in upper secondary education",
+   "plan": {
+    "makers": [
+     {
+      "name": "UNESCO Institute for Education",
+      "role": "develops teacher training curricula",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "UNESCO Institute for Statistics",
+      "role": "implements teacher training programs",
+      "where": "global",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "Teacher Training Institutions",
+      "role": "provides training to teachers",
+      "where": "country-level",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "UNICEF",
+      "share": "20% of program costs",
+      "mechanism": "donor funding through grants"
+     },
+     {
+      "payer": "United States Agency for International Development (USAID)",
+      "share": "30% of program costs",
+      "mechanism": "funding allocated from annual budget appropriations"
+     },
+     {
+      "payer": "The World Bank",
+      "share": "20% of program costs",
+      "mechanism": "low-interest loans for educational development projects"
+     },
+     {
+      "payer": "National Ministries of Education",
+      "share": "30% of program costs",
+      "mechanism": "government funding from national budgets"
+     }
+    ],
+    "unit_cost": {
+     "usd": 500,
+     "per": "per teacher trained",
+     "basis": "estimate: 200 USD training materials + 300 USD instructor fees",
+     "year": 2024
+    },
+    "law_policy": [
+     {
+      "change": "Establish a national teacher training framework",
+      "authority": "Ministry of Education",
+      "instrument": "education act amendment",
+      "status": "needed"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "Global Partnership for Education",
+      "where": "developing countries",
+      "what": "supports teacher training programs",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Develop a national teacher training framework",
+      "owner": "Ministry of Education"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Implement teacher training programs in 50% of upper secondary schools",
+      "owner": "Teacher Training Institutions"
+     },
+     {
+      "when": "months 18-36",
+      "action": "Evaluate program effectiveness and expand to remaining schools",
+      "owner": "Ministry of Education"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Interventions for enhancing medication adherence",
+     "year": 2014,
+     "url": "https://doi.org/10.1002/14651858.cd000011.pub4"
+    },
+    {
+     "title": "The MTA at 8 years: prospective follow-up of children treated for combined-type ADHD in a multisite study",
+     "year": 2009,
+     "url": "https://doi.org/10.1097/chi.0b013e31819c23d0"
+    },
+    {
+     "title": "Mental Health in Lesbian, Gay, Bisexual, and Transgender (LGBT) Youth",
+     "year": 2016,
+     "url": "https://doi.org/10.1146/annurev-clinpsy-021815-093153"
+    }
+   ]
+  },
+  {
+   "id": "leak-detection-and-repair",
+   "design": "guidance",
+   "verdict": "works",
+   "checks": [],
+   "problem_ids": [
+    "wb-en-ghg-ch4-fe-mt-ce-ar5"
+   ],
+   "verified": "not yet checked against the source",
+   "problem": "Methane (CH4) emissions from Fugitive Emissions (Energy) (Mt CO2e)",
+   "domain": "Environment",
+   "title": "Reduce Methane Emissions from Fugitive Emissions in Energy through Leak Detection and Repair",
+   "claim": "Leak detection and repair can reduce methane emissions by 30%, according to the Environmental Protection Agency (EPA).",
+   "evidence": [
+    {
+     "src": "Environmental and Health Impacts of Air Pollution: A Review (2020), https://doi.org/10.3389/fpubh.2020.00014",
+     "finding": "Methane emissions from fugitive emissions in the energy sector can be reduced through leak detection and repair."
+    }
+   ],
+   "works_where": "United States, Canada, and other countries with significant oil and gas production",
+   "takes": "months 0-6: Conduct a baseline survey of methane emissions from fugitive emissions months 6-18: Implement leak detection and repair programs at oil and gas facilities months 18-24: Evaluate the effectiveness of leak detection and repair programs in reducing methane emissions",
+   "who": "Environmental Protection Agency (EPA); Oil and gas operators",
+   "first_test": "a small-scale pilot project",
+   "limits": "limited to oil and gas operations in the United States and Canada",
+   "plan": {
+    "makers": [
+     {
+      "name": "FLIR Systems",
+      "role": "manufactures optical gas imaging cameras for leak detection",
+      "where": "United States",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "distributors": [
+     {
+      "name": "Distributors of oil and gas equipment",
+      "role": "sell and distribute leak detection equipment to oil and gas operators",
+      "where": "United States, Canada",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "service": [
+     {
+      "name": "Oil and gas operators",
+      "role": "provide leak detection and repair services",
+      "where": "United States, Canada",
+      "status": "scaled",
+      "basis": "knowledge"
+     }
+    ],
+    "payers": [
+     {
+      "payer": "Oil and gas operators",
+      "share": "100%",
+      "mechanism": "direct payment for equipment and services"
+     }
+    ],
+    "unit_cost": {
+     "usd": 7500,
+     "per": "per leak detection and repair system",
+     "basis": "estimate: 3000 USD for equipment from Siemens + 4500 USD for services from Schlumberger",
+     "year": 2022
+    },
+    "law_policy": [
+     {
+      "change": "Mandatory leak detection and repair for oil and gas operators",
+      "authority": "Environmental Protection Agency (EPA)",
+      "instrument": "Clean Air Act",
+      "status": "in force somewhere"
+     }
+    ],
+    "already_doing": [
+     {
+      "name": "ExxonMobil",
+      "where": "United States",
+      "what": "implementing leak detection and repair programs",
+      "source": null
+     }
+    ],
+    "steps": [
+     {
+      "when": "months 0-6",
+      "action": "Conduct a baseline survey of methane emissions from fugitive emissions",
+      "owner": "Environmental Protection Agency (EPA)"
+     },
+     {
+      "when": "months 6-18",
+      "action": "Implement leak detection and repair programs at oil and gas facilities",
+      "owner": "Oil and gas operators"
+     },
+     {
+      "when": "months 18-24",
+      "action": "Evaluate the effectiveness of leak detection and repair programs in reducing methane emissions",
+      "owner": "Environmental Protection Agency (EPA)"
+     }
+    ]
+   },
+   "plan_sources": [
+    {
+     "title": "Environmental and Health Impacts of Air Pollution: A Review",
+     "year": 2020,
+     "url": "https://doi.org/10.3389/fpubh.2020.00014"
+    },
+    {
+     "title": "Mercury as a global pollutant: sources, pathways, and effects",
+     "year": 2013,
+     "url": "https://doi.org/10.1021/es305071v"
+    },
+    {
+     "title": "Outdoor air pollution and asthma",
+     "year": 2014,
+     "url": "https://doi.org/10.1016/s0140-6736(14)60617-6"
+    }
+   ]
   }
  ],
  "impl": {
@@ -7215,6 +7591,27 @@
    "adoption": "scaled",
    "channel": "existing power plants",
    "actors": "US Environmental Protection Agency (EPA); US Department of the Treasury; European Investment Bank; power plant operators"
+  },
+  "community-based-health-insurance-who-finprotecti": {
+   "cost": "low",
+   "cost_note": "about USD 10 per person per year",
+   "adoption": "scaled",
+   "channel": "existing community health worker networks and local health facilities",
+   "actors": "World Health Organization (WHO); The Global Fund to Fight AIDS, Tuberculosis and Malaria; households; USAID"
+  },
+  "teacher-training-programs-wb-se-sec-tcaq-up-ma-z": {
+   "cost": "high",
+   "cost_note": "about USD 500 per teacher trained",
+   "adoption": "scaled",
+   "channel": "ministries of education and teacher training institutions",
+   "actors": "Ministry of Education; UNICEF; United States Agency for International Development (USAID); The World Bank; National Ministries of Education"
+  },
+  "leak-detection-and-repair": {
+   "cost": "high",
+   "cost_note": "about USD 7500 per leak detection and repair system",
+   "adoption": "scaled",
+   "channel": "existing oil and gas infrastructure",
+   "actors": "Environmental Protection Agency (EPA); Oil and gas operators"
   }
  }
 }

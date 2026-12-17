@@ -1,25 +1,10 @@
 {
  "schema": "ps-plans-ledger/1",
  "failed": {
-  "wb-se-sec-tcaq-up-ma-zs": {
-   "n": 2,
-   "at": "2026-12-17T01:54:41.406Z",
-   "why": "no usable source for \"incentives for male teachers hiring\""
-  },
-  "who-finprotection-imp-prel-level-sh": {
-   "n": 2,
-   "at": "2026-12-17T01:54:38.658Z",
-   "why": "no usable source for \"microinsurance mitigates health costs\""
-  },
   "wb-se-sec-tcaq-zs": {
    "n": 2,
    "at": "2026-12-17T01:55:40.267Z",
    "why": "no usable source for \"incentives teacher certification rates\""
-  },
-  "wb-en-ghg-ch4-fe-mt-ce-ar5": {
-   "n": 2,
-   "at": "2026-12-16T21:56:11.974Z",
-   "why": "no usable source for \"natural gas compressor emissions reductions\""
   },
   "wb-se-prm-tcaq-fe-zs": {
    "n": 2,
@@ -2044,6 +2029,24 @@
    "problem": "wb-se-pre-tcaq-fe-zs",
    "at": "2026-12-12T11:11:58.417Z",
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "community-based-health-insurance-who-finprotecti",
+   "problem": "who-finprotection-imp-prel-level-sh",
+   "at": "2026-12-17T22:26:15.634Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "teacher-training-programs-wb-se-sec-tcaq-up-ma-z",
+   "problem": "wb-se-sec-tcaq-up-ma-zs",
+   "at": "2026-12-17T22:26:34.660Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+   "id": "leak-detection-and-repair",
+   "problem": "wb-en-ghg-ch4-fe-mt-ce-ar5",
+   "at": "2026-12-17T22:27:03.346Z",
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
  "backfilled": [
@@ -2168,5 +2171,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-17T21:18:08.592Z"
+ "at": "2026-12-17T22:27:03.346Z"
 }
