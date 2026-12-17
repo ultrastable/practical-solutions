@@ -151,11 +151,6 @@
    "at": "2026-12-16T21:52:16.363Z",
    "why": "no usable source for \"community literacy initiatives female empowerment\""
   },
-  "who-finprotection-imp-prel-level-million": {
-   "n": 4,
-   "at": "2026-12-17T10:28:29.835Z",
-   "why": "no usable source for \"microfinance reduces health costs\""
-  },
   "wb-en-ghg-n2o-pi-mt-ce-ar5": {
    "n": 3,
    "at": "2026-12-17T10:28:26.796Z",
@@ -1797,19 +1792,9 @@
    "why": "no candidate had usable sources"
   },
   "tuberculosis-intervention": {
-   "n": 1,
-   "at": "2026-12-17T09:57:22.933Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 271 - an entry with no plan says so instead of showing padding | error: \"Cannot read properties of undefined (reading 'problem_ids')\" | not ok 358 - every user story passes against the rendered site | error: |-"
-  },
-  "wb-en-ghg-ch4-zg-ar5": {
-   "n": 1,
-   "at": "2026-12-17T09:57:45.475Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 358 - every user story passes against the rendered site | error: |-"
-  },
-  "wb-se-pre-tcaq-fe-zs": {
-   "n": 1,
-   "at": "2026-12-17T09:58:22.949Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
+   "n": 2,
+   "at": "2026-12-17T16:38:03.122Z",
+   "why": "backfill refused: each step needs a time window, an action and a named owner"
   },
   "sdg-6-4-2": {
    "n": 1,
@@ -1825,6 +1810,21 @@
    "n": 1,
    "at": "2026-12-17T10:34:09.487Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow' | not ok 358 - every user story passes against the rendered site | error: |-"
+  },
+  "wb-en-ghg-ch4-zg-ar5": {
+   "n": 1,
+   "at": "2026-12-17T16:39:42.788Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 358 - every user story passes against the rendered site | error: |-"
+  },
+  "wb-se-pre-tcaq-fe-zs": {
+   "n": 1,
+   "at": "2026-12-17T16:40:00.868Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
+  },
+  "who-finprotection-imp-prel-level-million": {
+   "n": 1,
+   "at": "2026-12-17T16:40:23.131Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:community-based-health-insurance-who-finprotecti' | not ok 358 - every user story passes against the rendere"
   }
  },
  "declined": {},
@@ -2168,5 +2168,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-17T10:34:09.489Z"
+ "at": "2026-12-17T16:40:23.133Z"
 }
