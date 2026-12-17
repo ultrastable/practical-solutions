@@ -1,6 +1,6 @@
 {
  "schema": "ps-redteam/1",
- "at": "2026-12-16T15:37:34.112Z",
+ "at": "2026-12-17T11:15:00.411Z",
  "model": "workers-ai (tenant model Worker)",
  "bySubject": {
   "cash": {
@@ -214,14 +214,23 @@
    ]
   },
   "friendship-bench": {
-   "at": "2026-11-30T16:10:03.833Z",
+   "at": "2026-12-17T11:15:00.411Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
      "challenge": "Vulnerable Populations",
-     "falsifier": "Disproportionate worsening of mental health outcomes among marginalized or vulnerable groups receiving therapy from lay health workers",
+     "falsifier": "Worsening of mental health outcomes in severe cases or marginalized groups",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Inadequate Program Design",
+     "falsifier": "Lack of long-term follow-up or inadequate control groups in the study design",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1051,14 +1060,14 @@
    ]
   },
   "cash-transfer-programmes-for-food-insecurity": {
-   "at": "2026-12-01T23:08:14.702Z",
+   "at": "2026-12-17T11:15:00.411Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Increased food insecurity despite cash transfers",
-     "falsifier": "Observation of increased severe food insecurity rates in areas with implemented cash transfer programmes",
+     "challenge": "Increased food insecurity",
+     "falsifier": "Observation of increased severe food insecurity rates in areas with cash transfer programmes",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1066,8 +1075,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Inequitable distribution of cash transfers",
-     "falsifier": "Evidence of certain demographics or regions not benefiting from cash transfers, leading to exacerbated food insecurity",
+     "challenge": "Inequitable distribution",
+     "falsifier": "Evidence of cash transfers disproportionately benefiting certain groups while leaving others in severe food insecurity",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1075,8 +1084,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assumption of direct correlation between cash transfers and food security",
-     "falsifier": "Studies showing that cash transfers are used for non-food expenses, such as debt repayment or savings, rather than improving food security",
+     "challenge": "Assumed access to markets",
+     "falsifier": "Documentation of areas where cash transfers are ineffective due to lack of access to food markets",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1084,8 +1093,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Lack of long-term sustainability and scalability",
-     "falsifier": "Evaluation of cash transfer programmes showing significant decline in effectiveness or inability to expand to larger populations over time",
+     "challenge": "Lack of long-term sustainability",
+     "falsifier": "Studies showing cash transfer programmes are not sustainable beyond initial funding periods, leading to rebounding food insecurity rates",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1093,14 +1102,14 @@
    ]
   },
   "community-based-health-insurance": {
-   "at": "2026-12-01T23:08:14.702Z",
+   "at": "2026-12-17T11:15:00.411Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Increased household health expenditures",
-     "falsifier": "Observation of a significant increase in the number of people pushed below the relative poverty line due to household health expenditures after implementing Community-Based Health Insurance",
+     "challenge": "Increased poverty due to insurance costs",
+     "falsifier": "Observation of a significant increase in the number of people pushed below the poverty line after implementing Community-Based Health Insurance",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1108,8 +1117,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Vulnerable populations with limited access to healthcare",
-     "falsifier": "Evidence showing that Community-Based Health Insurance disproportionately harms vulnerable populations, such as the elderly or those with pre-existing conditions, by reducing their access to necessary healthcare services",
+     "challenge": "Vulnerable populations excluded from insurance",
+     "falsifier": "Evidence of vulnerable populations (e.g. low-income households, rural communities) being disproportionately excluded from Community-Based Health Insurance, leading to increased health expenditures",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1117,8 +1126,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assumption of long-term sustainability",
-     "falsifier": "Observation that Community-Based Health Insurance schemes are not financially sustainable in the long term, leading to a collapse of the program and increased household health expenditures",
+     "challenge": "Assumed long-term sustainability",
+     "falsifier": "Studies showing that Community-Based Health Insurance schemes are not financially sustainable in the long term, leading to collapse or significant reduction in coverage",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1126,8 +1135,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Inadequate risk pooling and premium setting",
-     "falsifier": "Analysis showing that the Community-Based Health Insurance scheme has inadequate risk pooling and premium setting, leading to insufficient funds to cover healthcare costs and ultimately increasing household health expenditures",
+     "challenge": "Inadequate risk pooling",
+     "falsifier": "Analysis revealing that the insurance scheme's risk pooling mechanism is inadequate, leading to insufficient funds to cover healthcare costs and resulting in increased household health expenditures",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1135,7 +1144,7 @@
    ]
   },
   "emergency-shelter-provision": {
-   "at": "2026-12-01T23:08:14.702Z",
+   "at": "2026-12-17T11:15:00.411Z",
    "family": "meta",
    "findings": [
     {
@@ -1151,7 +1160,7 @@
      "pass": "red_team",
      "q": 15,
      "challenge": "Vulnerable populations such as the elderly, children, and those with pre-existing medical conditions",
-     "falsifier": "Evidence of increased mortality and morbidity rates among these vulnerable populations despite receiving emergency shelter",
+     "falsifier": "Evidence of increased mortality and morbidity rates among these vulnerable populations despite access to emergency shelter",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1168,8 +1177,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Inadequate provision of emergency shelter, poor shelter quality, or insufficient support services",
-     "falsifier": "Post-emergency assessment revealing that the emergency shelter provision was inadequate, of poor quality, or lacked necessary support services, leading to increased mortality and morbidity rates",
+     "challenge": "Inadequate emergency shelter provision leading to increased mortality and morbidity",
+     "falsifier": "Post-emergency assessment revealing that the provided shelters were inadequate, poorly constructed, or insufficient in number, leading to increased mortality and morbidity rates",
      "severity": 2,
      "source": "model",
      "family": "meta"
