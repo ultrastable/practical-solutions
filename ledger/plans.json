@@ -17,9 +17,9 @@
    "why": "no usable source for \"agriculture training enhances food availability\""
   },
   "wb-se-sec-tcaq-up-ma-zs": {
-   "n": 1,
-   "at": "2026-12-01T23:05:50.860Z",
-   "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:teacher-training-programs-wb-se-sec-tcaq-up-ma-z'"
+   "n": 2,
+   "at": "2026-12-17T01:54:41.406Z",
+   "why": "no usable source for \"incentives for male teachers hiring\""
   },
   "who-finprotection-imp-np-rel-level-sh": {
    "n": 2,
@@ -27,14 +27,14 @@
    "why": "no usable source for \"expense caps limit financial burden\""
   },
   "who-finprotection-imp-prel-level-sh": {
-   "n": 1,
-   "at": "2026-12-01T23:11:59.706Z",
-   "why": "held back by the test suite: not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:community-based-health-insurance-who-finprotecti'"
+   "n": 2,
+   "at": "2026-12-17T01:54:38.658Z",
+   "why": "no usable source for \"microinsurance mitigates health costs\""
   },
   "wb-se-sec-tcaq-zs": {
-   "n": 1,
-   "at": "2026-12-01T23:12:34.620Z",
-   "why": "held back by the test suite: not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:teacher-training-programs-wb-se-sec-tcaq-zs'"
+   "n": 2,
+   "at": "2026-12-17T01:55:40.267Z",
+   "why": "no usable source for \"incentives teacher certification rates\""
   },
   "wb-en-ghg-ch4-fe-mt-ce-ar5": {
    "n": 2,
@@ -42,34 +42,34 @@
    "why": "no usable source for \"natural gas compressor emissions reductions\""
   },
   "wb-se-prm-tcaq-fe-zs": {
-   "n": 1,
-   "at": "2026-12-01T23:15:56.155Z",
-   "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:teacher-training-programs-wb-se-prm-tcaq-fe-zs'"
+   "n": 2,
+   "at": "2026-12-17T01:57:02.752Z",
+   "why": "no usable source for \"incentives for female teacher recruitment\""
   },
   "wb-se-sec-tcaq-lo-fe-zs": {
-   "n": 1,
-   "at": "2026-12-01T23:19:04.719Z",
-   "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:teacher-training-programs-wb-se-sec-tcaq-lo-fe-z'"
+   "n": 2,
+   "at": "2026-12-17T02:00:18.357Z",
+   "why": "no usable source for \"incentives for female teacher recruitment\""
   },
   "wb-sp-dyn-conu-zs": {
-   "n": 1,
-   "at": "2026-12-01T23:21:32.378Z",
-   "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:community-based-family-planning'"
+   "n": 2,
+   "at": "2026-12-17T01:55:37.517Z",
+   "why": "no usable source for \"mobile clinics contraceptive access\""
   },
   "wb-en-ghg-co2-ip-mt-ce-ar5": {
-   "n": 1,
-   "at": "2026-12-01T23:22:00.011Z",
-   "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:carbon-capture-and-storage-wb-en-ghg-co2-ip-mt-c'"
+   "n": 2,
+   "at": "2026-12-17T01:54:43.964Z",
+   "why": "no usable source for \"renewable energy cuts industrial co2\""
   },
   "wb-sh-anm-nprg-zs": {
-   "n": 1,
-   "at": "2026-12-01T23:25:27.882Z",
-   "why": "held back by the test suite: not ok 101 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow'"
+   "n": 2,
+   "at": "2026-12-17T01:56:53.774Z",
+   "why": "no usable source for \"nutrition education improves iron intake\""
   },
   "wb-en-ghg-co2-tr-mt-ce-ar5": {
-   "n": 1,
-   "at": "2026-12-01T23:26:01.552Z",
-   "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 101 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow' | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence"
+   "n": 2,
+   "at": "2026-12-17T01:55:42.866Z",
+   "why": "no usable source for \"congestion pricing lowers co2 emissions\""
   },
   "wb-se-prm-cmpt-zs": {
    "n": 4,
@@ -77,9 +77,9 @@
    "why": "no usable source for \"teacher training student achievement\""
   },
   "wb-sh-dth-comm-zs": {
-   "n": 1,
-   "at": "2026-12-02T03:38:41.576Z",
-   "why": "held back by the test suite: not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:vaccination-programs'"
+   "n": 2,
+   "at": "2026-12-17T02:00:15.397Z",
+   "why": "no usable source for \"supplements reduce child mortality rates\""
   },
   "wb-sl-uem-neet-ma-me-zs": {
    "n": 4,
@@ -97,14 +97,14 @@
    "why": "no usable source for \"donor alignment gross capital formation\""
   },
   "who-nutoverweightprev": {
-   "n": 1,
-   "at": "2026-12-02T04:05:01.119Z",
-   "why": "held back by the test suite: not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 333 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error: 'ps:change:school-based-physical-activity-interventions' | not ok 366 - posts follow the hierarchy, sound human, end on a question, carry th"
+   "n": 2,
+   "at": "2026-12-17T02:00:41.117Z",
+   "why": "no usable source for \"healthy eating child weight\""
   },
   "who-nutrition-ant-whz-ne2": {
-   "n": 1,
-   "at": "2026-12-02T04:09:37.737Z",
-   "why": "held back by the test suite: not ok 101 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow'"
+   "n": 2,
+   "at": "2026-12-17T02:01:16.511Z",
+   "why": "no usable source for \"community healthy eating child weight\""
   },
   "wb-er-lnd-ptld-zs": {
    "n": 3,
@@ -330,6 +330,421 @@
    "n": 1,
    "at": "2026-12-16T22:04:59.407Z",
    "why": "no usable source for \"nutrition education improves anaemia outcomes\""
+  },
+  "wb-sl-uem-neet-fe-me-zs": {
+   "n": 1,
+   "at": "2026-12-17T01:54:47.940Z",
+   "why": "no usable source for \"youth employment subsidies labor market\""
+  },
+  "wb-eg-elc-loss-zs": {
+   "n": 1,
+   "at": "2026-12-17T01:54:50.888Z",
+   "why": "no usable source for \"grid upgrades minimize transmission losses\""
+  },
+  "wb-si-pov-umic-gp": {
+   "n": 1,
+   "at": "2026-12-17T01:54:54.122Z",
+   "why": "no usable source for \"vocational training employment poverty\""
+  },
+  "wb-dt-oda-alld-kd": {
+   "n": 1,
+   "at": "2026-12-17T01:54:57.211Z",
+   "why": "no usable source for \"sector wide approaches aid effectiveness\""
+  },
+  "sdg-7-1-2": {
+   "n": 1,
+   "at": "2026-12-17T01:55:00.275Z",
+   "why": "no usable source for \"biogas plant construction rural energy\""
+  },
+  "wb-fx-own-totl-yg-zs": {
+   "n": 1,
+   "at": "2026-12-17T01:55:04.440Z",
+   "why": "no usable source for \"youth savings accounts financial inclusion\""
+  },
+  "wb-it-net-user-fe-zs": {
+   "n": 1,
+   "at": "2026-12-17T01:55:07.343Z",
+   "why": "no usable source for \"online skills training female empowerment\""
+  },
+  "sdg-15-3-1": {
+   "n": 1,
+   "at": "2026-12-17T01:55:09.855Z",
+   "why": "no usable source for \"conservation agriculture prevents erosion\""
+  },
+  "sdg-16-2-2": {
+   "n": 1,
+   "at": "2026-12-17T01:55:12.948Z",
+   "why": "no usable source for \"community awareness campaigns human trafficking prevention\""
+  },
+  "sdg-2-2-2": {
+   "n": 1,
+   "at": "2026-12-17T01:55:16.922Z",
+   "why": "no usable source for \"nutrition education prevents child wasting\""
+  },
+  "sdg-8-7-1": {
+   "n": 1,
+   "at": "2026-12-17T01:55:19.541Z",
+   "why": "no usable source for \"school enrollment reduces child labor\""
+  },
+  "sdg-5-2-1": {
+   "n": 1,
+   "at": "2026-12-17T01:55:23.250Z",
+   "why": "no usable source for \"public awareness campaigns reduce violence\""
+  },
+  "sdg-11-6-1": {
+   "n": 1,
+   "at": "2026-12-17T01:55:27.412Z",
+   "why": "no usable source for \"community waste education solid waste management\""
+  },
+  "sdg-10-4-2": {
+   "n": 1,
+   "at": "2026-12-17T01:55:31.589Z",
+   "why": "no usable source for \"minimum wage increase reduces poverty\""
+  },
+  "sdg-13-2-2": {
+   "n": 1,
+   "at": "2026-12-17T01:55:34.520Z",
+   "why": "no usable source for \"carbon pricing mechanisms emission reductions\""
+  },
+  "wb-per-allsp-cov-pop-tot": {
+   "n": 1,
+   "at": "2026-12-17T01:55:45.465Z",
+   "why": "no usable source for \"unemployment insurance labor market\""
+  },
+  "wb-eg-elc-fosl-zs": {
+   "n": 1,
+   "at": "2026-12-17T01:55:48.125Z",
+   "why": "no usable source for \"carbon pricing reduces coal usage\""
+  },
+  "wb-si-pov-lmic-gp": {
+   "n": 1,
+   "at": "2026-12-17T01:55:50.817Z",
+   "why": "no usable source for \"vocational training employment rates\""
+  },
+  "wb-dt-oda-alld-cd": {
+   "n": 1,
+   "at": "2026-12-17T01:55:54.030Z",
+   "why": "no usable source for \"donor coordination mechanisms aid effectiveness\""
+  },
+  "sdg-7-1-1": {
+   "n": 1,
+   "at": "2026-12-17T01:55:56.567Z",
+   "why": "no usable source for \"microgrid installations rural electrification\""
+  },
+  "wb-fx-own-totl-zs": {
+   "n": 1,
+   "at": "2026-12-17T01:55:59.490Z",
+   "why": "no usable source for \"digital banking financial access expansion\""
+  },
+  "wb-it-net-user-ma-zs": {
+   "n": 1,
+   "at": "2026-12-17T01:56:02.303Z",
+   "why": "no usable source for \"low cost internet plans male adoption\""
+  },
+  "sdg-16-9-1": {
+   "n": 1,
+   "at": "2026-12-17T01:56:04.960Z",
+   "why": "no usable source for \"mobile units birth registration\""
+  },
+  "sdg-2-2-4": {
+   "n": 1,
+   "at": "2026-12-17T01:56:07.773Z",
+   "why": "no usable source for \"micronutrient supplementation dietary diversity\""
+  },
+  "sdg-8-3-1": {
+   "n": 1,
+   "at": "2026-12-17T01:56:43.871Z",
+   "why": "no usable source for \"microloans increase formal sector employment\""
+  },
+  "sdg-5-5-1": {
+   "n": 1,
+   "at": "2026-12-17T01:56:46.549Z",
+   "why": "no usable source for \"women mentorship political participation\""
+  },
+  "sdg-11-2-1": {
+   "n": 1,
+   "at": "2026-12-17T01:56:50.035Z",
+   "why": "no usable source for \"demand responsive transport social inclusion\""
+  },
+  "wb-en-ghg-co2-ag-mt-ce-ar5": {
+   "n": 1,
+   "at": "2026-12-17T01:57:10.624Z",
+   "why": "no usable source for \"optimized feed reduces livestock emissions\""
+  },
+  "wb-eg-elc-accs-ur-zs": {
+   "n": 1,
+   "at": "2026-12-17T01:57:15.764Z",
+   "why": "no usable source for \"microgrid installation urban energy access\""
+  },
+  "sdg-1-1-1": {
+   "n": 1,
+   "at": "2026-12-17T01:57:19.107Z",
+   "why": "no usable source for \"vocational training employment outcomes\""
+  },
+  "wb-dt-oda-odat-pc-zs": {
+   "n": 1,
+   "at": "2026-12-17T01:57:28.342Z",
+   "why": "no usable source for \"sector wide approach aid outcomes\""
+  },
+  "sdg-7-b-1": {
+   "n": 1,
+   "at": "2026-12-17T01:57:43.203Z",
+   "why": "no usable source for \"rural electrification programs renewable energy\""
+  },
+  "wb-fx-own-totl-ol-zs": {
+   "n": 1,
+   "at": "2026-12-17T01:58:07.240Z",
+   "why": "no usable source for \"digital banking accessibility older adults\""
+  },
+  "sdg-16-5-1": {
+   "n": 1,
+   "at": "2026-12-17T01:58:15.357Z",
+   "why": "no usable source for \"automation reduces bribe payments\""
+  },
+  "sdg-2-2-1": {
+   "n": 1,
+   "at": "2026-12-17T01:58:49.152Z",
+   "why": "no usable source for \"fortified food reduces child stunting\""
+  },
+  "sdg-8-6-1": {
+   "n": 1,
+   "at": "2026-12-17T01:59:17.785Z",
+   "why": "no usable source for \"mentorship coaching youth employment\""
+  },
+  "sdg-5-2-2": {
+   "n": 1,
+   "at": "2026-12-17T01:59:57.077Z",
+   "why": "no usable source for \"hotline services reduce sexual violence\""
+  },
+  "wb-en-ghg-ch4-wa-mt-ce-ar5": {
+   "n": 1,
+   "at": "2026-12-17T02:00:21.223Z",
+   "why": "no usable source for \"waste management infrastructure methane emissions\""
+  },
+  "wb-eg-elc-accs-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:00:24.484Z",
+   "why": "no usable source for \"microgrid electricity access expansion\""
+  },
+  "wb-si-pov-dday": {
+   "n": 1,
+   "at": "2026-12-17T02:00:27.716Z",
+   "why": "no usable source for \"vocational training employment poverty\""
+  },
+  "wb-dt-oda-odat-kd": {
+   "n": 1,
+   "at": "2026-12-17T02:00:31.109Z",
+   "why": "no usable source for \"sector wide approach development assistance\""
+  },
+  "wb-fx-own-totl-so-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:00:34.784Z",
+   "why": "no usable source for \"school savings programs financial education\""
+  },
+  "sdg-16-1-3": {
+   "n": 1,
+   "at": "2026-12-17T02:00:38.322Z",
+   "why": "no usable source for \"education reduces adolescent violence\""
+  },
+  "wb-se-pre-tcaq-ma-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:00:44.654Z",
+   "why": "no usable source for \"male educator mentorship programs effectiveness\""
+  },
+  "wb-en-ghg-co2-wa-mt-ce-ar5": {
+   "n": 1,
+   "at": "2026-12-17T02:00:47.589Z",
+   "why": "no usable source for \"composting organic waste reduces emissions\""
+  },
+  "wb-eg-elc-coal-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:00:50.389Z",
+   "why": "no usable source for \"energy efficiency lowers coal consumption\""
+  },
+  "sdg-1-4-1": {
+   "n": 1,
+   "at": "2026-12-17T02:00:53.958Z",
+   "why": "no usable source for \"rural electrification poverty alleviation\""
+  },
+  "wb-dt-oda-odat-cd": {
+   "n": 1,
+   "at": "2026-12-17T02:00:57.705Z",
+   "why": "no usable source for \"donor coordination mechanisms aid effectiveness\""
+  },
+  "wb-fx-own-totl-60-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:01:00.784Z",
+   "why": "no usable source for \"microfinance institution support account access\""
+  },
+  "sdg-16-3-1": {
+   "n": 1,
+   "at": "2026-12-17T02:01:05.351Z",
+   "why": "no usable source for \"online reporting increases victim disclosure\""
+  },
+  "wb-sh-dyn-2024": {
+   "n": 1,
+   "at": "2026-12-17T02:01:19.486Z",
+   "why": "no usable source for \"substance abuse prevention young adults\""
+  },
+  "wb-en-ghg-all-lu-mt-ce-ar5": {
+   "n": 1,
+   "at": "2026-12-17T02:01:26.239Z",
+   "why": "no usable source for \"sustainable land use mitigates emissions\""
+  },
+  "wb-eg-elc-petr-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:01:29.304Z",
+   "why": "no usable source for \"solar investments decrease oil electricity\""
+  },
+  "wb-si-pov-lmic": {
+   "n": 1,
+   "at": "2026-12-17T02:01:31.931Z",
+   "why": "no usable source for \"cash transfers poverty alleviation effects\""
+  },
+  "wb-dt-oda-oatl-kd": {
+   "n": 1,
+   "at": "2026-12-17T02:01:36.674Z",
+   "why": "no usable source for \"sector wide approach enhances aid impact\""
+  },
+  "sdg-16-2-3": {
+   "n": 1,
+   "at": "2026-12-17T02:01:39.576Z",
+   "why": "no usable source for \"parenting classes prevent child sexual abuse\""
+  },
+  "who-malaria-est-deaths": {
+   "n": 1,
+   "at": "2026-12-17T02:01:42.237Z",
+   "why": "no usable source for \"artemisinin therapy reduces malaria fatalities\""
+  },
+  "wb-se-prm-tcaq-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:01:45.398Z",
+   "why": "no usable source for \"incentives for qualified teachers hiring\""
+  },
+  "wb-en-ghg-n2o-fe-mt-ce-ar5": {
+   "n": 1,
+   "at": "2026-12-17T02:01:48.343Z",
+   "why": "no usable source for \"energy efficiency reduces fugitive emissions\""
+  },
+  "wb-eg-elc-rnwx-kh": {
+   "n": 1,
+   "at": "2026-12-17T02:01:51.547Z",
+   "why": "no usable source for \"community renewable energy electricity generation\""
+  },
+  "sdg-1-5-1": {
+   "n": 1,
+   "at": "2026-12-17T02:01:54.271Z",
+   "why": "no usable source for \"emergency preparedness training disaster outcomes\""
+  },
+  "wb-dt-oda-oatl-cd": {
+   "n": 1,
+   "at": "2026-12-17T02:01:58.427Z",
+   "why": "no usable source for \"donor coordination mechanisms aid effectiveness\""
+  },
+  "wb-sh-sta-owgh-me-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:02:02.275Z",
+   "why": "no usable source for \"physical activity child obesity\""
+  },
+  "wb-sh-dth-2024": {
+   "n": 1,
+   "at": "2026-12-17T02:02:05.981Z",
+   "why": "no usable source for \"substance abuse young adult deaths\""
+  },
+  "wb-en-ghg-n2o-ip-mt-ce-ar5": {
+   "n": 1,
+   "at": "2026-12-17T02:02:09.708Z",
+   "why": "no usable source for \"carbon capture reduces N2O emissions\""
+  },
+  "sdg-1-b-1": {
+   "n": 1,
+   "at": "2026-12-17T02:02:12.172Z",
+   "why": "no usable source for \"social pensions poverty mitigation\""
+  },
+  "who-nutrition-anaemia-nonpregnant-prev": {
+   "n": 1,
+   "at": "2026-12-17T02:02:14.860Z",
+   "why": "no usable source for \"food fortification anaemia decrease\""
+  },
+  "wb-se-sec-tcaq-lo-zs": {
+   "n": 1,
+   "at": "2026-12-17T02:02:17.994Z",
+   "why": "no usable source for \"incentives for teacher recruitment\""
+  },
+  "wb-en-ghg-ch4-tr-mt-ce-ar5": {
+   "n": 1,
+   "at": "2026-12-17T02:02:22.826Z",
+   "why": "no usable source for \"fuel efficiency reduces greenhouse gas\""
+  },
+  "sdg-1-2-2": {
+   "n": 1,
+   "at": "2026-12-17T02:02:56.659Z",
+   "why": "no usable source for \"vocational training employment poverty\""
+  },
+  "who-physicalactivity-ado-prev-0day": {
+   "n": 1,
+   "at": "2026-12-17T02:03:57.394Z",
+   "why": "no usable source for \"community fitness classes adolescent activity\""
+  },
+  "wb-se-prm-tenr": {
+   "n": 1,
+   "at": "2026-12-17T02:04:00.387Z",
+   "why": "no usable source for \"teacher training primary education\""
+  },
+  "wb-en-ghg-co2-ic-mt-ce-ar5": {
+   "n": 1,
+   "at": "2026-12-17T02:04:03.096Z",
+   "why": "no usable source for \"energy efficiency reduces co2 emissions\""
+  },
+  "sdg-1-3-1": {
+   "n": 1,
+   "at": "2026-12-17T02:04:06.542Z",
+   "why": "no usable source for \"universal health coverage poverty\""
+  },
+  "who-uhc-sci-rmnch": {
+   "n": 1,
+   "at": "2026-12-17T02:04:09.433Z",
+   "why": "no usable source for \"reproductive health education service utilization\""
+  },
+  "wb-sh-dth-1014": {
+   "n": 1,
+   "at": "2026-12-17T02:04:12.866Z",
+   "why": "no usable source for \"safe schools initiatives injury prevention\""
+  },
+  "wb-en-ghg-ch4-ic-mt-ce-ar5": {
+   "n": 1,
+   "at": "2026-12-17T02:04:15.933Z",
+   "why": "no usable source for \"combustion efficiency methane emissions savings\""
+  },
+  "sdg-1-2-1": {
+   "n": 1,
+   "at": "2026-12-17T02:04:19.211Z",
+   "why": "no usable source for \"vocational training employment poverty\""
+  },
+  "wb-sh-prg-anem": {
+   "n": 1,
+   "at": "2026-12-17T02:04:22.803Z",
+   "why": "no usable source for \"fortified foods decrease anemia rates\""
+  },
+  "wb-se-prm-nenr": {
+   "n": 1,
+   "at": "2026-12-17T02:04:26.573Z",
+   "why": "no usable source for \"teacher training primary education enrollment\""
+  },
+  "wb-en-ghg-co2-bu-mt-ce-ar5": {
+   "n": 1,
+   "at": "2026-12-17T02:04:30.369Z",
+   "why": "no usable source for \"solar panels CO2 emissions reduction\""
+  },
+  "sdg-1-a-1": {
+   "n": 1,
+   "at": "2026-12-17T02:04:33.505Z",
+   "why": "no usable source for \"village savings poverty reduction impacts\""
+  },
+  "who-physicalactivity-ado-prev-7day": {
+   "n": 1,
+   "at": "2026-12-17T02:04:35.088Z",
+   "why": "no candidate had usable sources"
   }
  },
  "declined": {},
@@ -673,5 +1088,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-16T22:04:59.407Z"
+ "at": "2026-12-17T02:04:35.088Z"
 }
