@@ -1,6 +1,6 @@
 {
  "schema": "ps-impl-evidence/1",
- "at": "2026-12-17T18:01:40.825Z",
+ "at": "2026-12-17T22:25:40.335Z",
  "note": "Real papers with a DOI that resolved at Crossref and an abstract that names the intervention. A lead to read, never a finding.",
  "items": {
   "emissions-market": {
@@ -202,7 +202,7 @@
    ]
   },
   "teacher-training-programs": {
-   "at": "2026-12-09T11:55:28.913Z",
+   "at": "2026-12-17T22:25:37.569Z",
    "query": "Implement Teacher Training Programs Increase Trained",
    "hits": [
     {
@@ -229,7 +229,7 @@
    ]
   },
   "sustainable-agriculture-practices": {
-   "at": "2026-12-09T11:55:44.331Z",
+   "at": "2026-12-17T22:25:38.108Z",
    "query": "Implement sustainable agriculture practices reduce nitrous",
    "hits": [
     {
@@ -256,7 +256,7 @@
    ]
   },
   "f-gas-emission-reduction": {
-   "at": "2026-12-09T11:56:05.704Z",
+   "at": "2026-12-17T22:25:38.865Z",
    "query": "Reduce F-gas emissions from industrial processes",
    "hits": [
     {
@@ -283,7 +283,7 @@
    ]
   },
   "renewable-energy-subsidies": {
-   "at": "2026-12-09T11:56:36.646Z",
+   "at": "2026-12-17T22:25:39.295Z",
    "query": "Implement renewable energy subsidies reduce greenhouse",
    "hits": [
     {
@@ -310,7 +310,7 @@
    ]
   },
   "emergency-shelter-provision": {
-   "at": "2026-12-09T11:56:45.893Z",
+   "at": "2026-12-17T22:25:39.778Z",
    "query": "Provide emergency shelter internally displaced persons",
    "hits": [
     {
@@ -337,7 +337,7 @@
    ]
   },
   "lifestyle-intervention-program-for-diabetes": {
-   "at": "2026-12-09T11:57:13.390Z",
+   "at": "2026-12-17T22:25:40.335Z",
    "query": "Implement lifestyle intervention program reduce diabetes",
    "hits": [
     {
@@ -696,52 +696,28 @@
  },
  "log": [
   {
-   "id": "emissions-market",
-   "event": "kept 2 of 8"
-  },
-  {
-   "id": "tb-community-screening",
-   "event": "kept 3 of 8"
-  },
-  {
-   "id": "smartphones-for-women",
-   "event": "kept 2 of 8"
-  },
-  {
-   "id": "clean-cooking",
-   "event": "kept 1 of 8"
-  },
-  {
-   "id": "tuberculosis-intervention",
-   "event": "kept 1 of 8"
-  },
-  {
-   "id": "immunisation",
-   "event": "kept 3 of 8"
-  },
-  {
    "id": "teacher-training-programs",
-   "event": "deferred: request budget"
+   "event": "kept 3 of 8"
   },
   {
    "id": "sustainable-agriculture-practices",
-   "event": "deferred: request budget"
+   "event": "kept 3 of 8"
   },
   {
    "id": "f-gas-emission-reduction",
-   "event": "deferred: request budget"
+   "event": "kept 3 of 8"
   },
   {
    "id": "renewable-energy-subsidies",
-   "event": "deferred: request budget"
+   "event": "kept 3 of 8"
   },
   {
    "id": "emergency-shelter-provision",
-   "event": "deferred: request budget"
+   "event": "kept 3 of 8"
   },
   {
    "id": "lifestyle-intervention-program-for-diabetes",
-   "event": "deferred: request budget"
+   "event": "kept 3 of 8"
   }
  ]
 }

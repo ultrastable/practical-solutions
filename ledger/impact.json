@@ -1,11 +1,12 @@
 {
- "at": "2026-12-17T18:01:57.209Z",
+ "at": "2026-12-17T22:25:45.614Z",
  "readings": {
   "impact.ready_share": 0.508,
   "impact.held_back": 3,
   "impact.problems_covered": 0.952,
   "impact.problems_seeking": 776,
-  "impact.catalogue_size": 82
+  "impact.catalogue_size": 82,
+  "reach.views_30d": 36973
  },
  "assessments": [
   {
@@ -42,6 +43,13 @@
    "gap": 9,
    "value": 82,
    "change": 0.011
+  },
+  {
+   "id": "reach.views_30d",
+   "status": "rising",
+   "gap": 3698,
+   "value": 36973,
+   "change": 0.1744
   }
  ],
  "series": {
@@ -432,7 +440,7 @@
    },
    {
     "at": 1797503289197,
-    "v": 36379
+    "v": 36973
    }
   ],
   "impact.problems_seeking": [
@@ -1140,7 +1148,10 @@
    "predicted": 0.517,
    "due": 1797533488924,
    "prediction": "impact.ready_share >= 0.517 within 168 h",
-   "at": 1796928696757
+   "at": 1796928696757,
+   "outcome": "missed",
+   "settled_at": 1797546345610,
+   "reading": 0.508
   },
   {
    "key": "ready:cash",
@@ -1151,7 +1162,10 @@
    "predicted": 0.517,
    "due": 1797533488924,
    "prediction": "impact.ready_share >= 0.517 within 168 h",
-   "at": 1796928696757
+   "at": 1796928696757,
+   "outcome": "missed",
+   "settled_at": 1797546345610,
+   "reading": 0.508
   },
   {
    "key": "ready:rural-electrification",
@@ -1162,7 +1176,10 @@
    "predicted": 0.517,
    "due": 1797533488924,
    "prediction": "impact.ready_share >= 0.517 within 168 h",
-   "at": 1796928696757
+   "at": 1796928696757,
+   "outcome": "missed",
+   "settled_at": 1797546345610,
+   "reading": 0.508
   },
   {
    "key": "ready:graduation",
@@ -1173,7 +1190,10 @@
    "predicted": 0.517,
    "due": 1797533488924,
    "prediction": "impact.ready_share >= 0.517 within 168 h",
-   "at": 1796928696757
+   "at": 1796928696757,
+   "outcome": "missed",
+   "settled_at": 1797546345610,
+   "reading": 0.508
   },
   {
    "key": "ready:clean-cooking",
@@ -1184,7 +1204,10 @@
    "predicted": 0.517,
    "due": 1797533488924,
    "prediction": "impact.ready_share >= 0.517 within 168 h",
-   "at": 1796928696757
+   "at": 1796928696757,
+   "outcome": "missed",
+   "settled_at": 1797546345610,
+   "reading": 0.508
   },
   {
    "key": "ready:latrine-subsidy",
@@ -1195,7 +1218,10 @@
    "predicted": 0.517,
    "due": 1797533488924,
    "prediction": "impact.ready_share >= 0.517 within 168 h",
-   "at": 1796928696757
+   "at": 1796928696757,
+   "outcome": "missed",
+   "settled_at": 1797546345610,
+   "reading": 0.508
   },
   {
    "key": "ready:tuberculosis-intervention",
