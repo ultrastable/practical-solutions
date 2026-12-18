@@ -244,6 +244,18 @@
   "who-recommended-insecticide-treated-bed-nets": {
    "at": "2026-12-13T19:53:36.439Z",
    "outcome": "rejected"
+  },
+  "community-based-health-insurance-who-finprotecti": {
+   "at": "2026-12-18T11:16:05.948Z",
+   "outcome": "no sources: Europe PMC HTTP 503"
+  },
+  "leak-detection-and-repair": {
+   "at": "2026-12-18T11:16:05.948Z",
+   "outcome": "rejected"
+  },
+  "teacher-training-programs-wb-se-sec-tcaq-up-ma-z": {
+   "at": "2026-12-18T11:16:05.948Z",
+   "outcome": "no change proposed: None of the provided sources contain information about teacher training programs, male teacher percentages, or the involvement of UNESCO, the EU's Erasmus Programme, or the World Bank, so there is no "
   }
  },
  "proposals": [
@@ -1469,6 +1481,35 @@
    "status": "rejected",
    "reason": "evidence check failed: numbers not in the abstract: 2026; the old text is not found exactly once in the source file",
    "at": "2026-12-17T11:38:56.753Z"
+  },
+  {
+   "id": "35186c21c899",
+   "entry": "leak-detection-and-repair",
+   "field": "claim",
+   "old": "Leak detection and repair can reduce methane emissions by 30%, according to the Environmental Protection Agency (EPA).",
+   "new": "Leak detection and repair (LDAR) surveys can reduce detected emissions by about 50% at fully compliant sites, according to a study of British Columbia regulated LDAR programs.",
+   "source": {
+    "url": "https://europepmc.org/article/MED/41262187",
+    "title": "The Efficacy of Methane Leak Detection and Repair (LDAR) Programs in Practice."
+   },
+   "quote": "3×/year optical gas imaging (OGI)-based LDAR surveys reduce detected emissions by half at fully compliant sites.",
+   "why": "The entry's 30% reduction claim is not supported; source 3 reports a roughly 50% reduction.",
+   "proposer": {
+    "id": "gpt-oss-120b",
+    "vendor": "openai",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "numbers not in the abstract: 50",
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: numbers not in the abstract: 50; the old text is not found exactly once in the source file",
+   "at": "2026-12-18T11:16:05.948Z"
   }
  ],
  "health": {
@@ -1541,7 +1582,7 @@
    "last": "worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
   },
   "gpt-oss-120b": {
-   "calls": 55,
+   "calls": 57,
    "errors": 2,
    "last": "empty"
   },
@@ -1589,23 +1630,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-18T11:24:54.426Z",
-   "examined": 3,
-   "proposed": 1,
-   "accepted": 0,
-   "uncertain": 0,
-   "rejected": 1,
-   "pending": 0,
-   "none": 2,
-   "panel_failures": 0,
-   "failures": [
-    "glm-5.3-flash: worker-ai HTTP 502 5035: Model @cf/zai-org/glm-5.3-flash is not available on the Workers Free plan. Upgrade t",
-    "kimi-k2.6: worker-ai HTTP 502 5035: Model @cf/moonshotai/kimi-k2.6 is not available on the Workers Free plan. Upgrade to",
-    "deepseek-v4-flash: worker-ai HTTP 502 5035: Model @cf/deepseek-ai/deepseek-v4-flash-0731 is not available on the Workers Free pl",
-    "nemotron-3: unparseable"
-   ]
-  },
   {
    "at": "2026-11-18T13:55:28.790Z",
    "examined": 3,
@@ -1973,11 +1997,23 @@
    "none": 2,
    "panel_failures": 0,
    "failures": []
+  },
+  {
+   "at": "2026-12-18T11:16:05.948Z",
+   "examined": 3,
+   "proposed": 1,
+   "accepted": 0,
+   "uncertain": 0,
+   "rejected": 1,
+   "pending": 0,
+   "none": 1,
+   "panel_failures": 0,
+   "failures": []
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-12-17T11:38:56.753Z"
+ "at": "2026-12-18T11:16:05.948Z"
 }
