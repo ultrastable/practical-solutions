@@ -28,6 +28,8 @@ export const DATES = {
  "solution:faostat-sustainable-agriculture-practices": "2026-12-02T03:46:47.363Z",
  "solution:financial-inclusion-programs": "2026-12-16T12:32:51.255Z",
  "solution:financial-inclusion-programs-for-remittances": "2026-12-02T03:50:49.604Z",
+ "solution:food-assistance-programs": "2026-12-18T06:39:43.674Z",
+ "solution:food-assistance-programs-sdg-2-1-2": "2026-12-18T06:40:39.235Z",
  "solution:food-stamp-program": "2026-12-17T21:17:47.620Z",
  "solution:friendship-bench": "2026-11-21T11:07:20+00:00",
  "solution:graduation": "2026-11-21T11:07:20+00:00",
