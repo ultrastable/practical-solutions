@@ -1,6 +1,6 @@
 {
  "schema": "ps-redteam/1",
- "at": "2026-12-17T11:15:00.411Z",
+ "at": "2026-12-18T10:47:19.739Z",
  "model": "workers-ai (tenant model Worker)",
  "bySubject": {
   "cash": {
@@ -1186,14 +1186,14 @@
    ]
   },
   "f-gas-emission-reduction": {
-   "at": "2026-12-01T23:08:14.702Z",
+   "at": "2026-12-18T10:47:19.739Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Process optimization and redesign have no significant impact on F-gas emissions",
-     "falsifier": "Observation of no reduction in F-gas emissions after implementing process optimization and redesign in multiple industrial processes",
+     "challenge": "Inadequate representation of stakeholders",
+     "falsifier": "Identification of industrial processes where optimization and redesign have no significant impact on F-gas emissions for marginalized communities",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1201,8 +1201,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "The guidelines for reducing F-gas emissions may not account for specific industrial processes that could be negatively impacted",
-     "falsifier": "Identification of industrial processes where process optimization and redesign lead to increased F-gas emissions or significant economic harm",
+     "challenge": "Assumed linear relationship between process optimization and emissions reduction",
+     "falsifier": "Discovery of non-linear relationships between process optimization and F-gas emissions reduction in industrial settings",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1210,17 +1210,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "The assumption that all industrial processes can be optimized or redesigned to reduce F-gas emissions without significant drawbacks",
-     "falsifier": "Discovery of a common industrial process where the cost or feasibility of optimization and redesign makes it impractical for reducing F-gas emissions",
-     "severity": 2,
-     "source": "model",
-     "family": "meta"
-    },
-    {
-     "pass": "red_team",
-     "q": 15,
-     "challenge": "Potential long-term unintended consequences of process optimization and redesign on F-gas emissions",
-     "falsifier": "Evidence of increased F-gas emissions over the long term due to unforeseen consequences of optimized or redesigned industrial processes",
+     "challenge": "Overestimation of emissions reduction potential",
+     "falsifier": "Post-implementation assessment revealing less than 10% reduction in F-gas emissions from optimized and redesigned industrial processes",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -2487,6 +2478,132 @@
      "q": 15,
      "challenge": "Overreliance on unproven technology",
      "falsifier": "Identification of critical technological flaws or unforeseen consequences that render carbon capture and storage ineffective",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    }
+   ]
+  },
+  "community-based-health-insurance-who-finprotecti": {
+   "at": "2026-12-18T10:47:19.739Z",
+   "family": "meta",
+   "findings": [
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Increased household health expenditures",
+     "falsifier": "Observation of a significant increase in the proportion of the population pushed below a relative poverty line by household health expenditures after implementing Community-Based Health Insurance",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Vulnerable populations with limited access to healthcare",
+     "falsifier": "Evidence of community-based health insurance schemes exacerbating existing health disparities and increasing financial burdens on low-income households",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Assumption of long-term sustainability",
+     "falsifier": "Discovery of community-based health insurance schemes collapsing due to financial instability or lack of participation, leading to increased household health expenditures",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Inadequate risk pooling and premium setting",
+     "falsifier": "Analysis revealing that community-based health insurance schemes are not adequately designed to manage risk, leading to insufficient funds to cover healthcare costs and increased financial burdens on households",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    }
+   ]
+  },
+  "leak-detection-and-repair": {
+   "at": "2026-12-18T10:47:19.739Z",
+   "family": "meta",
+   "findings": [
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Ineffectiveness of Leak Detection and Repair",
+     "falsifier": "Observation of no significant reduction in methane emissions despite widespread implementation of leak detection and repair programs",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Inequitable Distribution of Emissions Reduction Benefits",
+     "falsifier": "Discovery that communities near oil and gas operations do not experience a proportional decrease in methane exposure despite leak detection and repair efforts",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Assumed Consistency in Leak Detection and Repair Effectiveness",
+     "falsifier": "Evidence showing that leak detection and repair effectiveness varies significantly across different types of oil and gas operations, contradicting the assumed uniform efficacy",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Overestimation of Leak Detection and Repair Potential",
+     "falsifier": "A pre-mortem analysis revealing that the 30% reduction estimate is based on overly optimistic assumptions about the frequency and effectiveness of leak detection and repair practices",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    }
+   ]
+  },
+  "teacher-training-programs-wb-se-sec-tcaq-up-ma-z": {
+   "at": "2026-12-18T10:47:19.739Z",
+   "family": "meta",
+   "findings": [
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Lack of correlation between training programs and increase in male teachers",
+     "falsifier": "A study showing no significant increase in trained male teachers after implementing similar programs",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Inequitable distribution of resources",
+     "falsifier": "Evidence of disproportionate allocation of resources to male teachers, negatively impacting female teachers or other demographics",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Assumed causality between training and retention",
+     "falsifier": "Data indicating that trained male teachers are not more likely to stay in upper secondary education than untrained male teachers",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Inadequate program design or implementation",
+     "falsifier": "An evaluation revealing significant design flaws or ineffective execution of the teacher training programs",
      "severity": 2,
      "source": "model",
      "family": "meta"
