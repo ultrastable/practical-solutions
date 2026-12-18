@@ -103,6 +103,7 @@ export const DATES = {
  "solution:vita": "2026-11-21T11:07:20+00:00",
  "solution:vocational-training-programs": "2026-12-02T03:44:02.812Z",
  "solution:watershed-management-practices": "2026-12-17T10:31:44.180Z",
+ "solution:who-community-based-health-insurance": "2026-12-18T00:46:24.110Z",
  "solution:who-recommended-emissions-control": "2026-12-17T10:32:49.700Z",
  "solution:who-recommended-insecticide-treated-bed-nets": "2026-12-02T03:46:47.360Z",
  "solution:women-leaders": "2026-11-21T11:07:20+00:00",
