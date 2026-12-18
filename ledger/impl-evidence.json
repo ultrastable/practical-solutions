@@ -1,6 +1,6 @@
 {
  "schema": "ps-impl-evidence/1",
- "at": "2026-12-18T05:51:17.054Z",
+ "at": "2026-12-18T13:16:34.519Z",
  "note": "Real papers with a DOI that resolved at Crossref and an abstract that names the intervention. A lead to read, never a finding.",
  "items": {
   "emissions-market": {
@@ -84,7 +84,7 @@
    ]
   },
   "cash": {
-   "at": "2026-12-11T11:07:12.631Z",
+   "at": "2026-12-18T13:16:26.370Z",
    "query": "Give unconditional cash directly poor",
    "hits": [
     {
@@ -124,7 +124,7 @@
    ]
   },
   "rural-electrification": {
-   "at": "2026-12-11T11:07:23.777Z",
+   "at": "2026-12-18T13:16:27.438Z",
    "query": "Subsidise grid connections rural",
    "hits": [
     {
@@ -137,7 +137,7 @@
    ]
   },
   "graduation": {
-   "at": "2026-12-11T11:07:35.215Z",
+   "at": "2026-12-18T13:16:29.363Z",
    "query": "graduation approach bundle asset training savings",
    "hits": [
     {
@@ -157,7 +157,7 @@
    ]
   },
   "latrine-subsidy": {
-   "at": "2026-12-11T11:07:36.804Z",
+   "at": "2026-12-18T13:16:29.795Z",
    "query": "Subsidise hygienic latrines poorest alongside community",
    "hits": []
   },
@@ -175,7 +175,7 @@
    ]
   },
   "reducing-newborn-deaths": {
-   "at": "2026-12-11T11:07:50.164Z",
+   "at": "2026-12-18T13:16:33.023Z",
    "query": "Reduce Newborn Deaths",
    "hits": [
     {
@@ -364,7 +364,7 @@
    ]
   },
   "migrant-rescue-operations": {
-   "at": "2026-12-11T11:07:50.578Z",
+   "at": "2026-12-18T13:16:34.519Z",
    "query": "Conduct migrant rescue operations reduce deaths",
    "hits": [
     {
@@ -750,11 +750,27 @@
  },
  "log": [
   {
-   "id": "teacher-training-programs-wb-se-sec-tcaq-up-ma-z",
+   "id": "cash",
+   "event": "kept 1 of 8"
+  },
+  {
+   "id": "rural-electrification",
+   "event": "kept 1 of 8"
+  },
+  {
+   "id": "graduation",
+   "event": "kept 2 of 8"
+  },
+  {
+   "id": "latrine-subsidy",
+   "event": "kept 0 of 0"
+  },
+  {
+   "id": "reducing-newborn-deaths",
    "event": "kept 3 of 8"
   },
   {
-   "id": "leak-detection-and-repair",
+   "id": "migrant-rescue-operations",
    "event": "kept 3 of 8"
   }
  ]

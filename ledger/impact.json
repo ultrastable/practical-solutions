@@ -1,12 +1,12 @@
 {
- "at": "2026-12-18T05:51:30.481Z",
+ "at": "2026-12-18T13:16:48.429Z",
  "readings": {
   "impact.ready_share": 0.5,
   "impact.held_back": 3,
   "impact.problems_covered": 0.952,
   "impact.problems_seeking": 773,
   "impact.catalogue_size": 85,
-  "reach.views_30d": 36768
+  "reach.views_30d": 37166
  },
  "assessments": [
   {
@@ -47,9 +47,9 @@
   {
    "id": "reach.views_30d",
    "status": "rising",
-   "gap": 3903,
-   "value": 36768,
-   "change": 0.1694
+   "gap": 3717,
+   "value": 37166,
+   "change": 0.1782
   }
  ],
  "series": {
@@ -129,6 +129,10 @@
    {
     "at": 1797503289197,
     "v": 0.5
+   },
+   {
+    "at": 1797599800037,
+    "v": 0.5
    }
   ],
   "impact.held_back": [
@@ -206,6 +210,10 @@
    },
    {
     "at": 1797503289197,
+    "v": 3
+   },
+   {
+    "at": 1797599800037,
     "v": 3
    }
   ],
@@ -285,6 +293,10 @@
    {
     "at": 1797503289197,
     "v": 0.952
+   },
+   {
+    "at": 1797599800037,
+    "v": 0.952
    }
   ],
   "impact.catalogue_size": [
@@ -362,6 +374,10 @@
    },
    {
     "at": 1797503289197,
+    "v": 85
+   },
+   {
+    "at": 1797599800037,
     "v": 85
    }
   ],
@@ -441,6 +457,10 @@
    {
     "at": 1797503289197,
     "v": 36768
+   },
+   {
+    "at": 1797599800037,
+    "v": 37166
    }
   ],
   "impact.problems_seeking": [
@@ -518,6 +538,10 @@
    },
    {
     "at": 1797503289197,
+    "v": 773
+   },
+   {
+    "at": 1797599800037,
     "v": 773
    }
   ]
@@ -1232,7 +1256,10 @@
    "predicted": 0.517,
    "due": 1797592075388,
    "prediction": "impact.ready_share >= 0.517 within 168 h",
-   "at": 1796987277731
+   "at": 1796987277731,
+   "outcome": "missed",
+   "settled_at": 1797599800037,
+   "reading": 0.5
   },
   {
    "key": "ready:reducing-newborn-deaths",
@@ -1243,7 +1270,10 @@
    "predicted": 0.517,
    "due": 1797592075388,
    "prediction": "impact.ready_share >= 0.517 within 168 h",
-   "at": 1796987277731
+   "at": 1796987277731,
+   "outcome": "missed",
+   "settled_at": 1797599800037,
+   "reading": 0.5
   },
   {
    "key": "ready:teacher-training-programs",
@@ -1310,6 +1340,72 @@
    "due": 1798177882282,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
    "at": 1797573090481
+  },
+  {
+   "key": "ready:migrant-rescue-operations",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.516,
+   "due": 1798204600037,
+   "prediction": "impact.ready_share >= 0.516 within 168 h",
+   "at": 1797599808429
+  },
+  {
+   "key": "ready:renewable-energy-integration",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.516,
+   "due": 1798204600037,
+   "prediction": "impact.ready_share >= 0.516 within 168 h",
+   "at": 1797599808429
+  },
+  {
+   "key": "ready:electric-vehicle-incentives",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.516,
+   "due": 1798204600037,
+   "prediction": "impact.ready_share >= 0.516 within 168 h",
+   "at": 1797599808429
+  },
+  {
+   "key": "ready:mentorship-for-female-teachers",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.516,
+   "due": 1798204600037,
+   "prediction": "impact.ready_share >= 0.516 within 168 h",
+   "at": 1797599808429
+  },
+  {
+   "key": "ready:renewable-energy-subsidies-wb-en-ghg-all-mt-ce-a",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.516,
+   "due": 1798204600037,
+   "prediction": "impact.ready_share >= 0.516 within 168 h",
+   "at": 1797599808429
+  },
+  {
+   "key": "ready:inclusive-school-infrastructure",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.516,
+   "due": 1798204600037,
+   "prediction": "impact.ready_share >= 0.516 within 168 h",
+   "at": 1797599808429
   }
  ]
 }
