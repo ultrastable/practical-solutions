@@ -360,12 +360,12 @@
   },
   "nl": {
    "live": false,
-   "coverage": 0.071,
-   "segments": 82,
-   "of": 12663,
+   "coverage": 0.118,
+   "segments": 380,
+   "of": 12863,
    "shards": [
-    "ad3135a4fd76fe1d",
-    "46615ac97972728d",
+    "8059ccd0fe575ca8",
+    "3d5b3d211f84510c",
     "ca3d163bab055381",
     "ca3d163bab055381",
     "ca3d163bab055381",
@@ -373,7 +373,7 @@
     "ca3d163bab055381",
     "ca3d163bab055381"
    ],
-   "at": "2026-12-09T18:30:14.245Z"
+   "at": "2026-12-18T10:50:00.798Z"
   },
   "he": {
    "live": false,
@@ -428,19 +428,19 @@
   }
  },
  "source": "en",
- "at": "2026-12-17T11:17:12.845Z",
- "total_segments": 12753,
+ "at": "2026-12-18T10:50:00.798Z",
+ "total_segments": 12863,
  "last_run": {
-  "at": "2026-12-17T11:17:12.845Z",
+  "at": "2026-12-18T10:50:00.798Z",
   "report": {
-   "es": {
-    "before": 73,
+   "nl": {
+    "before": 81,
     "rejected": {
-     "missing": 2
+     "numbers changed": 1
     },
     "calls": 12,
-    "after": 371,
-    "coverage": 0.117,
+    "after": 380,
+    "coverage": 0.118,
     "live": false
    }
   }
