@@ -18,12 +18,12 @@
    "outcome": "no change proposed: None of the provided sources directly address or contradict any specific field in the entry."
   },
   "emissions-market": {
-   "at": "2026-11-27T15:01:47.445Z",
-   "outcome": "no change proposed: None of the provided sources discuss a cap‑and‑trade market, continuous emission monitoring, or any study in Surat, India, so there is no evidence to correct any field."
+   "at": "2026-12-19T10:44:20.082Z",
+   "outcome": "no change proposed: None of the provided sources mention a cap‑and‑trade study in Surat, India, so there is no evidence to correct any field."
   },
   "friendship-bench": {
-   "at": "2026-11-27T15:01:47.445Z",
-   "outcome": "uncertain"
+   "at": "2026-12-19T10:44:20.082Z",
+   "outcome": "accepted"
   },
   "graduation": {
    "at": "2026-11-27T15:01:47.445Z",
@@ -102,7 +102,7 @@
    "outcome": "rejected"
   },
   "tuberculosis-intervention": {
-   "at": "2026-11-26T15:09:31.882Z",
+   "at": "2026-12-19T10:44:20.082Z",
    "outcome": "rejected"
   },
   "birth-registration-outreach-program": {
@@ -1510,6 +1510,75 @@
    "status": "rejected",
    "reason": "evidence check failed: numbers not in the abstract: 50; the old text is not found exactly once in the source file",
    "at": "2026-12-18T11:16:05.948Z"
+  },
+  {
+   "id": "76e322536d02",
+   "entry": "tuberculosis-intervention",
+   "field": "first_test",
+   "old": "Pilot improved treatment protocols in a single district",
+   "new": "Pilot community‑based service packages in selected districts before national scale‑up",
+   "source": {
+    "url": "https://europepmc.org/article/MED/40936980",
+    "title": "Implementing standardised community-based service package to improve TB outcomes in six countries."
+   },
+   "quote": "standardised community-based service packages were adapted and gradually introduced to support clinical TB care.",
+   "why": "The entry’s single‑district pilot is not reflected in the source, which describes pilots across selected districts or regions.",
+   "proposer": {
+    "id": "gpt-oss-120b",
+    "vendor": "openai",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: the old text is not found exactly once in the source file",
+   "at": "2026-12-19T10:44:20.082Z"
+  },
+  {
+   "id": "34fd930da19b",
+   "entry": "friendship-bench",
+   "field": "claim",
+   "old": "Trained grandmothers delivering brief problem-solving therapy cut symptoms of common mental disorders at low cost.",
+   "new": "Lay health workers delivering brief problem‑solving therapy can reduce symptoms of common mental disorders at low cost.",
+   "source": {
+    "url": "https://europepmc.org/article/MED/42553210",
+    "title": "Delivering low-intensity psychological interventions in low- and middle-income countries: A systematic review and meta-ethnographic synthesis of lay health workers' experiences."
+   },
+   "quote": "Although trials show LHW-delivered LIPIs can reduce symptoms, less is known about LHWs' experiences or the relational and emotional demands of delivery.",
+   "why": "The entry incorrectly specifies grandmothers; sources describe lay health workers generally, not grandmothers.",
+   "proposer": {
+    "id": "gpt-oss-120b",
+    "vendor": "openai",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "checks": {
+    "ok": true,
+    "failed": []
+   },
+   "votes": [
+    {
+     "id": "llama-3.3-70b",
+     "vendor": "meta",
+     "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+     "verdict": "supports",
+     "reason": "The abstract states that lay health workers delivering low-intensity psychological interventions can reduce symptoms of depression and anxiety, which are common mental disorders, and mentions the need"
+    },
+    {
+     "id": "mistral-small-3.1",
+     "vendor": "mistral",
+     "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+     "verdict": "supports",
+     "reason": "The abstract mentions that lay health workers (LHWs) delivering low-intensity psychological interventions (LIPIs) can reduce symptoms of depression and anxiety, which are common mental disorders."
+    }
+   ],
+   "status": "rejected",
+   "reason": "applying it failed: Command failed: npm test",
+   "at": "2026-12-19T10:44:20.082Z"
   }
  ],
  "health": {
@@ -1548,7 +1617,7 @@
    "last": "Unexpected token 'O', \"OK\r\n\" is not valid JSON"
   },
   "mistral-small-3.1": {
-   "calls": 22,
+   "calls": 23,
    "errors": 0
   },
   "gemma-4": {
@@ -1582,12 +1651,12 @@
    "last": "worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
   },
   "gpt-oss-120b": {
-   "calls": 57,
+   "calls": 60,
    "errors": 2,
    "last": "empty"
   },
   "llama-3.3-70b": {
-   "calls": 16,
+   "calls": 17,
    "errors": 0
   }
  },
@@ -1627,21 +1696,16 @@
     "meta": "supports",
     "mistral": "contradicts"
    }
+  },
+  {
+   "id": "34fd930da19b",
+   "votes": {
+    "meta": "supports",
+    "mistral": "supports"
+   }
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-18T13:55:28.790Z",
-   "examined": 3,
-   "proposed": 0,
-   "accepted": 0,
-   "uncertain": 0,
-   "rejected": 0,
-   "pending": 0,
-   "none": 2,
-   "panel_failures": 0,
-   "failures": []
-  },
   {
    "at": "2026-11-19T14:24:35.317Z",
    "examined": 3,
@@ -2009,11 +2073,23 @@
    "none": 1,
    "panel_failures": 0,
    "failures": []
+  },
+  {
+   "at": "2026-12-19T10:44:20.082Z",
+   "examined": 3,
+   "proposed": 2,
+   "accepted": 1,
+   "uncertain": 0,
+   "rejected": 1,
+   "pending": 0,
+   "none": 1,
+   "panel_failures": 0,
+   "failures": []
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-12-18T11:16:05.948Z"
+ "at": "2026-12-19T10:44:20.082Z"
 }
