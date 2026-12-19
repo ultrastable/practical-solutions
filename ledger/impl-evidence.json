@@ -1,6 +1,6 @@
 {
  "schema": "ps-impl-evidence/1",
- "at": "2026-12-19T09:36:45.802Z",
+ "at": "2026-12-19T15:08:44.881Z",
  "note": "Real papers with a DOI that resolved at Crossref and an abstract that names the intervention. A lead to read, never a finding.",
  "items": {
   "emissions-market": {
@@ -748,22 +748,5 @@
    ]
   }
  },
- "log": [
-  {
-   "id": "electric-vehicle-incentives",
-   "event": "kept 3 of 8"
-  },
-  {
-   "id": "mentorship-for-female-teachers",
-   "event": "kept 3 of 8"
-  },
-  {
-   "id": "inclusive-school-infrastructure",
-   "event": "kept 3 of 8"
-  },
-  {
-   "id": "renewable-energy-subsidies-wb-en-ghg-co2-mt-ce-a",
-   "event": "kept 3 of 8"
-  }
- ]
+ "log": []
 }
