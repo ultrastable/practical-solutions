@@ -1,6 +1,6 @@
 {
  "schema": "ps-impl-evidence/1",
- "at": "2026-12-19T19:15:23.794Z",
+ "at": "2026-12-19T23:58:47.270Z",
  "note": "Real papers with a DOI that resolved at Crossref and an abstract that names the intervention. A lead to read, never a finding.",
  "items": {
   "emissions-market": {
@@ -391,7 +391,7 @@
    ]
   },
   "renewable-energy-integration": {
-   "at": "2026-12-12T22:40:34.829Z",
+   "at": "2026-12-19T23:58:41.141Z",
    "query": "Reduce carbon dioxide emissions from power",
    "hits": [
     {
@@ -465,7 +465,7 @@
    ]
   },
   "renewable-energy-subsidies-wb-en-ghg-all-mt-ce-a": {
-   "at": "2026-12-12T22:40:39.732Z",
+   "at": "2026-12-19T23:58:41.709Z",
    "query": "Implement Renewable Energy Subsidies Reduce Greenhouse",
    "hits": [
     {
@@ -546,7 +546,7 @@
    ]
   },
   "faostat-sustainable-agriculture-practices": {
-   "at": "2026-12-12T22:40:45.334Z",
+   "at": "2026-12-19T23:58:42.250Z",
    "query": "Implement sustainable agriculture practices reduce nitrous",
    "hits": [
     {
@@ -573,7 +573,7 @@
    ]
   },
   "country-led-development-planning": {
-   "at": "2026-12-12T22:40:51.555Z",
+   "at": "2026-12-19T23:58:43.195Z",
    "query": "Implement country-led development planning increase Net",
    "hits": [
     {
@@ -600,9 +600,16 @@
    ]
   },
   "regenerative-agriculture-practices": {
-   "at": "2026-12-12T22:40:52.572Z",
+   "at": "2026-12-19T23:58:44.299Z",
    "query": "Implement Regenerative Agriculture Practices Reduce Nitrous",
    "hits": [
+    {
+     "title": "Immune-mediated disease caused by climate change-associated environmental hazards: mitigation and adaptation",
+     "year": 2024,
+     "doi": "10.3389/fsci.2024.1279192",
+     "url": "https://doi.org/10.3389/fsci.2024.1279192",
+     "abstract": "Global warming and climate change have increased the pollen burden and the frequency and intensity of wildfires, sand and dust storms, thunderstorms, and heatwaves - with concomitant increases in air pollution, heat stress, and flooding. These environmental stressors alter the human exposome and trigger complex immune responses. In parallel, pollutants, allergens, and other environmental factors increase the risks of skin and mucosal barrier disruption and microbial dysbiosis, while a loss of biodiversity and reduced exposure to microbial diversity impairs tolerogenic immune development. The resulting immune dysregulation is contributing to an increase in immune-mediated diseases such as ast"
+    },
     {
      "title": "Climate-Friendly Seafood: The Potential for Emissions Reduction and Carbon Capture in Marine Aquaculture",
      "year": 2022,
@@ -616,18 +623,11 @@
      "doi": "10.1073/pnas.2022666118",
      "url": "https://doi.org/10.1073/pnas.2022666118",
      "abstract": "Plants remove carbon dioxide from the atmosphere through photosynthesis. Because agriculture's productivity is based on this process, a combination of technologies to reduce emissions and enhance soil carbon storage can allow this sector to achieve net negative emissions while maintaining high productivity. Unfortunately, current row-crop agricultural practice generates about 5% of greenhouse gas emissions in the United States and European Union. To reduce these emissions, significant effort has been focused on changing farm management practices to maximize soil carbon. In contrast, the potential to reduce emissions has largely been neglected. Through a combination of innovations in digital "
-    },
-    {
-     "title": "Immune-mediated disease caused by climate change-associated environmental hazards: mitigation and adaptation",
-     "year": 2024,
-     "doi": "10.3389/fsci.2024.1279192",
-     "url": "https://doi.org/10.3389/fsci.2024.1279192",
-     "abstract": "Global warming and climate change have increased the pollen burden and the frequency and intensity of wildfires, sand and dust storms, thunderstorms, and heatwaves - with concomitant increases in air pollution, heat stress, and flooding. These environmental stressors alter the human exposome and trigger complex immune responses. In parallel, pollutants, allergens, and other environmental factors increase the risks of skin and mucosal barrier disruption and microbial dysbiosis, while a loss of biodiversity and reduced exposure to microbial diversity impairs tolerogenic immune development. The resulting immune dysregulation is contributing to an increase in immune-mediated diseases such as ast"
     }
    ]
   },
   "ilo-vocational-training-for-un-women": {
-   "at": "2026-12-12T22:41:01.123Z",
+   "at": "2026-12-19T23:58:47.270Z",
    "query": "Implement Vocational Training Programs reduce vulnerable",
    "hits": [
     {
@@ -748,5 +748,30 @@
    ]
   }
  },
- "log": []
+ "log": [
+  {
+   "id": "renewable-energy-integration",
+   "event": "kept 2 of 8"
+  },
+  {
+   "id": "renewable-energy-subsidies-wb-en-ghg-all-mt-ce-a",
+   "event": "kept 3 of 8"
+  },
+  {
+   "id": "faostat-sustainable-agriculture-practices",
+   "event": "kept 3 of 8"
+  },
+  {
+   "id": "country-led-development-planning",
+   "event": "kept 3 of 8"
+  },
+  {
+   "id": "regenerative-agriculture-practices",
+   "event": "kept 3 of 8"
+  },
+  {
+   "id": "ilo-vocational-training-for-un-women",
+   "event": "kept 2 of 8"
+  }
+ ]
 }
