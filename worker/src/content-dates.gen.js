@@ -57,6 +57,7 @@ export const DATES = {
  "solution:manure-management-practices": "2026-12-02T04:04:25.251Z",
  "solution:mentorship-for-female-teachers": "2026-12-02T03:32:38.610Z",
  "solution:mentorship-for-female-teachers-wb-se-pre-tcaq-fe": "2026-12-15T05:16:08.937Z",
+ "solution:mentorship-for-new-teachers": "2026-12-19T19:20:34.538Z",
  "solution:mentorship-initiatives-for-female-teachers": "2026-12-01T22:53:40.794Z",
  "solution:mentorship-initiatives-for-preprimary-teachers": "2026-12-01T22:40:38.036Z",
  "solution:mentorship-initiatives-for-secondary-education": "2026-12-19T00:57:03.124Z",
