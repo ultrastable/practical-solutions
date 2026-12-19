@@ -1,6 +1,6 @@
 {
  "schema": "ps-redteam/1",
- "at": "2026-12-18T10:47:19.739Z",
+ "at": "2026-12-19T10:17:50.322Z",
  "model": "workers-ai (tenant model Worker)",
  "bySubject": {
   "cash": {
@@ -1219,98 +1219,14 @@
    ]
   },
   "birth-registration-outreach-program": {
-   "at": "2026-12-03T04:17:47.167Z",
+   "at": "2026-12-19T10:17:50.322Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Ineffectiveness of outreach programs",
-     "falsifier": "A study showing no significant increase in birth registration rates after implementing an outreach program",
-     "severity": 2,
-     "source": "model",
-     "family": "meta"
-    },
-    {
-     "pass": "red_team",
-     "q": 15,
-     "challenge": "Vulnerable populations being left behind",
-     "falsifier": "Data indicating that certain demographics, such as rural or marginalized communities, do not experience an increase in birth registration rates despite outreach efforts",
-     "severity": 2,
-     "source": "model",
-     "family": "meta"
-    },
-    {
-     "pass": "red_team",
-     "q": 15,
-     "challenge": "Assumed accessibility and effectiveness of outreach programs",
-     "falsifier": "Evidence that outreach programs are not reaching target populations or are not being utilized due to lack of awareness, accessibility, or cultural barriers",
-     "severity": 2,
-     "source": "model",
-     "family": "meta"
-    },
-    {
-     "pass": "red_team",
-     "q": 15,
-     "challenge": "Insufficient program planning and execution",
-     "falsifier": "A review of program implementation plans revealing inadequate resources, poor training of outreach workers, or insufficient monitoring and evaluation mechanisms",
-     "severity": 2,
-     "source": "model",
-     "family": "meta"
-    }
-   ]
-  },
-  "carbon-capture-and-storage": {
-   "at": "2026-12-03T04:17:47.167Z",
-   "family": "meta",
-   "findings": [
-    {
-     "pass": "red_team",
-     "q": 15,
-     "challenge": "Ineffectiveness of Carbon Capture and Storage",
-     "falsifier": "Observation of no significant reduction in CO2 emissions despite widespread implementation of Carbon Capture and Storage",
-     "severity": 2,
-     "source": "model",
-     "family": "meta"
-    },
-    {
-     "pass": "red_team",
-     "q": 15,
-     "challenge": "Disproportionate Impact on Vulnerable Communities",
-     "falsifier": "Documentation of increased health problems or economic burdens in communities surrounding Carbon Capture and Storage facilities",
-     "severity": 2,
-     "source": "model",
-     "family": "meta"
-    },
-    {
-     "pass": "red_team",
-     "q": 15,
-     "challenge": "Overestimation of Carbon Capture and Storage Efficiency",
-     "falsifier": "Discovery of previously unaccounted for emissions or inefficiencies in the Carbon Capture and Storage process",
-     "severity": 2,
-     "source": "model",
-     "family": "meta"
-    },
-    {
-     "pass": "red_team",
-     "q": 15,
-     "challenge": "Insufficient Economic Viability",
-     "falsifier": "Analysis showing that the high upfront costs and energy requirements of Carbon Capture and Storage make it economically unviable in the long term",
-     "severity": 2,
-     "source": "model",
-     "family": "meta"
-    }
-   ]
-  },
-  "community-based-violence-prevention": {
-   "at": "2026-12-03T04:17:47.167Z",
-   "family": "meta",
-   "findings": [
-    {
-     "pass": "red_team",
-     "q": 15,
-     "challenge": "Increased conflict-related deaths",
-     "falsifier": "Observation of a 10% increase in conflict-related deaths after implementing the community-based violence prevention programme",
+     "challenge": "Ineffective outreach programs",
+     "falsifier": "Observation of no significant increase in birth registration rates despite program implementation",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1319,7 +1235,7 @@
      "pass": "red_team",
      "q": 15,
      "challenge": "Vulnerable populations",
-     "falsifier": "Evidence of disproportionate harm to marginalized communities, such as women, children, or ethnic minorities, due to the programme's implementation",
+     "falsifier": "Evidence of marginalized communities experiencing decreased birth registration rates due to inadequate program outreach",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1327,8 +1243,23 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assumed partnership effectiveness",
-     "falsifier": "Discovery of significant operational or communication barriers between the WHO, UNDRR, and local partners, hindering programme effectiveness",
+     "challenge": "Assumed accessibility",
+     "falsifier": "Discovery of significant barriers to accessing birth registration services, contradicting assumptions of equal access",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    }
+   ]
+  },
+  "carbon-capture-and-storage": {
+   "at": "2026-12-19T10:17:50.322Z",
+   "family": "meta",
+   "findings": [
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Ineffectiveness of CCS technology",
+     "falsifier": "Observation of no significant reduction in CO2 emissions from fugitive emissions after implementing CCS",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1336,8 +1267,68 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Inadequate programme design",
-     "falsifier": "Identification of critical design flaws, such as inadequate resource allocation or insufficient community engagement, through a pre-implementation review",
+     "challenge": "Disproportionate impact on vulnerable communities",
+     "falsifier": "Evidence of nearby communities experiencing increased air pollution or health problems due to CCS implementation",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Assumed scalability and cost-effectiveness of CCS",
+     "falsifier": "Studies showing that CCS technology is not scalable or cost-effective for widespread implementation",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Overreliance on CCS as a sole solution",
+     "falsifier": "Analysis revealing that CCS is not a viable long-term solution due to high energy requirements and limited CO2 storage capacity",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    }
+   ]
+  },
+  "community-based-violence-prevention": {
+   "at": "2026-12-19T10:17:50.322Z",
+   "family": "meta",
+   "findings": [
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Community-based violence prevention has no impact on conflict-related deaths",
+     "falsifier": "Observation of no significant decrease in conflict-related deaths after implementation",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Vulnerable populations are not adequately represented in the programme",
+     "falsifier": "Evidence of disproportionately high conflict-related deaths among marginalized groups despite programme implementation",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Assuming community buy-in and participation without considering potential resistance or cultural barriers",
+     "falsifier": "Low programme participation rates or reports of community resistance to the initiative",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Inadequate planning and resource allocation for the programme",
+     "falsifier": "Identification of critical resource gaps or unrealistic implementation timelines during a pre-mortem analysis",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1345,7 +1336,7 @@
    ]
   },
   "country-led-development-planning": {
-   "at": "2026-12-03T04:17:47.167Z",
+   "at": "2026-12-19T10:17:50.322Z",
    "family": "meta",
    "findings": [
     {
@@ -1361,7 +1352,7 @@
      "pass": "red_team",
      "q": 15,
      "challenge": "High-income countries may not benefit from country-led development planning",
-     "falsifier": "Data showing that high-income countries that implement country-led development planning do not experience an increase in Net ODA received (% of GNI)",
+     "falsifier": "Data showing that high-income countries that have implemented country-led development planning have not seen an increase in Net ODA received (% of GNI)",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1369,8 +1360,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assuming that all countries have the same capacity to implement effective development planning",
-     "falsifier": "A report highlighting significant disparities in development planning capacities across countries, which affects the outcomes of country-led development planning",
+     "challenge": "Assuming that country-led development planning is the primary driver of increased Net ODA received",
+     "falsifier": "Research indicating that other factors, such as economic stability or political relationships, have a greater impact on Net ODA received (% of GNI) than country-led development planning",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1379,7 +1370,7 @@
      "pass": "red_team",
      "q": 15,
      "challenge": "Inadequate consideration of external factors influencing Net ODA received",
-     "falsifier": "An analysis revealing that external factors such as global economic trends or political relationships have a more significant impact on Net ODA received (% of GNI) than country-led development planning",
+     "falsifier": "A retrospective analysis revealing that external factors, such as global economic trends or geopolitical shifts, have a significant impact on Net ODA received (% of GNI) and undermine the effectiveness of country-led development planning",
      "severity": 2,
      "source": "model",
      "family": "meta"
