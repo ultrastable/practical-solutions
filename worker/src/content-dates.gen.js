@@ -59,6 +59,7 @@ export const DATES = {
  "solution:mentorship-for-female-teachers-wb-se-pre-tcaq-fe": "2026-12-15T05:16:08.937Z",
  "solution:mentorship-initiatives-for-female-teachers": "2026-12-01T22:53:40.794Z",
  "solution:mentorship-initiatives-for-preprimary-teachers": "2026-12-01T22:40:38.036Z",
+ "solution:mentorship-initiatives-for-secondary-education": "2026-12-19T00:57:03.124Z",
  "solution:migrant-rescue-operations": "2026-12-01T23:08:15.755Z",
  "solution:mobile-money": "2026-11-21T11:07:20+00:00",
  "solution:ors-zinc": "2026-11-21T11:07:20+00:00",
