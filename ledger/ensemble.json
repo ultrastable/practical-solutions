@@ -26,11 +26,11 @@
    "outcome": "accepted"
   },
   "graduation": {
-   "at": "2026-11-27T15:01:47.445Z",
-   "outcome": "no change proposed: None of the sources provide information relevant to the entry's fields."
+   "at": "2026-12-20T10:47:09.713Z",
+   "outcome": "no change proposed: None of the provided sources mention the graduation approach or any of its claimed fields, so no correction can be justified."
   },
   "helmets": {
-   "at": "2026-11-28T14:09:50.261Z",
+   "at": "2026-12-20T10:47:09.713Z",
    "outcome": "rejected"
   },
   "hypertension": {
@@ -74,8 +74,8 @@
    "outcome": "no sources: Europe PMC HTTP 500"
   },
   "cytisine": {
-   "at": "2026-11-28T14:09:50.261Z",
-   "outcome": "rejected"
+   "at": "2026-12-20T10:47:09.713Z",
+   "outcome": "no sources: Europe PMC HTTP 503"
   },
   "pph-bundle": {
    "at": "2026-11-29T14:12:33.531Z",
@@ -1579,6 +1579,34 @@
    "status": "rejected",
    "reason": "applying it failed: Command failed: npm test",
    "at": "2026-12-19T10:44:20.082Z"
+  },
+  {
+   "id": "085909f1c7cc",
+   "entry": "helmets",
+   "field": "limits",
+   "old": "The review pools observational studies, not randomised trials; benefit depends on helmet quality and on actual wearing, not just a law.",
+   "new": "The review pools observational studies, not randomised trials; benefit depends on helmet quality, actual wearing, and enforcement, not just a law, and access to quality helmets can be limited in some regions.",
+   "source": {
+    "url": "https://europepmc.org/article/MED/42966954",
+    "title": "Accessing quality motorcycle helmets in Ghana: a qualitative inquiry."
+   },
+   "quote": "Together, these factors limit access to quality helmets, and a systemic regulatory gap in standards and enforcement exacerbates the problem.",
+   "why": "The source highlights the importance of access to quality helmets, which is not mentioned in the current entry.",
+   "proposer": {
+    "id": "llama-3.3-70b",
+    "vendor": "meta",
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: the old text is not found exactly once in the source file",
+   "at": "2026-12-20T10:47:09.713Z"
   }
  ],
  "health": {
@@ -1651,12 +1679,12 @@
    "last": "worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
   },
   "gpt-oss-120b": {
-   "calls": 60,
+   "calls": 61,
    "errors": 2,
    "last": "empty"
   },
   "llama-3.3-70b": {
-   "calls": 17,
+   "calls": 18,
    "errors": 0
   }
  },
@@ -1706,18 +1734,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-19T14:24:35.317Z",
-   "examined": 3,
-   "proposed": 1,
-   "accepted": 0,
-   "uncertain": 0,
-   "rejected": 1,
-   "pending": 0,
-   "none": 0,
-   "panel_failures": 0,
-   "failures": []
-  },
   {
    "at": "2026-11-20T13:59:08.078Z",
    "examined": 3,
@@ -2085,11 +2101,23 @@
    "none": 1,
    "panel_failures": 0,
    "failures": []
+  },
+  {
+   "at": "2026-12-20T10:47:09.713Z",
+   "examined": 3,
+   "proposed": 1,
+   "accepted": 0,
+   "uncertain": 0,
+   "rejected": 1,
+   "pending": 0,
+   "none": 1,
+   "panel_failures": 0,
+   "failures": []
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-12-19T10:44:20.082Z"
+ "at": "2026-12-20T10:47:09.713Z"
 }
