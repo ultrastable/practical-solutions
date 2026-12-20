@@ -8,6 +8,7 @@ export const DATES = {
  "solution:carbon-capture-and-storage-wb-en-ghg-co2-ip-mt-c": "2026-12-01T23:21:32.427Z",
  "solution:cash": "2026-11-21T11:07:20+00:00",
  "solution:cash-birth-certificate": "2026-11-21T11:07:20+00:00",
+ "solution:cash-transfer-for-food-insecurity": "2026-12-20T00:00:41.128Z",
  "solution:cash-transfer-programmes-for-food-insecurity": "2026-12-01T22:57:39.344Z",
  "solution:cash-transfer-programmes-for-food-insecurity-sdg": "2026-12-01T22:58:11.434Z",
  "solution:cash-transfer-programs-for-food-insecurity": "2026-12-01T23:01:56.184Z",
