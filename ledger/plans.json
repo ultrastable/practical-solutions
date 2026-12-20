@@ -27,9 +27,9 @@
    "why": "no usable source for \"congestion pricing lowers co2 emissions\""
   },
   "wb-se-prm-cmpt-zs": {
-   "n": 5,
-   "at": "2026-12-17T10:28:36.029Z",
-   "why": "no usable source for \"school feeding primary enrollment\""
+   "n": 6,
+   "at": "2026-12-20T06:24:19.437Z",
+   "why": "no usable source for \"teacher training primary education outcomes\""
   },
   "wb-sh-dth-comm-zs": {
    "n": 2,
@@ -37,9 +37,9 @@
    "why": "no usable source for \"supplements reduce child mortality rates\""
   },
   "wb-sl-uem-neet-ma-me-zs": {
-   "n": 5,
-   "at": "2026-12-17T10:28:39.216Z",
-   "why": "no usable source for \"job placement services youth employment\""
+   "n": 6,
+   "at": "2026-12-20T06:24:21.552Z",
+   "why": "no usable source for \"job placement youth employment\""
   },
   "wb-dt-oda-odat-mp-zs": {
    "n": 2,
@@ -62,8 +62,8 @@
    "why": "no usable source for \"community healthy eating child weight\""
   },
   "wb-er-lnd-ptld-zs": {
-   "n": 4,
-   "at": "2026-12-17T10:28:46.578Z",
+   "n": 5,
+   "at": "2026-12-20T06:24:26.631Z",
    "why": "no usable source for \"protected area expansion ecosystem services\""
   },
   "wb-eg-fec-rnew-zs": {
@@ -102,9 +102,9 @@
    "why": "no usable source for \"community literacy initiatives female empowerment\""
   },
   "wb-bx-trf-pwkr-dt-gd-zs": {
-   "n": 3,
-   "at": "2026-12-17T10:28:43.244Z",
-   "why": "no usable source for \"migration policy remittance increase\""
+   "n": 4,
+   "at": "2026-12-20T06:24:23.788Z",
+   "why": "no usable source for \"digital payments remittance increase\""
   },
   "wb-sl-emp-vuln-ma-zs": {
    "n": 1,
@@ -1736,11 +1736,6 @@
    "at": "2026-12-17T02:37:33.463Z",
    "why": "no candidate had usable sources"
   },
-  "sdg-6-4-2": {
-   "n": 1,
-   "at": "2026-12-17T10:32:09.810Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow' | not ok 358 - every user story passes against the rendered site | error: |-"
-  },
   "sdg-15-5-1": {
    "n": 1,
    "at": "2026-12-17T10:32:49.654Z",
@@ -1757,29 +1752,19 @@
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
   },
   "wb-en-ghg-co2-ip-mt-ce-ar5": {
-   "n": 1,
-   "at": "2026-12-19T19:20:34.482Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
+   "n": 2,
+   "at": "2026-12-20T06:24:17.310Z",
+   "why": "no usable source for \"renewable energy lowers co2 output\""
   },
   "wb-se-sec-tcaq-zs": {
    "n": 1,
    "at": "2026-12-19T19:21:16.322Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
   },
-  "wb-sn-itk-msfi-zs": {
-   "n": 1,
-   "at": "2026-12-20T00:01:04.218Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
-  },
-  "wb-se-sec-tcaq-fe-zs": {
-   "n": 1,
-   "at": "2026-12-20T00:01:27.461Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
-  },
   "sdg-2-1-2": {
-   "n": 1,
-   "at": "2026-12-20T00:01:53.034Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
+   "n": 2,
+   "at": "2026-12-20T06:24:14.924Z",
+   "why": "no usable source for \"community gardens increase food access\""
   },
   "tuberculosis-intervention": {
    "n": 1,
@@ -1810,6 +1795,21 @@
    "n": 1,
    "at": "2026-12-20T05:37:40.987Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
+  },
+  "wb-sn-itk-msfi-zs": {
+   "n": 1,
+   "at": "2026-12-20T06:27:49.526Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
+  },
+  "wb-se-sec-tcaq-fe-zs": {
+   "n": 1,
+   "at": "2026-12-20T06:28:55.278Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
+  },
+  "sdg-6-4-2": {
+   "n": 1,
+   "at": "2026-12-20T06:30:17.745Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
   }
  },
  "declined": {},
@@ -2165,5 +2165,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-20T05:37:40.989Z"
+ "at": "2026-12-20T06:30:17.747Z"
 }
