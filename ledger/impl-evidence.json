@@ -1,6 +1,6 @@
 {
  "schema": "ps-impl-evidence/1",
- "at": "2026-12-20T12:48:04.235Z",
+ "at": "2026-12-20T19:33:09.277Z",
  "note": "Real papers with a DOI that resolved at Crossref and an abstract that names the intervention. A lead to read, never a finding.",
  "items": {
   "emissions-market": {
@@ -647,7 +647,7 @@
    ]
   },
   "manure-management-practices": {
-   "at": "2026-12-13T13:49:22.980Z",
+   "at": "2026-12-20T19:33:09.277Z",
    "query": "Implement manure management practices reduce methane",
    "hits": [
     {
@@ -748,5 +748,10 @@
    ]
   }
  },
- "log": []
+ "log": [
+  {
+   "id": "manure-management-practices",
+   "event": "kept 3 of 8"
+  }
+ ]
 }
