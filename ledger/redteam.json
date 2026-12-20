@@ -1,6 +1,6 @@
 {
  "schema": "ps-redteam/1",
- "at": "2026-12-19T10:17:50.322Z",
+ "at": "2026-12-20T10:23:47.625Z",
  "model": "workers-ai (tenant model Worker)",
  "bySubject": {
   "cash": {
@@ -1378,14 +1378,14 @@
    ]
   },
   "electric-vehicle-incentives": {
-   "at": "2026-12-04T05:33:30.660Z",
+   "at": "2026-12-20T10:23:47.625Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Incentives have no impact on N2O emissions",
-     "falsifier": "Observation of no reduction in N2O emissions despite widespread adoption of electric vehicles",
+     "challenge": "Increased N2O emissions despite electric vehicle incentives",
+     "falsifier": "Observation of N2O emissions increase by 5% or more by 2030",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1393,8 +1393,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Incentives benefit vehicle manufacturers more than the environment",
-     "falsifier": "Data showing increased profits for vehicle manufacturers without corresponding reductions in N2O emissions",
+     "challenge": "Inequitable distribution of electric vehicle incentives",
+     "falsifier": "Data showing that 80% or more of electric vehicle incentives benefit high-income households",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1402,8 +1402,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assuming all electric vehicles replace gas-powered vehicles",
-     "falsifier": "Evidence that many electric vehicles are additional purchases, not replacements, leading to increased overall emissions",
+     "challenge": "Assumed linear relationship between electric vehicle adoption and N2O emissions reduction",
+     "falsifier": "Empirical evidence of a non-linear relationship between electric vehicle adoption and N2O emissions reduction",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1411,8 +1411,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Incentives are not effective due to lack of supporting infrastructure",
-     "falsifier": "Studies showing that limited charging infrastructure hinders widespread adoption of electric vehicles, negating potential emissions reductions",
+     "challenge": "Inadequate consideration of alternative modes of transportation",
+     "falsifier": "Studies showing that investments in public transportation or non-motorized transportation yield greater N2O emissions reductions than electric vehicle incentives",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1420,7 +1420,7 @@
    ]
   },
   "faostat-sustainable-agriculture-practices": {
-   "at": "2026-12-04T05:33:30.660Z",
+   "at": "2026-12-20T10:23:47.625Z",
    "family": "meta",
    "findings": [
     {
@@ -1436,7 +1436,7 @@
      "pass": "red_team",
      "q": 15,
      "challenge": "Disproportionate impact on small-scale farmers",
-     "falsifier": "Evidence of small-scale farmers being unable to adopt sustainable agriculture practices due to high costs, leading to decreased crop yields and economic hardship",
+     "falsifier": "Evidence that small-scale farmers are unable to adopt sustainable agriculture practices due to high costs, leading to increased nitrous oxide emissions",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1445,7 +1445,7 @@
      "pass": "red_team",
      "q": 15,
      "challenge": "Assumed suitability of sustainable agriculture practices for all land types",
-     "falsifier": "Discovery of significant areas of agricultural land where sustainable agriculture practices are not feasible due to soil or climate conditions",
+     "falsifier": "Studies showing that sustainable agriculture practices are not effective in reducing nitrous oxide emissions on certain types of agricultural land, such as peat soils",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1454,7 +1454,7 @@
      "pass": "red_team",
      "q": 15,
      "challenge": "Insufficient investment in equipment, inputs, and training",
-     "falsifier": "Observation of widespread failure to reduce nitrous oxide emissions due to inadequate investment in necessary resources and infrastructure",
+     "falsifier": "Analysis of failed sustainable agriculture projects revealing that lack of investment in equipment, inputs, and training was a primary cause of failure to reduce nitrous oxide emissions",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1462,7 +1462,7 @@
    ]
   },
   "ilo-vocational-training-for-un-women": {
-   "at": "2026-12-04T05:33:30.660Z",
+   "at": "2026-12-20T10:23:47.625Z",
    "family": "meta",
    "findings": [
     {
@@ -1477,8 +1477,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Vocational training programs may inadvertently harm vulnerable female employees by diverting resources away from other forms of support",
-     "falsifier": "Data showing that areas with high investment in vocational training programs have corresponding decreases in funding for social services that support vulnerable female employees",
+     "challenge": "Vocational training programs may inadvertently harm vulnerable female employees by diverting resources away from other effective interventions",
+     "falsifier": "Data showing that areas with high investment in vocational training programs have not seen a corresponding decrease in vulnerable female employment, while other interventions have been neglected",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1487,7 +1487,7 @@
      "pass": "red_team",
      "q": 15,
      "challenge": "The assumption that vocational training is the primary factor in reducing vulnerable female employment",
-     "falsifier": "Research indicating that other factors, such as economic conditions or societal attitudes, have a greater impact on vulnerable female employment than vocational training",
+     "falsifier": "Research indicating that other factors, such as economic conditions or social support networks, have a greater impact on reducing vulnerable female employment than vocational training",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1495,8 +1495,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "The long-term effectiveness of vocational training programs in reducing vulnerable female employment is uncertain",
-     "falsifier": "A longitudinal study showing that the initial reductions in vulnerable female employment due to vocational training programs are not sustained over time",
+     "challenge": "The lack of long-term data on the effectiveness of vocational training programs",
+     "falsifier": "A longitudinal study showing that the initial reductions in vulnerable female employment due to vocational training are not sustained over time",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1504,7 +1504,7 @@
    ]
   },
   "inclusive-school-infrastructure": {
-   "at": "2026-12-04T05:33:30.660Z",
+   "at": "2026-12-20T10:23:47.625Z",
    "family": "meta",
    "findings": [
     {
@@ -1519,8 +1519,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Inclusive infrastructure may divert resources from other essential services",
-     "falsifier": "Data indicating that investments in inclusive school infrastructure lead to decreased funding for healthcare or other critical services in rural areas",
+     "challenge": "Inclusive infrastructure benefits only a subset of the population",
+     "falsifier": "Data indicating that inclusive school infrastructure primarily benefits boys or already advantaged groups, rather than disadvantaged girls",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1529,7 +1529,7 @@
      "pass": "red_team",
      "q": 15,
      "challenge": "Assuming access to education is the primary barrier for girls",
-     "falsifier": "Research highlighting other significant barriers to education for girls in rural areas, such as cultural or socioeconomic factors, that inclusive infrastructure does not address",
+     "falsifier": "Research highlighting that factors other than infrastructure, such as cultural norms or economic constraints, are the main obstacles to girls' education in rural areas",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1537,8 +1537,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Implementation challenges may hinder the effectiveness of inclusive infrastructure",
-     "falsifier": "Reports of poor maintenance, lack of trained staff, or insufficient community engagement in schools with inclusive infrastructure, leading to minimal impact on enrollment rates",
+     "challenge": "Inadequate implementation or maintenance of inclusive infrastructure",
+     "falsifier": "Evidence of poorly maintained or ineffective inclusive school infrastructure, leading to no significant increase in girls' enrollment rates",
      "severity": 2,
      "source": "model",
      "family": "meta"
