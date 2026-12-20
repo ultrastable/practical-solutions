@@ -1,6 +1,6 @@
 {
  "schema": "ps-impl-evidence/1",
- "at": "2026-12-19T23:58:47.270Z",
+ "at": "2026-12-20T05:34:24.145Z",
  "note": "Real papers with a DOI that resolved at Crossref and an abstract that names the intervention. A lead to read, never a finding.",
  "items": {
   "emissions-market": {
@@ -748,30 +748,5 @@
    ]
   }
  },
- "log": [
-  {
-   "id": "renewable-energy-integration",
-   "event": "kept 2 of 8"
-  },
-  {
-   "id": "renewable-energy-subsidies-wb-en-ghg-all-mt-ce-a",
-   "event": "kept 3 of 8"
-  },
-  {
-   "id": "faostat-sustainable-agriculture-practices",
-   "event": "kept 3 of 8"
-  },
-  {
-   "id": "country-led-development-planning",
-   "event": "kept 3 of 8"
-  },
-  {
-   "id": "regenerative-agriculture-practices",
-   "event": "kept 3 of 8"
-  },
-  {
-   "id": "ilo-vocational-training-for-un-women",
-   "event": "kept 2 of 8"
-  }
- ]
+ "log": []
 }
