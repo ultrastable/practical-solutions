@@ -34,8 +34,8 @@
    "outcome": "rejected"
   },
   "hypertension": {
-   "at": "2026-11-28T14:09:50.261Z",
-   "outcome": "no change proposed: The entry accurately reflects the information provided in the sources, particularly source 1, which discusses the integrated health management model at Kaiser Permanente Northern California and its im"
+   "at": "2026-12-21T12:55:54.076Z",
+   "outcome": "no change proposed: The provided sources do not contain information that contradicts, updates, or refines any of the entry's fields."
   },
   "immunisation": {
    "at": "2026-11-30T16:52:15.837Z",
@@ -78,16 +78,16 @@
    "outcome": "no sources: Europe PMC HTTP 503"
   },
   "pph-bundle": {
-   "at": "2026-11-29T14:12:33.531Z",
-   "outcome": "rejected"
+   "at": "2026-12-21T12:55:54.076Z",
+   "outcome": "no sources: Europe PMC HTTP 503"
   },
   "tb-community-screening": {
    "at": "2026-11-29T14:12:33.531Z",
    "outcome": "rejected"
   },
   "cash-birth-certificate": {
-   "at": "2026-11-29T14:12:33.531Z",
-   "outcome": "no change proposed: None of the supplied sources discuss a cash‑transfer programme conditional on birth‑certificate registration, so no field can be verified or corrected against them."
+   "at": "2026-12-21T12:55:54.076Z",
+   "outcome": "no change proposed: The provided sources do not contain information that directly contradicts or updates the fields in the given entry."
   },
   "latrine-subsidy": {
    "at": "2026-11-30T16:52:15.837Z",
@@ -1679,12 +1679,12 @@
    "last": "worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
   },
   "gpt-oss-120b": {
-   "calls": 61,
+   "calls": 62,
    "errors": 2,
    "last": "empty"
   },
   "llama-3.3-70b": {
-   "calls": 18,
+   "calls": 19,
    "errors": 0
   }
  },
@@ -1734,20 +1734,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-20T13:59:08.078Z",
-   "examined": 3,
-   "proposed": 3,
-   "accepted": 0,
-   "uncertain": 0,
-   "rejected": 3,
-   "pending": 0,
-   "none": 0,
-   "panel_failures": 0,
-   "failures": [
-    "nemotron-3: worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
-   ]
-  },
   {
    "at": "2026-11-21T13:27:22.746Z",
    "examined": 3,
@@ -2113,11 +2099,23 @@
    "none": 1,
    "panel_failures": 0,
    "failures": []
+  },
+  {
+   "at": "2026-12-21T12:55:54.076Z",
+   "examined": 3,
+   "proposed": 0,
+   "accepted": 0,
+   "uncertain": 0,
+   "rejected": 0,
+   "pending": 0,
+   "none": 2,
+   "panel_failures": 0,
+   "failures": []
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-12-20T10:47:09.713Z"
+ "at": "2026-12-21T12:55:54.076Z"
 }
