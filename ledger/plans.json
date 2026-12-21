@@ -42,9 +42,9 @@
    "why": "no usable source for \"job placement youth employment\""
   },
   "wb-dt-oda-odat-mp-zs": {
-   "n": 2,
-   "at": "2026-12-16T21:45:05.905Z",
-   "why": "no usable source for \"sector funding imports efficiency\""
+   "n": 3,
+   "at": "2026-12-21T19:03:47.371Z",
+   "why": "no usable source for \"trade facilitation agreement imports rise\""
   },
   "wb-dt-oda-odat-gi-zs": {
    "n": 2,
@@ -62,8 +62,8 @@
    "why": "no usable source for \"community healthy eating child weight\""
   },
   "wb-er-lnd-ptld-zs": {
-   "n": 5,
-   "at": "2026-12-20T06:24:26.631Z",
+   "n": 6,
+   "at": "2026-12-21T19:03:51.894Z",
    "why": "no usable source for \"protected area expansion ecosystem services\""
   },
   "wb-eg-fec-rnew-zs": {
@@ -102,14 +102,14 @@
    "why": "no usable source for \"community literacy initiatives female empowerment\""
   },
   "wb-bx-trf-pwkr-dt-gd-zs": {
-   "n": 4,
-   "at": "2026-12-20T06:24:23.788Z",
-   "why": "no usable source for \"digital payments remittance increase\""
+   "n": 5,
+   "at": "2026-12-21T19:03:43.133Z",
+   "why": "no usable source for \"migrant worker remittance services\""
   },
   "wb-sl-emp-vuln-ma-zs": {
-   "n": 1,
-   "at": "2026-12-16T21:45:26.314Z",
-   "why": "no usable source for \"apprenticeship programs labor market integration\""
+   "n": 2,
+   "at": "2026-12-21T19:05:51.447Z",
+   "why": "no usable source for \"apprenticeship schemes job security\""
   },
   "sdg-2-1-1": {
    "n": 1,
@@ -1736,11 +1736,6 @@
    "at": "2026-12-17T02:37:33.463Z",
    "why": "no candidate had usable sources"
   },
-  "sdg-15-5-1": {
-   "n": 1,
-   "at": "2026-12-17T10:32:49.654Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
-  },
   "wb-en-atm-pm25-mc-zs": {
    "n": 1,
    "at": "2026-12-17T10:34:09.487Z",
@@ -1761,11 +1756,6 @@
    "at": "2026-12-19T19:21:16.322Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
   },
-  "sdg-6-4-2": {
-   "n": 1,
-   "at": "2026-12-20T06:30:17.745Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
-  },
   "wb-sn-itk-msfi-zs": {
    "n": 1,
    "at": "2026-12-21T00:43:05.598Z",
@@ -1777,24 +1767,19 @@
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
   },
   "sdg-2-1-2": {
-   "n": 1,
-   "at": "2026-12-21T00:43:51.113Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
-  },
-  "wb-se-pre-tcaq-zs": {
-   "n": 1,
-   "at": "2026-12-21T06:20:32.501Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
+   "n": 2,
+   "at": "2026-12-21T19:03:37.237Z",
+   "why": "no usable source for \"cash transfers alleviate food insecurity\""
   },
   "wb-en-ghg-n2o-pi-mt-ce-ar5": {
-   "n": 1,
-   "at": "2026-12-21T06:20:53.011Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
+   "n": 2,
+   "at": "2026-12-21T19:03:26.101Z",
+   "why": "no usable source for \"energy efficiency reduces N2O output\""
   },
   "who-finprotection-imp-prel-level-million": {
-   "n": 1,
-   "at": "2026-12-21T06:21:15.266Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
+   "n": 2,
+   "at": "2026-12-21T19:03:31.587Z",
+   "why": "no usable source for \"cash transfers improve health outcomes\""
   },
   "tuberculosis-intervention": {
    "n": 1,
@@ -1810,6 +1795,21 @@
    "n": 1,
    "at": "2026-12-21T16:07:44.482Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
+  },
+  "wb-se-pre-tcaq-zs": {
+   "n": 1,
+   "at": "2026-12-21T19:08:28.419Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
+  },
+  "sdg-6-4-2": {
+   "n": 1,
+   "at": "2026-12-21T19:08:52.025Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
+  },
+  "sdg-15-5-1": {
+   "n": 1,
+   "at": "2026-12-21T19:09:15.018Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
   }
  },
  "declined": {},
@@ -2165,5 +2165,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-21T16:07:44.485Z"
+ "at": "2026-12-21T19:09:15.020Z"
 }
