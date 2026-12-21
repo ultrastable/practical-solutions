@@ -1,6 +1,6 @@
 {
  "schema": "ps-impl-evidence/1",
- "at": "2026-12-21T00:40:51.834Z",
+ "at": "2026-12-21T06:18:01.967Z",
  "note": "Real papers with a DOI that resolved at Crossref and an abstract that names the intervention. A lead to read, never a finding.",
  "items": {
   "emissions-market": {
@@ -674,7 +674,7 @@
    ]
   },
   "job-training-programs": {
-   "at": "2026-12-14T05:53:11.039Z",
+   "at": "2026-12-21T06:18:01.967Z",
    "query": "Implement Job Training Programs Reduce Vulnerable",
    "hits": [
     {
@@ -748,5 +748,10 @@
    ]
   }
  },
- "log": []
+ "log": [
+  {
+   "id": "job-training-programs",
+   "event": "kept 2 of 8"
+  }
+ ]
 }
