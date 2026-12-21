@@ -1,11 +1,11 @@
 {
  "schema": "ps-behaviour-sources/1",
- "at": "2026-12-15T02:36:58.956Z",
+ "at": "2026-12-21T16:08:26.370Z",
  "results": {
   "michie2011": {
    "status": "verified",
    "doi": "https://doi.org/10.1186/1748-5908-6-42",
-   "at": "2026-12-15T02:36:50.815Z"
+   "at": "2026-12-21T16:08:18.063Z"
   },
   "ames2019": {
    "status": "not_indexed",
@@ -22,7 +22,7 @@
   "chambers1994": {
    "status": "verified",
    "doi": "https://doi.org/10.1016/0305-750x(94)90141-4",
-   "at": "2026-12-15T02:36:50.935Z"
+   "at": "2026-12-21T16:08:18.169Z"
   },
   "bit2014": {
    "status": "not_indexed",
@@ -39,187 +39,187 @@
   "powell2015": {
    "status": "verified",
    "doi": "https://doi.org/10.1186/s13012-015-0209-1",
-   "at": "2026-12-15T02:36:51.183Z"
+   "at": "2026-12-21T16:08:18.255Z"
   },
   "damschroder2009": {
    "status": "verified",
    "doi": "https://doi.org/10.1186/1748-5908-4-50",
-   "at": "2026-12-15T02:36:51.432Z"
+   "at": "2026-12-21T16:08:18.392Z"
   },
   "greenhalgh2004": {
    "status": "verified",
    "doi": "https://doi.org/10.1111/j.0887-378x.2004.00325.x",
-   "at": "2026-12-15T02:36:51.538Z"
+   "at": "2026-12-21T16:08:18.481Z"
   },
   "grol2003": {
    "status": "verified",
    "doi": "https://doi.org/10.1016/s0140-6736(03)14546-1",
-   "at": "2026-12-15T02:36:51.694Z"
+   "at": "2026-12-21T16:08:18.571Z"
   },
   "gollwitzer2006": {
    "status": "verified",
    "doi": "https://doi.org/10.1016/s0065-2601(06)38002-1",
-   "at": "2026-12-15T02:36:51.828Z"
+   "at": "2026-12-21T16:08:18.653Z"
   },
   "samuelson1988": {
    "status": "verified",
    "doi": "https://doi.org/10.1007/bf00055564",
-   "at": "2026-12-15T02:36:52.037Z"
+   "at": "2026-12-21T16:08:18.737Z"
   },
   "arkes1985": {
    "status": "verified",
    "doi": "https://doi.org/10.1016/0749-5978(85)90049-4",
-   "at": "2026-12-15T02:36:52.160Z"
+   "at": "2026-12-21T16:08:18.804Z"
   },
   "katz1982": {
    "status": "verified",
    "doi": "https://doi.org/10.1111/j.1467-9310.1982.tb00478.x",
-   "at": "2026-12-15T02:36:52.263Z"
+   "at": "2026-12-21T16:08:18.904Z"
   },
   "ritov1990": {
    "status": "verified",
    "doi": "https://doi.org/10.1002/bdm.3960030404",
-   "at": "2026-12-15T02:36:52.385Z"
+   "at": "2026-12-21T16:08:19.013Z"
   },
   "flyvbjerg2006": {
    "status": "verified",
    "doi": "https://doi.org/10.1177/875697280603700302",
-   "at": "2026-12-15T02:36:52.493Z"
+   "at": "2026-12-21T16:08:19.091Z"
   },
   "edmondson1999": {
    "status": "verified",
    "doi": "https://doi.org/10.2307/2666999",
-   "at": "2026-12-15T02:36:52.596Z"
+   "at": "2026-12-21T16:08:19.180Z"
   },
   "bhargava2015": {
    "status": "verified",
    "doi": "https://doi.org/10.1257/aer.20121493",
-   "at": "2026-12-15T02:36:52.709Z"
+   "at": "2026-12-21T16:08:19.283Z"
   },
   "jachimowicz2019": {
    "status": "verified",
    "doi": "https://doi.org/10.1017/bpp.2018.43",
-   "at": "2026-12-15T02:36:52.822Z"
+   "at": "2026-12-21T16:08:19.377Z"
   },
   "mertens2022": {
    "status": "verified",
    "doi": "https://doi.org/10.1073/pnas.2107346118",
-   "at": "2026-12-15T02:36:52.928Z"
+   "at": "2026-12-21T16:08:19.506Z"
   },
   "maier2022": {
    "status": "verified",
    "doi": "https://doi.org/10.1073/pnas.2200300119",
-   "at": "2026-12-15T02:36:53.033Z"
+   "at": "2026-12-21T16:08:19.602Z"
   },
   "dellavigna2022": {
    "status": "verified",
    "doi": "https://doi.org/10.3982/ecta18709",
-   "at": "2026-12-15T02:36:53.185Z"
+   "at": "2026-12-21T16:08:19.682Z"
   },
   "mitchell1989": {
    "status": "verified",
    "doi": "https://doi.org/10.1002/bdm.3960020103",
-   "at": "2026-12-15T02:36:53.286Z"
+   "at": "2026-12-21T16:08:19.752Z"
   },
   "mellers2014": {
    "status": "verified",
    "doi": "https://doi.org/10.1177/0956797614524255",
-   "at": "2026-12-15T02:36:53.418Z"
+   "at": "2026-12-21T16:08:19.837Z"
   },
   "alubaydli2017": {
    "status": "verified",
    "doi": "https://doi.org/10.1257/aer.p20171115",
-   "at": "2026-12-15T02:36:53.563Z"
+   "at": "2026-12-21T16:08:19.920Z"
   },
   "ivers2012": {
    "status": "verified",
    "doi": "https://doi.org/10.1002/14651858.cd000259.pub3",
-   "at": "2026-12-15T02:36:55.417Z"
+   "at": "2026-12-21T16:08:22.451Z"
   },
   "flodgren2019": {
    "status": "verified",
    "doi": "https://doi.org/10.1002/14651858.cd000125.pub5",
-   "at": "2026-12-15T02:36:56.917Z"
+   "at": "2026-12-21T16:08:24.613Z"
   },
   "marsh2004": {
    "status": "verified",
    "doi": "https://doi.org/10.1136/bmj.329.7475.1177",
-   "at": "2026-12-15T02:36:57.013Z"
+   "at": "2026-12-21T16:08:24.691Z"
   },
   "lewandowsky2012": {
    "status": "verified",
    "doi": "https://doi.org/10.1177/1529100612451018",
-   "at": "2026-12-15T02:36:57.136Z"
+   "at": "2026-12-21T16:08:24.765Z"
   },
   "walter2018": {
    "status": "verified",
    "doi": "https://doi.org/10.1080/03637751.2018.1467564",
-   "at": "2026-12-15T02:36:57.235Z"
+   "at": "2026-12-21T16:08:24.893Z"
   },
   "wood2019": {
    "status": "verified",
    "doi": "https://doi.org/10.1007/s11109-018-9443-y",
-   "at": "2026-12-15T02:36:57.346Z"
+   "at": "2026-12-21T16:08:25.081Z"
   },
   "nyhan2010": {
    "status": "verified",
    "doi": "https://doi.org/10.1007/s11109-010-9112-2",
-   "at": "2026-12-15T02:36:57.450Z"
+   "at": "2026-12-21T16:08:25.196Z"
   },
   "ecker2022": {
    "status": "verified",
    "doi": "https://doi.org/10.1038/s44159-021-00006-y",
-   "at": "2026-12-15T02:36:57.578Z"
+   "at": "2026-12-21T16:08:25.272Z"
   },
   "kahan2012": {
    "status": "verified",
    "doi": "https://doi.org/10.1038/nclimate1547",
-   "at": "2026-12-15T02:36:57.822Z"
+   "at": "2026-12-21T16:08:25.366Z"
   },
   "kalla2020": {
    "status": "verified",
    "doi": "https://doi.org/10.1017/s0003055419000923",
-   "at": "2026-12-15T02:36:57.944Z"
+   "at": "2026-12-21T16:08:25.474Z"
   },
   "cohen2014": {
    "status": "verified",
    "doi": "https://doi.org/10.1146/annurev-psych-010213-115137",
-   "at": "2026-12-15T02:36:58.083Z"
+   "at": "2026-12-21T16:08:25.561Z"
   },
   "schultz2007": {
    "status": "verified",
    "doi": "https://doi.org/10.1111/j.1467-9280.2007.01917.x",
-   "at": "2026-12-15T02:36:58.187Z"
+   "at": "2026-12-21T16:08:25.757Z"
   },
   "haynes2009": {
    "status": "verified",
    "doi": "https://doi.org/10.1056/nejmsa0810119",
-   "at": "2026-12-15T02:36:58.328Z"
+   "at": "2026-12-21T16:08:25.906Z"
   },
   "urbach2014": {
    "status": "verified",
    "doi": "https://doi.org/10.1056/nejmsa1308261",
-   "at": "2026-12-15T02:36:58.461Z"
+   "at": "2026-12-21T16:08:26.014Z"
   },
   "hagger2016": {
    "status": "verified",
    "doi": "https://doi.org/10.1177/1745691616652873",
-   "at": "2026-12-15T02:36:58.608Z"
+   "at": "2026-12-21T16:08:26.108Z"
   },
   "doyen2012": {
    "status": "verified",
    "doi": "https://doi.org/10.1371/journal.pone.0029081",
-   "at": "2026-12-15T02:36:58.710Z"
+   "at": "2026-12-21T16:08:26.202Z"
   },
   "gal2018": {
    "status": "verified",
    "doi": "https://doi.org/10.1002/jcpy.1047",
-   "at": "2026-12-15T02:36:58.831Z"
+   "at": "2026-12-21T16:08:26.282Z"
   },
   "hansen2013": {
    "status": "verified",
    "doi": "https://doi.org/10.1017/s1867299x00002762",
-   "at": "2026-12-15T02:36:58.956Z"
+   "at": "2026-12-21T16:08:26.370Z"
   }
  }
 }
