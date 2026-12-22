@@ -121,6 +121,7 @@ export const DATES = {
  "solution:who-recommended-emissions-control": "2026-12-17T10:32:49.700Z",
  "solution:who-recommended-insecticide-treated-bed-nets": "2026-12-02T03:46:47.360Z",
  "solution:women-leaders": "2026-11-21T11:07:20+00:00",
+ "solution:world-health-organization-cbhi": "2026-12-22T01:30:03.835Z",
  "synthesis:barbershop-hearts": "2026-11-21T11:07:20+00:00",
  "synthesis:elder-teaching-at-the-right-level": "2026-11-21T11:07:20+00:00",
  "synthesis:expectation-framing-hearts": "2026-11-21T11:07:20+00:00"
