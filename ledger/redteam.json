@@ -1,6 +1,6 @@
 {
  "schema": "ps-redteam/1",
- "at": "2026-12-21T12:19:07.236Z",
+ "at": "2026-12-22T12:03:33.210Z",
  "model": "workers-ai (tenant model Worker)",
  "bySubject": {
   "cash": {
@@ -1714,7 +1714,7 @@
    ]
   },
   "job-training-programs": {
-   "at": "2026-12-06T13:55:36.481Z",
+   "at": "2026-12-22T12:03:33.210Z",
    "family": "meta",
    "findings": [
     {
@@ -1729,8 +1729,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Certain groups may be disproportionately affected by ineffective job training programs",
-     "falsifier": "Evidence of specific demographic groups experiencing increased vulnerable employment rates after participating in job training programs",
+     "challenge": "Certain groups may be disproportionately affected by the implementation of job training programs",
+     "falsifier": "Evidence of job training programs exacerbating existing inequalities or disproportionately benefiting already privileged groups",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1738,8 +1738,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assuming job training programs are universally effective without considering contextual factors",
-     "falsifier": "Discovery of significant variations in program effectiveness across different regions, industries, or populations",
+     "challenge": "Assuming job training programs are accessible and effective for all individuals",
+     "falsifier": "Discovery of significant barriers to accessing job training programs, such as lack of resources or discriminatory practices",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1747,8 +1747,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Inadequate consideration of long-term outcomes and potential unintended consequences",
-     "falsifier": "Identification of unintended consequences, such as increased dependence on training programs or lack of sustainable job creation, through long-term follow-up studies",
+     "challenge": "Job training programs may have unintended consequences or limitations",
+     "falsifier": "Identification of significant long-term unintended consequences, such as dependence on government support or lack of sustainable job creation",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1756,14 +1756,14 @@
    ]
   },
   "landfill-methane-capture": {
-   "at": "2026-12-06T13:55:36.481Z",
+   "at": "2026-12-22T12:03:33.210Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Ineffective Emissions Reduction",
-     "falsifier": "Observation of N2O emissions remaining constant or increasing after implementing landfill methane capture",
+     "challenge": "Landfill methane capture has no significant impact on N2O emissions",
+     "falsifier": "Observation of N2O emissions remaining consistent or increasing in landfills with methane capture systems",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1771,8 +1771,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Inequitable Emissions Reduction",
-     "falsifier": "Discovery that landfill methane capture primarily benefits wealthy communities while low-income areas experience negligible reductions in N2O emissions",
+     "challenge": "Ineffective landfill methane capture harms nearby communities through continued N2O emissions",
+     "falsifier": "Documentation of nearby communities experiencing adverse health effects or environmental degradation due to unmitigated N2O emissions from landfills with methane capture",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1780,8 +1780,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Overlooked Methane Leakage",
-     "falsifier": "Detection of significant methane leakage from landfills with capture systems, undermining the assumed efficacy of these systems",
+     "challenge": "Assuming all landfills can effectively capture methane and reduce N2O emissions",
+     "falsifier": "Identification of landfill types or conditions where methane capture is not feasible or effective, leading to no significant reduction in N2O emissions",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1789,8 +1789,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Inadequate Landfill Infrastructure",
-     "falsifier": "Identification of landfills lacking the necessary infrastructure to support effective methane capture, leading to widespread failure of emissions reduction efforts",
+     "challenge": "Inadequate implementation or maintenance of landfill methane capture systems leading to failure in reducing N2O emissions",
+     "falsifier": "Analysis of landfills with methane capture systems showing poor maintenance, design flaws, or operational failures resulting in minimal to no reduction in N2O emissions",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1798,14 +1798,14 @@
    ]
   },
   "lifestyle-intervention-program-for-diabetes": {
-   "at": "2026-12-06T13:55:36.481Z",
+   "at": "2026-12-22T12:03:33.210Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Lifestyle intervention programs have no significant impact on diabetes prevalence",
-     "falsifier": "A randomized controlled trial showing no reduction in diabetes incidence after 3 years of lifestyle intervention",
+     "challenge": "Long-term sustainability",
+     "falsifier": "Observation of no significant difference in diabetes prevalence after 5 years",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1813,8 +1813,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Certain populations may not benefit from lifestyle intervention programs",
-     "falsifier": "A subgroup analysis revealing that the program is ineffective for individuals with a family history of diabetes",
+     "challenge": "Inequitable access to resources",
+     "falsifier": "Discovery of disproportionate program benefits for affluent participants",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1822,8 +1822,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "The assumption that participants will maintain lifestyle changes long-term is unrealistic",
-     "falsifier": "A 5-year follow-up study showing significant recidivism to pre-intervention lifestyle habits",
+     "challenge": "Assumed participant engagement",
+     "falsifier": "Finding that participants with low socioeconomic status have significantly lower program adherence rates",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1831,8 +1831,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "The program's effectiveness may be overestimated due to selection bias",
-     "falsifier": "A study demonstrating that participants who volunteer for lifestyle intervention programs are more motivated and healthier than the general population",
+     "challenge": "Insufficient program funding",
+     "falsifier": "Identification of a significant correlation between program funding cuts and increased diabetes prevalence",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1840,14 +1840,14 @@
    ]
   },
   "manure-management-practices": {
-   "at": "2026-12-06T13:55:36.481Z",
+   "at": "2026-12-22T12:03:33.210Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
      "challenge": "ineffective reduction",
-     "falsifier": "a study showing no significant reduction in methane emissions from agriculture after implementing manure management practices",
+     "falsifier": "a study showing no significant decrease in methane emissions from agriculture after implementing manure management practices",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1855,8 +1855,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "unintended consequences",
-     "falsifier": "evidence of increased nitrous oxide emissions or water pollution due to manure management practices",
+     "challenge": "disproportionate impact on small-scale farmers",
+     "falsifier": "data indicating that the costs of implementing manure management practices outweigh the benefits for small-scale farmers, leading to financial hardship",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1864,8 +1864,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "overestimation of effectiveness",
-     "falsifier": "data revealing that the 10-20% reduction estimate is based on idealized conditions, not representative of real-world agricultural settings",
+     "challenge": "assuming uniform effectiveness",
+     "falsifier": "research revealing significant variability in the effectiveness of manure management practices across different agricultural settings and regions",
      "severity": 2,
      "source": "model",
      "family": "meta"
