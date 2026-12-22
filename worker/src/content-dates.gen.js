@@ -82,6 +82,7 @@ export const DATES = {
  "solution:renewable-energy-subsidies-wb-en-ghg-co2-mt-ce-a": "2026-12-02T03:43:41.699Z",
  "solution:renewable-energy-subsidies-wb-en-ghg-co2-zg-ar5": "2026-12-01T23:02:17.551Z",
  "solution:renewable-energy-transition": "2026-12-18T20:02:04.211Z",
+ "solution:rice-paddy-methane-reduction": "2026-12-22T08:58:17.636Z",
  "solution:ruminant-feed-optimization": "2026-12-21T02:10:34.186Z",
  "solution:ruminant-livestock-feed-optimization": "2026-12-15T02:39:42.160Z",
  "solution:rural-electrification": "2026-11-21T11:07:20+00:00",
