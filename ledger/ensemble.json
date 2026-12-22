@@ -38,8 +38,8 @@
    "outcome": "no change proposed: The provided sources do not contain information that contradicts, updates, or refines any of the entry's fields."
   },
   "immunisation": {
-   "at": "2026-11-30T16:52:15.837Z",
-   "outcome": "accepted"
+   "at": "2026-12-22T12:39:43.140Z",
+   "outcome": "no change proposed: The entry accurately reflects the information provided in the sources."
   },
   "itn": {
    "at": "2026-12-13T19:53:36.439Z",
@@ -82,7 +82,7 @@
    "outcome": "no sources: Europe PMC HTTP 503"
   },
   "tb-community-screening": {
-   "at": "2026-11-29T14:12:33.531Z",
+   "at": "2026-12-22T12:39:43.140Z",
    "outcome": "rejected"
   },
   "cash-birth-certificate": {
@@ -90,7 +90,7 @@
    "outcome": "no change proposed: The provided sources do not contain information that directly contradicts or updates the fields in the given entry."
   },
   "latrine-subsidy": {
-   "at": "2026-11-30T16:52:15.837Z",
+   "at": "2026-12-22T12:39:43.140Z",
    "outcome": "rejected"
   },
   "smartphones-for-women": {
@@ -1607,6 +1607,62 @@
    "status": "rejected",
    "reason": "evidence check failed: the old text is not found exactly once in the source file",
    "at": "2026-12-20T10:47:09.713Z"
+  },
+  {
+   "id": "40a8fcfdf48a",
+   "entry": "tb-community-screening",
+   "field": "claim",
+   "old": "Three yearly rounds of sputum testing offered to all adults, with or without symptoms, left a community with markedly less tuberculosis than standard clinic-based case finding.",
+   "new": "Three yearly rounds of sputum testing offered to all adults, with or without symptoms, can reduce tuberculosis prevalence in a community.",
+   "source": {
+    "url": "https://europepmc.org/article/MED/42305733",
+    "title": "Scoping review of community-wide screening to break the chain of TB transmission."
+   },
+   "quote": "Five studies demonstrated TB prevalence reductions from 44% to >80%, one showed evidence both for and against reduction, and two failed to demonstrate reduction.",
+   "why": "The original claim is too specific and the new claim is more general and supported by the scoping review.",
+   "proposer": {
+    "id": "llama-3.3-70b",
+    "vendor": "meta",
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: the old text is not found exactly once in the source file",
+   "at": "2026-12-22T12:39:43.140Z"
+  },
+  {
+   "id": "ae3789e71960",
+   "entry": "latrine-subsidy",
+   "field": "claim",
+   "old": "In rural Bangladesh, vouchers that subsidised a hygienic latrine for most landless poor households raised latrine ownership among those households and among their unsubsidised neighbours, while community motivation alone or better supply alone did not. In rural Mali, community-led mobilisation without subsidies nearly doubled access to a private latrine.",
+   "new": "In rural Bangladesh, group financial incentives increased hygienic latrine ownership by 7.5‑12.5 percentage points in the short term but the effect dissipated by 15 months, while public‑commitment pledges raised ownership by 4.2‑6.3 percentage points and persisted; community‑only mobilisation without financial incentives showed little impact.",
+   "source": {
+    "url": "https://europepmc.org/article/MED/37139484",
+    "title": "Social and financial incentives for overcoming a collective action problem."
+   },
+   "quote": "the group financial reward has the strongest impact in the short term (3 months), inducing a 7.5-12.5 percentage point increase in hygienic latrine ownership, but this effect dissipates in the medium term (15 months). In contrast, the public commitment induced a 4.2-6.3 percentage point increase in hygienic latrine ownership in the short term, but this effect persists in the medium term.",
+   "why": "The original claim about vouchers and Mali mobilisation is not supported by the cited sources; source 2 provides the correct evidence for Bangladesh financial incentives and community mobilisation eff",
+   "proposer": {
+    "id": "gpt-oss-120b",
+    "vendor": "openai",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: the old text is not found exactly once in the source file",
+   "at": "2026-12-22T12:39:43.140Z"
   }
  ],
  "health": {
@@ -1645,7 +1701,7 @@
    "last": "Unexpected token 'O', \"OK\r\n\" is not valid JSON"
   },
   "mistral-small-3.1": {
-   "calls": 23,
+   "calls": 24,
    "errors": 0
   },
   "gemma-4": {
@@ -1679,12 +1735,12 @@
    "last": "worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
   },
   "gpt-oss-120b": {
-   "calls": 62,
+   "calls": 63,
    "errors": 2,
    "last": "empty"
   },
   "llama-3.3-70b": {
-   "calls": 19,
+   "calls": 20,
    "errors": 0
   }
  },
@@ -1734,18 +1790,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-21T13:27:22.746Z",
-   "examined": 3,
-   "proposed": 1,
-   "accepted": 0,
-   "uncertain": 0,
-   "rejected": 1,
-   "pending": 0,
-   "none": 2,
-   "panel_failures": 0,
-   "failures": []
-  },
   {
    "at": "2026-11-22T13:19:07.695Z",
    "examined": 3,
@@ -2111,11 +2155,23 @@
    "none": 2,
    "panel_failures": 0,
    "failures": []
+  },
+  {
+   "at": "2026-12-22T12:39:43.140Z",
+   "examined": 3,
+   "proposed": 2,
+   "accepted": 0,
+   "uncertain": 0,
+   "rejected": 2,
+   "pending": 0,
+   "none": 1,
+   "panel_failures": 0,
+   "failures": []
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-12-21T12:55:54.076Z"
+ "at": "2026-12-22T12:39:43.140Z"
 }
