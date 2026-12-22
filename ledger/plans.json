@@ -1756,21 +1756,6 @@
    "at": "2026-12-19T19:21:16.322Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
   },
-  "wb-sn-itk-msfi-zs": {
-   "n": 1,
-   "at": "2026-12-21T00:43:05.598Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
-  },
-  "wb-se-sec-tcaq-fe-zs": {
-   "n": 1,
-   "at": "2026-12-21T00:43:28.341Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
-  },
-  "sdg-2-1-2": {
-   "n": 2,
-   "at": "2026-12-21T19:03:37.237Z",
-   "why": "no usable source for \"cash transfers alleviate food insecurity\""
-  },
   "sdg-6-4-2": {
    "n": 1,
    "at": "2026-12-21T19:08:52.025Z",
@@ -1810,6 +1795,21 @@
    "n": 1,
    "at": "2026-12-22T19:38:50.693Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
+  },
+  "wb-sn-itk-msfi-zs": {
+   "n": 1,
+   "at": "2026-12-22T22:00:54.121Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
+  },
+  "wb-se-sec-tcaq-fe-zs": {
+   "n": 1,
+   "at": "2026-12-22T22:01:20.624Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
+  },
+  "sdg-2-1-2": {
+   "n": 1,
+   "at": "2026-12-22T22:01:47.029Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
   }
  },
  "declined": {},
@@ -2165,5 +2165,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-22T19:38:50.697Z"
+ "at": "2026-12-22T22:01:47.034Z"
 }

@@ -11,6 +11,7 @@ export const DATES = {
  "solution:cash-transfer-for-food-insecurity": "2026-12-20T00:00:41.128Z",
  "solution:cash-transfer-programmes-for-food-insecurity": "2026-12-01T22:57:39.344Z",
  "solution:cash-transfer-programmes-for-food-insecurity-sdg": "2026-12-01T22:58:11.434Z",
+ "solution:cash-transfer-programmes-for-food-insecurity-wb": "2026-12-22T22:00:27.674Z",
  "solution:cash-transfer-programs-for-food-insecurity": "2026-12-01T23:01:56.184Z",
  "solution:chlorine": "2026-11-21T11:07:20+00:00",
  "solution:clean-cooking": "2026-11-21T11:07:20+00:00",
