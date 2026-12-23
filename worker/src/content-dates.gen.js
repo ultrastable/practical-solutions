@@ -89,6 +89,7 @@ export const DATES = {
  "solution:ruminant-livestock-feed-optimization": "2026-12-15T02:39:42.160Z",
  "solution:rural-electrification": "2026-11-21T11:07:20+00:00",
  "solution:school-based-physical-activity-interventions": "2026-12-02T04:04:42.206Z",
+ "solution:school-meal-initiatives": "2026-12-23T22:59:55.809Z",
  "solution:smartphones-for-women": "2026-11-21T11:07:20+00:00",
  "solution:subsidized-healthcare-programs": "2026-12-06T18:15:57.731Z",
  "solution:subsidized-healthcare-services": "2026-12-18T23:08:05.788Z",
