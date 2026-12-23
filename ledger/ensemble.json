@@ -94,8 +94,8 @@
    "outcome": "rejected"
   },
   "smartphones-for-women": {
-   "at": "2026-11-30T16:52:15.837Z",
-   "outcome": "no change proposed: None of the provided sources contain data about a smartphone distribution trial to women in low‑income Tanzanian households, so no field can be confirmed as wrong or outdated."
+   "at": "2026-12-23T12:16:20.456Z",
+   "outcome": "no change proposed: The entry accurately reflects the information provided in the sources, which do not contradict or update the details in the entry."
   },
   "reducing-newborn-deaths": {
    "at": "2026-12-17T11:38:56.753Z",
@@ -106,12 +106,12 @@
    "outcome": "rejected"
   },
   "birth-registration-outreach-program": {
-   "at": "2026-12-01T23:49:37.766Z",
-   "outcome": "no change proposed: None of the provided sources discuss birth registration outreach programs or a 25% increase, so there is no evidence to correct the claim."
+   "at": "2026-12-23T12:16:20.456Z",
+   "outcome": "no change proposed: No provided source addresses birth registration outreach or the claimed 25% increase, so the entry cannot be verified or corrected based on these sources."
   },
   "carbon-capture-and-storage": {
-   "at": "2026-12-01T23:49:37.766Z",
-   "outcome": "no change proposed: None of the provided sources discuss Carbon Capture and Storage reduction percentages or cite the International Energy Agency, so the entry's claim cannot be verified or corrected based on these abstr"
+   "at": "2026-12-23T12:16:20.456Z",
+   "outcome": "rejected"
   },
   "cash-transfer-programmes-for-food-insecurity": {
    "at": "2026-12-01T23:49:37.766Z",
@@ -1663,6 +1663,35 @@
    "status": "rejected",
    "reason": "evidence check failed: the old text is not found exactly once in the source file",
    "at": "2026-12-22T12:39:43.140Z"
+  },
+  {
+   "id": "1bbdba76d31d",
+   "entry": "carbon-capture-and-storage",
+   "field": "claim",
+   "old": "Carbon Capture and Storage can reduce CO2 emissions by up to 90% according to the International Energy Agency",
+   "new": "Carbon Capture and Storage can store up to 1.1 billion tons of CO₂, providing significant emission reductions",
+   "source": {
+    "url": "https://europepmc.org/article/MED/42184959",
+    "title": "A Comprehensive Systematic Well-to-Refinery Carbon Intensity Assessment of Technoeconomically Viable CO&lt;sub&gt;2&lt;/sub&gt;-EOR Operations in Alberta."
+   },
+   "quote": "Carbon dioxide‑enhanced oil recovery (CO₂‑EOR) in Alberta offers dual economic and carbon management benefits, with the potential to store 1.1 billion tons of CO₂ in oil fields while supporting infrastructure for future saline aquifer storage.",
+   "why": "The original 90% reduction claim is not supported by the sources; source 3 gives a concrete, sourced estimate of CO₂ storage capacity.",
+   "proposer": {
+    "id": "gpt-oss-120b",
+    "vendor": "openai",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "the quote is not in the abstract",
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: the quote is not in the abstract; the old text is not found exactly once in the source file",
+   "at": "2026-12-23T12:16:20.456Z"
   }
  ],
  "health": {
@@ -1701,7 +1730,7 @@
    "last": "Unexpected token 'O', \"OK\r\n\" is not valid JSON"
   },
   "mistral-small-3.1": {
-   "calls": 24,
+   "calls": 25,
    "errors": 0
   },
   "gemma-4": {
@@ -1735,7 +1764,7 @@
    "last": "worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
   },
   "gpt-oss-120b": {
-   "calls": 63,
+   "calls": 65,
    "errors": 2,
    "last": "empty"
   },
@@ -1790,18 +1819,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-22T13:19:07.695Z",
-   "examined": 3,
-   "proposed": 0,
-   "accepted": 0,
-   "uncertain": 0,
-   "rejected": 0,
-   "pending": 0,
-   "none": 3,
-   "panel_failures": 0,
-   "failures": []
-  },
   {
    "at": "2026-11-23T15:56:01.196Z",
    "examined": 3,
@@ -2167,11 +2184,23 @@
    "none": 1,
    "panel_failures": 0,
    "failures": []
+  },
+  {
+   "at": "2026-12-23T12:16:20.456Z",
+   "examined": 3,
+   "proposed": 1,
+   "accepted": 0,
+   "uncertain": 0,
+   "rejected": 1,
+   "pending": 0,
+   "none": 2,
+   "panel_failures": 0,
+   "failures": []
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-12-22T12:39:43.140Z"
+ "at": "2026-12-23T12:16:20.456Z"
 }
