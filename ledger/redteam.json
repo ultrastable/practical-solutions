@@ -1,6 +1,6 @@
 {
  "schema": "ps-redteam/1",
- "at": "2026-12-22T12:03:33.210Z",
+ "at": "2026-12-23T11:48:39.259Z",
  "model": "workers-ai (tenant model Worker)",
  "bySubject": {
   "cash": {
@@ -1873,7 +1873,7 @@
    ]
   },
   "mentorship-for-female-teachers": {
-   "at": "2026-12-07T16:13:59.437Z",
+   "at": "2026-12-23T11:48:39.259Z",
    "family": "meta",
    "findings": [
     {
@@ -1888,8 +1888,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Mentorship programs may disproportionately benefit already high-performing teachers, widening the gap between high and low-performing teachers",
-     "falsifier": "Data showing that mentorship programs primarily benefit teachers who are already highly effective, with little to no impact on struggling teachers",
+     "challenge": "Mentorship programs may disproportionately benefit already high-performing teachers, widening the gap between high and low performers",
+     "falsifier": "An analysis of mentorship program outcomes showing a significant increase in the performance gap between high and low performing teachers",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1898,7 +1898,7 @@
      "pass": "red_team",
      "q": 15,
      "challenge": "Mentorship programs assume that mentors have the necessary skills and training to effectively support mentees",
-     "falsifier": "An evaluation of mentor training programs revealing inadequate preparation and support for mentors, leading to ineffective mentoring relationships",
+     "falsifier": "A survey of mentors revealing a lack of training and support for their role, leading to inconsistent and ineffective mentoring practices",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1906,8 +1906,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Mentorship programs may be unsustainable due to lack of resources and funding",
-     "falsifier": "A budget analysis showing that mentorship programs are not financially viable in the long term, leading to program discontinuation",
+     "challenge": "Mentorship programs may be unsustainable due to lack of funding or institutional support",
+     "falsifier": "A financial analysis showing that mentorship programs are not financially sustainable in the long term, leading to their eventual discontinuation",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1915,14 +1915,14 @@
    ]
   },
   "migrant-rescue-operations": {
-   "at": "2026-12-07T16:13:59.437Z",
+   "at": "2026-12-23T11:48:39.259Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
      "challenge": "Ineffective Rescue Operations",
-     "falsifier": "Increase in migrant deaths and disappearances despite rescue operations",
+     "falsifier": "An increase in migrant deaths and disappearances despite rescue operations",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1931,7 +1931,7 @@
      "pass": "red_team",
      "q": 15,
      "challenge": "Inadequate Collaboration",
-     "falsifier": "Reports of local authorities hindering rescue operations or IOM and UNHCR failing to establish clear geographical boundaries",
+     "falsifier": "Reports of local authorities hindering rescue operations, leading to increased migrant casualties",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1939,8 +1939,17 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Rescue Operations Effectiveness",
-     "falsifier": "Studies showing that migrant rescue operations have no significant impact on reducing deaths and disappearances",
+     "challenge": "Geographical Boundary Limitations",
+     "falsifier": "Evidence that migrant routes frequently change, rendering established geographical boundaries ineffective",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Insufficient Resource Allocation",
+     "falsifier": "Documentation of underfunded or understaffed rescue operations, leading to decreased effectiveness",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1948,14 +1957,14 @@
    ]
   },
   "regenerative-agriculture-practices": {
-   "at": "2026-12-07T16:13:59.437Z",
+   "at": "2026-12-23T11:48:39.259Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Regenerative agriculture practices have no significant impact on N2O emissions",
-     "falsifier": "A large-scale, long-term study showing no correlation between regenerative agriculture practices and reduced N2O emissions",
+     "challenge": "Increased N2O emissions",
+     "falsifier": "Observation of increased N2O emissions in farms implementing regenerative agriculture practices",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1963,8 +1972,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Small-scale farmers are disproportionately harmed by the lack of standardization and certification for regenerative agriculture practices",
-     "falsifier": "Data showing that small-scale farmers are more likely to adopt regenerative agriculture practices without standardization and certification, resulting in economic losses",
+     "challenge": "Inequitable distribution of benefits",
+     "falsifier": "Evidence of small-scale farmers or marginalized communities being disproportionately excluded from benefits of regenerative agriculture practices",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1972,8 +1981,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "The assumption that regenerative agriculture practices are widely adoptable and scalable",
-     "falsifier": "A study showing that regenerative agriculture practices are not economically viable or scalable for large-scale agricultural systems",
+     "challenge": "Assumed standardization of regenerative agriculture practices",
+     "falsifier": "Discovery of inconsistent or varying definitions of regenerative agriculture practices across different studies or implementations",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1981,8 +1990,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "The lack of standardization and certification for regenerative agriculture practices leads to inconsistent outcomes and reduced efficacy",
-     "falsifier": "A review of failed regenerative agriculture projects showing that inconsistent outcomes and reduced efficacy are due to the lack of standardization and certification",
+     "challenge": "Inadequate certification and monitoring",
+     "falsifier": "Identification of a significant number of farms claiming to use regenerative agriculture practices without proper certification or monitoring, leading to potential greenwashing",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1990,7 +1999,7 @@
    ]
   },
   "renewable-energy-integration": {
-   "at": "2026-12-07T16:13:59.437Z",
+   "at": "2026-12-23T11:48:39.259Z",
    "family": "meta",
    "findings": [
     {
@@ -2014,8 +2023,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Technological and economic feasibility",
-     "falsifier": "Studies showing that the cost of renewable energy integration outweighs its benefits or that the technology is not scalable",
+     "challenge": "Technological feasibility",
+     "falsifier": "Discovery of significant technological barriers to widespread renewable energy integration",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -2023,8 +2032,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Implementation barriers",
-     "falsifier": "Reports of significant delays or failures in renewable energy projects due to regulatory, financial, or infrastructure issues",
+     "challenge": "Insufficient infrastructure",
+     "falsifier": "Identification of inadequate grid infrastructure to support high levels of renewable energy penetration",
      "severity": 2,
      "source": "model",
      "family": "meta"
