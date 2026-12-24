@@ -1,12 +1,12 @@
 {
- "at": "2026-12-24T10:52:57.605Z",
+ "at": "2026-12-24T19:13:08.053Z",
  "readings": {
   "impact.ready_share": 0.5,
   "impact.held_back": 3,
   "impact.problems_covered": 0.952,
   "impact.problems_seeking": 773,
   "impact.catalogue_size": 85,
-  "reach.views_30d": 39185
+  "reach.views_30d": 39682
  },
  "assessments": [
   {
@@ -47,9 +47,9 @@
   {
    "id": "reach.views_30d",
    "status": "rising",
-   "gap": 3919,
-   "value": 39185,
-   "change": 0.0561
+   "gap": 3969,
+   "value": 39682,
+   "change": 0.0668
   }
  ],
  "series": {
@@ -153,6 +153,10 @@
    {
     "at": 1798053359867,
     "v": 0.5
+   },
+   {
+    "at": 1798139580304,
+    "v": 0.5
    }
   ],
   "impact.held_back": [
@@ -254,6 +258,10 @@
    },
    {
     "at": 1798053359867,
+    "v": 3
+   },
+   {
+    "at": 1798139580304,
     "v": 3
    }
   ],
@@ -357,6 +365,10 @@
    {
     "at": 1798053359867,
     "v": 0.952
+   },
+   {
+    "at": 1798139580304,
+    "v": 0.952
    }
   ],
   "impact.catalogue_size": [
@@ -458,6 +470,10 @@
    },
    {
     "at": 1798053359867,
+    "v": 85
+   },
+   {
+    "at": 1798139580304,
     "v": 85
    }
   ],
@@ -561,6 +577,10 @@
    {
     "at": 1798053359867,
     "v": 39185
+   },
+   {
+    "at": 1798139580304,
+    "v": 39682
    }
   ],
   "impact.problems_seeking": [
@@ -662,6 +682,10 @@
    },
    {
     "at": 1798053359867,
+    "v": 773
+   },
+   {
+    "at": 1798139580304,
     "v": 773
    }
   ]
@@ -1691,6 +1715,72 @@
    "due": 1798714370385,
    "prediction": "impact.problems_seeking <= 763.25 within 168 h",
    "at": 1798109577605
+  },
+  {
+   "key": "ready:immunisation",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.516,
+   "due": 1798744380304,
+   "prediction": "impact.ready_share >= 0.516 within 168 h",
+   "at": 1798139588053
+  },
+  {
+   "key": "ready:cash",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.516,
+   "due": 1798744380304,
+   "prediction": "impact.ready_share >= 0.516 within 168 h",
+   "at": 1798139588053
+  },
+  {
+   "key": "ready:rural-electrification",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.516,
+   "due": 1798744380304,
+   "prediction": "impact.ready_share >= 0.516 within 168 h",
+   "at": 1798139588053
+  },
+  {
+   "key": "ready:graduation",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.516,
+   "due": 1798744380304,
+   "prediction": "impact.ready_share >= 0.516 within 168 h",
+   "at": 1798139588053
+  },
+  {
+   "key": "ready:clean-cooking",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.516,
+   "due": 1798744380304,
+   "prediction": "impact.ready_share >= 0.516 within 168 h",
+   "at": 1798139588053
+  },
+  {
+   "key": "ready:latrine-subsidy",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.516,
+   "due": 1798744380304,
+   "prediction": "impact.ready_share >= 0.516 within 168 h",
+   "at": 1798139588053
   }
  ]
 }
