@@ -114,16 +114,16 @@
    "outcome": "rejected"
   },
   "cash-transfer-programmes-for-food-insecurity": {
-   "at": "2026-12-01T23:49:37.766Z",
+   "at": "2026-12-24T12:24:15.324Z",
    "outcome": "rejected"
   },
   "community-based-health-insurance": {
-   "at": "2026-12-03T04:58:35.833Z",
+   "at": "2026-12-24T12:24:15.324Z",
    "outcome": "rejected"
   },
   "community-based-violence-prevention": {
-   "at": "2026-12-03T04:58:35.833Z",
-   "outcome": "no change proposed: The entry already agrees with the sources and no corrections are needed based on the provided abstracts."
+   "at": "2026-12-24T12:24:15.324Z",
+   "outcome": "rejected"
   },
   "country-led-development-planning": {
    "at": "2026-12-03T04:58:35.833Z",
@@ -1692,6 +1692,90 @@
    "status": "rejected",
    "reason": "evidence check failed: the quote is not in the abstract; the old text is not found exactly once in the source file",
    "at": "2026-12-23T12:16:20.456Z"
+  },
+  {
+   "id": "0a5f51994946",
+   "entry": "cash-transfer-programmes-for-food-insecurity",
+   "field": "claim",
+   "old": "Cash transfer programmes can reduce the prevalence of severe food insecurity by 10% as reported by the World Food Programme.",
+   "new": "Cash transfer programmes have potential to reduce severe food insecurity, though quantitative evidence such as a 10% reduction is not established.",
+   "source": {
+    "url": "https://europepmc.org/article/MED/43005547",
+    "title": "Nutrition security in Malawi: navigating climate shocks, food insecurity, and malnutrition in the 2025 landscape-narrative review."
+   },
+   "quote": "Cash transfers show potential but remain constrained by limited funding and coordination challenges.",
+   "why": "The entry’s specific 10% reduction claim is not supported by the source, which only notes potential without a quantified effect.",
+   "proposer": {
+    "id": "gpt-oss-120b",
+    "vendor": "openai",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: the old text is not found exactly once in the source file",
+   "at": "2026-12-24T12:24:15.324Z"
+  },
+  {
+   "id": "6f6103dc39ce",
+   "entry": "community-based-health-insurance",
+   "field": "claim",
+   "old": "Community-Based Health Insurance can reduce the number of people pushed below the relative poverty line by household health expenditures by 15% as shown in a study by the World Health Organization (WHO).",
+   "new": "Community-Based Health Insurance improves financial protection for households, reducing out‑of‑pocket spending and helping prevent impoverishment, as reported by beneficiaries in Ethiopia.",
+   "source": {
+    "url": "https://europepmc.org/article/MED/43028704",
+    "title": "Implementation Outcomes, Challenges and Prospects of the Capitation Payment Model of Health Financing in Shaggar City, Ethiopia: A Qualitative Case Study."
+   },
+   "quote": "participants reported perceived benefits in financial predictability and beneficiary satisfaction.",
+   "why": "The original 15% poverty‑line reduction is not supported by any source; source 3 only documents perceived financial benefits without quantifying a specific reduction.",
+   "proposer": {
+    "id": "gpt-oss-120b",
+    "vendor": "openai",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: the old text is not found exactly once in the source file",
+   "at": "2026-12-24T12:24:15.324Z"
+  },
+  {
+   "id": "9433e6a33a8a",
+   "entry": "community-based-violence-prevention",
+   "field": "claim",
+   "old": "Community-based violence prevention can reduce conflict-related deaths by 15% (source: [3])",
+   "new": "Community-based violence prevention can reduce community violence, with evidence indicating modest reductions but no precise 15% figure (source: [3])",
+   "source": {
+    "url": "https://europepmc.org/article/MED/43214174",
+    "title": "Reducing Community Violence: A Meta-Review of What Works."
+   },
+   "quote": "targeted interventions (i.e., those focused on high‑risk people and places) tend to be more effective",
+   "why": "Source 3 reports that community‑based interventions are effective but does not give a specific 15% reduction estimate.",
+   "proposer": {
+    "id": "gpt-oss-120b",
+    "vendor": "openai",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: the old text is not found exactly once in the source file",
+   "at": "2026-12-24T12:24:15.324Z"
   }
  ],
  "health": {
@@ -1764,7 +1848,7 @@
    "last": "worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
   },
   "gpt-oss-120b": {
-   "calls": 65,
+   "calls": 68,
    "errors": 2,
    "last": "empty"
   },
@@ -1819,24 +1903,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-23T15:56:01.196Z",
-   "examined": 3,
-   "proposed": 0,
-   "accepted": 0,
-   "uncertain": 0,
-   "rejected": 0,
-   "pending": 0,
-   "none": 3,
-   "panel_failures": 0,
-   "failures": [
-    "gemma-4: empty",
-    "qwen3-30b: worker-ai HTTP 502 5028: @cf/qwen/qwen3-30b-a3b-fp8 was deprecated on 2026-11-20. See the model catalog for a",
-    "nemotron-3: worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog",
-    "qwen3-30b: worker-ai HTTP 502 5028: @cf/qwen/qwen3-30b-a3b-fp8 was deprecated on 2026-11-20. See the model catalog for a",
-    "nemotron-3: worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
-   ]
-  },
   {
    "at": "2026-11-24T15:51:04.930Z",
    "examined": 3,
@@ -2196,11 +2262,23 @@
    "none": 2,
    "panel_failures": 0,
    "failures": []
+  },
+  {
+   "at": "2026-12-24T12:24:15.324Z",
+   "examined": 3,
+   "proposed": 3,
+   "accepted": 0,
+   "uncertain": 0,
+   "rejected": 3,
+   "pending": 0,
+   "none": 0,
+   "panel_failures": 0,
+   "failures": []
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-12-23T12:16:20.456Z"
+ "at": "2026-12-24T12:24:15.324Z"
 }
