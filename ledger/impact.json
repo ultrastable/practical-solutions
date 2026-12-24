@@ -1,20 +1,20 @@
 {
- "at": "2026-12-24T01:48:29.758Z",
+ "at": "2026-12-24T10:52:57.605Z",
  "readings": {
   "impact.ready_share": 0.5,
   "impact.held_back": 3,
   "impact.problems_covered": 0.952,
   "impact.problems_seeking": 773,
   "impact.catalogue_size": 85,
-  "reach.views_30d": 38582
+  "reach.views_30d": 39185
  },
  "assessments": [
   {
    "id": "impact.ready_share",
-   "status": "falling",
+   "status": "plateau",
    "gap": 0.127,
    "value": 0.5,
-   "change": -0.0128
+   "change": 0
   },
   {
    "id": "impact.held_back",
@@ -35,21 +35,21 @@
    "status": "plateau",
    "gap": 39,
    "value": 773,
-   "change": 0.0041
+   "change": 0
   },
   {
    "id": "impact.catalogue_size",
-   "status": "rising",
+   "status": "plateau",
    "gap": 9,
    "value": 85,
-   "change": 0.0319
+   "change": 0
   },
   {
    "id": "reach.views_30d",
    "status": "rising",
-   "gap": 4631,
-   "value": 38582,
-   "change": 0.0585
+   "gap": 3919,
+   "value": 39185,
+   "change": 0.0561
   }
  ],
  "series": {
@@ -560,7 +560,7 @@
    },
    {
     "at": 1798053359867,
-    "v": 38582
+    "v": 39185
    }
   ],
   "impact.problems_seeking": [
@@ -1625,6 +1625,72 @@
    "due": 1798246338239,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
    "at": 1797641541255
+  },
+  {
+   "key": "held:emissions-market",
+   "lever": "held",
+   "metric": "impact.held_back",
+   "op": "<=",
+   "base": 3,
+   "predicted": 2,
+   "due": 1798714370385,
+   "prediction": "impact.held_back <= 2 within 168 h",
+   "at": 1798109577605
+  },
+  {
+   "key": "held:tb-community-screening",
+   "lever": "held",
+   "metric": "impact.held_back",
+   "op": "<=",
+   "base": 3,
+   "predicted": 2,
+   "due": 1798714370385,
+   "prediction": "impact.held_back <= 2 within 168 h",
+   "at": 1798109577605
+  },
+  {
+   "key": "held:smartphones-for-women",
+   "lever": "held",
+   "metric": "impact.held_back",
+   "op": "<=",
+   "base": 3,
+   "predicted": 2,
+   "due": 1798714370385,
+   "prediction": "impact.held_back <= 2 within 168 h",
+   "at": 1798109577605
+  },
+  {
+   "key": "seek:wb-sm-pop-opip-ea",
+   "lever": "solve-sought",
+   "metric": "impact.problems_seeking",
+   "op": "<=",
+   "base": 773,
+   "predicted": 763.25,
+   "due": 1798714370385,
+   "prediction": "impact.problems_seeking <= 763.25 within 168 h",
+   "at": 1798109577605
+  },
+  {
+   "key": "seek:wb-sm-pop-opip-eo",
+   "lever": "solve-sought",
+   "metric": "impact.problems_seeking",
+   "op": "<=",
+   "base": 773,
+   "predicted": 763.25,
+   "due": 1798714370385,
+   "prediction": "impact.problems_seeking <= 763.25 within 168 h",
+   "at": 1798109577605
+  },
+  {
+   "key": "seek:wb-sm-pop-idpc",
+   "lever": "solve-sought",
+   "metric": "impact.problems_seeking",
+   "op": "<=",
+   "base": 773,
+   "predicted": 763.25,
+   "due": 1798714370385,
+   "prediction": "impact.problems_seeking <= 763.25 within 168 h",
+   "at": 1798109577605
   }
  ]
 }
