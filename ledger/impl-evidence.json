@@ -1,6 +1,6 @@
 {
  "schema": "ps-impl-evidence/1",
- "at": "2026-12-24T19:12:54.330Z",
+ "at": "2026-12-25T01:44:19.065Z",
  "note": "Real papers with a DOI that resolved at Crossref and an abstract that names the intervention. A lead to read, never a finding.",
  "items": {
   "emissions-market": {
@@ -209,7 +209,7 @@
    ]
   },
   "teacher-training-programs": {
-   "at": "2026-12-17T22:25:37.569Z",
+   "at": "2026-12-25T01:43:07.811Z",
    "query": "Implement Teacher Training Programs Increase Trained",
    "hits": [
     {
@@ -236,7 +236,7 @@
    ]
   },
   "sustainable-agriculture-practices": {
-   "at": "2026-12-17T22:25:38.108Z",
+   "at": "2026-12-25T01:43:10.703Z",
    "query": "Implement sustainable agriculture practices reduce nitrous",
    "hits": [
     {
@@ -254,16 +254,16 @@
      "abstract": "BackgroundPlastics have conveyed great benefits to humanity and made possible some of the most significant advances of modern civilization in fields as diverse as medicine, electronics, aerospace, construction, food packaging, and sports. It is now clear, however, that plastics are also responsible for significant harms to human health, the economy, and the earth's environment. These harms occur at every stage of the plastic life cycle, from extraction of the coal, oil, and gas that are its main feedstocks through to ultimate disposal into the environment. The extent of these harms not been systematically assessed, their magnitude not fully quantified, and their economic costs not comprehens"
     },
     {
-     "title": "Life cycle environmental emissions and health damages from the Canadian healthcare system: An economic-environmental-epidemiological analysis",
-     "year": 2018,
-     "doi": "10.1371/journal.pmed.1002623",
-     "url": "https://doi.org/10.1371/journal.pmed.1002623",
-     "abstract": "BackgroundHuman health is dependent upon environmental health. Air pollution is a leading cause of morbidity and mortality globally, and climate change has been identified as the single greatest public health threat of the 21st century. As a large, resource-intensive sector of the Canadian economy, healthcare itself contributes to pollutant emissions, both directly from facility and vehicle emissions and indirectly through the purchase of emissions-intensive goods and services. Together these are termed life cycle emissions. Here, we estimate the extent of healthcare-associated life cycle emissions as well as the public health damages they cause.Methods and findingsWe use a linked economic-e"
+     "title": "Cost-effective mitigation of nitrogen pollution from global croplands",
+     "year": 2023,
+     "doi": "10.1038/s41586-022-05481-8",
+     "url": "https://doi.org/10.1038/s41586-022-05481-8",
+     "abstract": "Cropland is a main source of global nitrogen pollution1,2. Mitigating nitrogen pollution from global croplands is a grand challenge because of the nature of non-point-source pollution from millions of farms and the constraints to implementing pollution-reduction measures, such as lack of financial resources and limited nitrogen-management knowledge of farmers3. Here we synthesize 1,521 field observations worldwide and identify 11 key measures that can reduce nitrogen losses from croplands to air and water by 30-70%, while increasing crop yield and nitrogen use efficiency (NUE) by 10-30% and 10-80%, respectively. Overall, adoption of this package of measures on global croplands would allow th"
     }
    ]
   },
   "f-gas-emission-reduction": {
-   "at": "2026-12-17T22:25:38.865Z",
+   "at": "2026-12-25T01:44:11.872Z",
    "query": "Reduce F-gas emissions from industrial processes",
    "hits": [
     {
@@ -290,7 +290,7 @@
    ]
   },
   "renewable-energy-subsidies": {
-   "at": "2026-12-17T22:25:39.295Z",
+   "at": "2026-12-25T01:44:12.219Z",
    "query": "Implement renewable energy subsidies reduce greenhouse",
    "hits": [
     {
@@ -317,7 +317,7 @@
    ]
   },
   "emergency-shelter-provision": {
-   "at": "2026-12-17T22:25:39.778Z",
+   "at": "2026-12-25T01:44:17.479Z",
    "query": "Provide emergency shelter internally displaced persons",
    "hits": [
     {
@@ -344,7 +344,7 @@
    ]
   },
   "lifestyle-intervention-program-for-diabetes": {
-   "at": "2026-12-17T22:25:40.335Z",
+   "at": "2026-12-25T01:44:19.065Z",
    "query": "Implement lifestyle intervention program reduce diabetes",
    "hits": [
     {
@@ -757,27 +757,27 @@
  },
  "log": [
   {
-   "id": "emissions-market",
-   "event": "kept 2 of 8"
-  },
-  {
-   "id": "tb-community-screening",
+   "id": "teacher-training-programs",
    "event": "kept 3 of 8"
   },
   {
-   "id": "smartphones-for-women",
+   "id": "sustainable-agriculture-practices",
    "event": "kept 3 of 8"
   },
   {
-   "id": "clean-cooking",
-   "event": "kept 1 of 8"
+   "id": "f-gas-emission-reduction",
+   "event": "kept 3 of 8"
   },
   {
-   "id": "tuberculosis-intervention",
-   "event": "kept 1 of 8"
+   "id": "renewable-energy-subsidies",
+   "event": "kept 3 of 8"
   },
   {
-   "id": "immunisation",
+   "id": "emergency-shelter-provision",
+   "event": "kept 3 of 8"
+  },
+  {
+   "id": "lifestyle-intervention-program-for-diabetes",
    "event": "kept 3 of 8"
   }
  ]
