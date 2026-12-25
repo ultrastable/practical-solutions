@@ -1,6 +1,6 @@
 {
  "schema": "ps-impl-evidence/1",
- "at": "2026-12-25T01:44:19.065Z",
+ "at": "2026-12-25T11:00:28.142Z",
  "note": "Real papers with a DOI that resolved at Crossref and an abstract that names the intervention. A lead to read, never a finding.",
  "items": {
   "emissions-market": {
@@ -701,7 +701,7 @@
    ]
   },
   "teacher-training-programs-wb-se-sec-tcaq-up-ma-z": {
-   "at": "2026-12-18T05:51:12.248Z",
+   "at": "2026-12-25T11:00:27.147Z",
    "query": "Implement Teacher Training Programs increase percentage",
    "hits": [
     {
@@ -728,7 +728,7 @@
    ]
   },
   "leak-detection-and-repair": {
-   "at": "2026-12-18T05:51:17.054Z",
+   "at": "2026-12-25T11:00:28.142Z",
    "query": "Reduce Methane Emissions from Fugitive Emissions",
    "hits": [
     {
@@ -746,38 +746,22 @@
      "abstract": "BackgroundPlastics have conveyed great benefits to humanity and made possible some of the most significant advances of modern civilization in fields as diverse as medicine, electronics, aerospace, construction, food packaging, and sports. It is now clear, however, that plastics are also responsible for significant harms to human health, the economy, and the earth's environment. These harms occur at every stage of the plastic life cycle, from extraction of the coal, oil, and gas that are its main feedstocks through to ultimate disposal into the environment. The extent of these harms not been systematically assessed, their magnitude not fully quantified, and their economic costs not comprehens"
     },
     {
-     "title": "Greater focus needed on methane leakage from natural gas infrastructure",
-     "year": 2012,
-     "doi": "10.1073/pnas.1202407109",
-     "url": "https://doi.org/10.1073/pnas.1202407109",
-     "abstract": "Natural gas is seen by many as the future of American energy: a fuel that can provide energy independence and reduce greenhouse gas emissions in the process. However, there has also been confusion about the climate implications of increased use of natural gas for electric power and transportation. We propose and illustrate the use of technology warming potentials as a robust and transparent way to compare the cumulative radiative forcing created by alternative technologies fueled by natural gas and oil or coal by using the best available estimates of greenhouse gas emissions from each fuel cycle (i.e., production, transportation and use). We find that a shift to compressed natural gas vehicl"
+     "title": "Methanotrophs: Discoveries, Environmental Relevance, and a Perspective on Current and Future Applications",
+     "year": 2021,
+     "doi": "10.3389/fmicb.2021.678057",
+     "url": "https://doi.org/10.3389/fmicb.2021.678057",
+     "abstract": "Methane is the final product of the anaerobic decomposition of organic matter. The conversion of organic matter to methane (methanogenesis) as a mechanism for energy conservation is exclusively attributed to the archaeal domain. Methane is oxidized by methanotrophic microorganisms using oxygen or alternative terminal electron acceptors. Aerobic methanotrophic bacteria belong to the phyla Proteobacteria and Verrucomicrobia, while anaerobic methane oxidation is also mediated by more recently discovered anaerobic methanotrophs with representatives in both the bacteria and the archaea domains. The anaerobic oxidation of methane is coupled to the reduction of nitrate, nitrite, iron, manganese, su"
     }
    ]
   }
  },
  "log": [
   {
-   "id": "teacher-training-programs",
+   "id": "teacher-training-programs-wb-se-sec-tcaq-up-ma-z",
    "event": "kept 3 of 8"
   },
   {
-   "id": "sustainable-agriculture-practices",
-   "event": "kept 3 of 8"
-  },
-  {
-   "id": "f-gas-emission-reduction",
-   "event": "kept 3 of 8"
-  },
-  {
-   "id": "renewable-energy-subsidies",
-   "event": "kept 3 of 8"
-  },
-  {
-   "id": "emergency-shelter-provision",
-   "event": "kept 3 of 8"
-  },
-  {
-   "id": "lifestyle-intervention-program-for-diabetes",
+   "id": "leak-detection-and-repair",
    "event": "kept 3 of 8"
   }
  ]

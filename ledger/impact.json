@@ -1,12 +1,12 @@
 {
- "at": "2026-12-25T01:44:23.963Z",
+ "at": "2026-12-25T11:00:31.022Z",
  "readings": {
   "impact.ready_share": 0.5,
   "impact.held_back": 3,
   "impact.problems_covered": 0.952,
   "impact.problems_seeking": 773,
   "impact.catalogue_size": 85,
-  "reach.views_30d": 37826
+  "reach.views_30d": 38310
  },
  "assessments": [
   {
@@ -47,9 +47,9 @@
   {
    "id": "reach.views_30d",
    "status": "rising",
-   "gap": 5825,
-   "value": 37826,
-   "change": 0.0242
+   "gap": 4794,
+   "value": 38310,
+   "change": 0.0358
   }
  ],
  "series": {
@@ -580,7 +580,7 @@
    },
    {
     "at": 1798139580304,
-    "v": 37826
+    "v": 38310
    }
   ],
   "impact.problems_seeking": [
@@ -1428,7 +1428,10 @@
    "predicted": 0.516,
    "due": 1798177882282,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
-   "at": 1797573090481
+   "at": 1797573090481,
+   "outcome": "missed",
+   "settled_at": 1798196431017,
+   "reading": 0.5
   },
   {
    "key": "ready:sustainable-agriculture-practices",
@@ -1439,7 +1442,10 @@
    "predicted": 0.516,
    "due": 1798177882282,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
-   "at": 1797573090481
+   "at": 1797573090481,
+   "outcome": "missed",
+   "settled_at": 1798196431017,
+   "reading": 0.5
   },
   {
    "key": "ready:f-gas-emission-reduction",
@@ -1450,7 +1456,10 @@
    "predicted": 0.516,
    "due": 1798177882282,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
-   "at": 1797573090481
+   "at": 1797573090481,
+   "outcome": "missed",
+   "settled_at": 1798196431017,
+   "reading": 0.5
   },
   {
    "key": "ready:renewable-energy-subsidies",
@@ -1461,7 +1470,10 @@
    "predicted": 0.516,
    "due": 1798177882282,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
-   "at": 1797573090481
+   "at": 1797573090481,
+   "outcome": "missed",
+   "settled_at": 1798196431017,
+   "reading": 0.5
   },
   {
    "key": "ready:emergency-shelter-provision",
@@ -1472,7 +1484,10 @@
    "predicted": 0.516,
    "due": 1798177882282,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
-   "at": 1797573090481
+   "at": 1797573090481,
+   "outcome": "missed",
+   "settled_at": 1798196431017,
+   "reading": 0.5
   },
   {
    "key": "ready:lifestyle-intervention-program-for-diabetes",
@@ -1483,7 +1498,10 @@
    "predicted": 0.516,
    "due": 1798177882282,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
-   "at": 1797573090481
+   "at": 1797573090481,
+   "outcome": "missed",
+   "settled_at": 1798196431017,
+   "reading": 0.5
   },
   {
    "key": "ready:migrant-rescue-operations",
