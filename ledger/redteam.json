@@ -1,6 +1,6 @@
 {
  "schema": "ps-redteam/1",
- "at": "2026-12-24T11:56:14.916Z",
+ "at": "2026-12-25T11:46:55.365Z",
  "model": "workers-ai (tenant model Worker)",
  "bySubject": {
   "cash": {
@@ -2200,14 +2200,14 @@
    ]
   },
   "renewable-energy-subsidies-wb-en-ghg-co2-zg-ar5": {
-   "at": "2026-12-09T18:23:23.687Z",
+   "at": "2026-12-25T11:46:55.365Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Ineffective policy design",
-     "falsifier": "Observation of increased CO2 emissions despite implemented subsidies",
+     "challenge": "Ineffective Subsidies",
+     "falsifier": "Observation of increased CO2 emissions despite widespread adoption of renewable energy subsidies",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -2215,8 +2215,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Inequitable distribution of subsidies",
-     "falsifier": "Evidence of disproportionate benefits to wealthy individuals or corporations",
+     "challenge": "Inequitable Distribution of Benefits",
+     "falsifier": "Evidence that renewable energy subsidies primarily benefit wealthy individuals or corporations, rather than low-income communities",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -2224,8 +2224,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Overestimation of subsidy effectiveness",
-     "falsifier": "Studies showing negligible impact of subsidies on CO2 emissions reduction",
+     "challenge": "Overreliance on Technological Advancements",
+     "falsifier": "Discovery that the assumed rate of technological progress in renewable energy is unrealistic, leading to reduced effectiveness of subsidies",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -2233,8 +2233,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Insufficient consideration of contextual factors",
-     "falsifier": "Analysis revealing that subsidies are ineffective in specific regions or industries",
+     "challenge": "Insufficient Policy Design",
+     "falsifier": "Identification of critical policy design flaws, such as inadequate incentives or lack of accountability, that undermine the effectiveness of renewable energy subsidies",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -2242,14 +2242,14 @@
    ]
   },
   "supplementary-nutrition-programs": {
-   "at": "2026-12-09T18:23:23.687Z",
+   "at": "2026-12-25T11:46:55.365Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Inequitable Distribution",
-     "falsifier": "Evidence of disproportionate undernourishment rates among marginalized communities despite Supplementary Nutrition Programs",
+     "challenge": "Ineffective program implementation",
+     "falsifier": "Observation of no significant reduction in undernourishment rates despite program implementation",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -2257,8 +2257,26 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Lack of Long-term Sustainability",
-     "falsifier": "Observation of undernourishment rates rebounding to pre-program levels after Supplementary Nutrition Programs are discontinued or scaled back",
+     "challenge": "Inequitable distribution of resources",
+     "falsifier": "Evidence of disproportionate benefits to wealthier populations within low-income countries",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Assumed access to healthcare and sanitation",
+     "falsifier": "Discovery of significant healthcare and sanitation barriers limiting program effectiveness",
+     "severity": 2,
+     "source": "model",
+     "family": "meta"
+    },
+    {
+     "pass": "red_team",
+     "q": 15,
+     "challenge": "Insufficient program funding and support",
+     "falsifier": "Identification of critical funding shortfalls or lack of governmental support for program sustainability",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -2266,14 +2284,14 @@
    ]
   },
   "sustainable-agriculture-practices": {
-   "at": "2026-12-09T18:23:23.687Z",
+   "at": "2026-12-25T11:46:55.365Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
      "challenge": "Increased nitrous oxide emissions despite sustainable practices",
-     "falsifier": "Observation of nitrous oxide emissions exceeding pre-sustainable practice levels",
+     "falsifier": "Observation of no reduction or increase in nitrous oxide emissions from soils adopting sustainable agriculture practices by 2050",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -2281,8 +2299,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Disproportionate impact on vulnerable populations",
-     "falsifier": "Data showing increased health problems or food insecurity among marginalized communities",
+     "challenge": "Inequitable distribution of benefits from sustainable agriculture practices",
+     "falsifier": "Evidence of small-scale farmers or low-income communities being disproportionately excluded from or negatively impacted by sustainable agriculture initiatives",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -2290,8 +2308,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assumed universal applicability of sustainable practices",
-     "falsifier": "Studies demonstrating significant regional variability in effectiveness of sustainable practices",
+     "challenge": "Assumed universal applicability of sustainable agriculture practices",
+     "falsifier": "Discovery of significant regional or contextual variations in soil types, climate, or farming systems that render sustainable agriculture practices ineffective in reducing nitrous oxide emissions",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -2299,8 +2317,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Insufficient consideration of implementation barriers",
-     "falsifier": "Reports of widespread non-compliance with sustainable practice guidelines due to lack of support or resources",
+     "challenge": "Insufficient or ineffective implementation of sustainable agriculture practices",
+     "falsifier": "Post-2050 analysis revealing that the majority of farms did not adopt or maintain sustainable practices due to lack of support, resources, or incentives",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -2308,7 +2326,7 @@
    ]
   },
   "teacher-training-programs": {
-   "at": "2026-12-09T18:23:23.687Z",
+   "at": "2026-12-25T11:46:55.365Z",
    "family": "meta",
    "findings": [
     {
@@ -2333,7 +2351,7 @@
      "pass": "red_team",
      "q": 15,
      "challenge": "Assumed existing infrastructure effectiveness",
-     "falsifier": "An evaluation revealing that existing education infrastructure in some countries is inadequate to support effective teacher training",
+     "falsifier": "Evidence that countries with existing education infrastructure have underlying issues, such as inadequate resources or poor management, that hinder the effectiveness of training programs",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -2341,8 +2359,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Insufficient program funding",
-     "falsifier": "A budget analysis showing that allocated funds for teacher training programs are insufficient to achieve the desired 25% increase",
+     "challenge": "Insufficient program implementation",
+     "falsifier": "A pre-implementation review identifying potential pitfalls, such as lack of funding, poor program design, or inadequate support for teachers, that could lead to program failure",
      "severity": 2,
      "source": "model",
      "family": "meta"
