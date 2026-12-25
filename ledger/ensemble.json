@@ -126,16 +126,16 @@
    "outcome": "rejected"
   },
   "country-led-development-planning": {
-   "at": "2026-12-03T04:58:35.833Z",
-   "outcome": "no change proposed: The entry is consistent with the sources provided, which do not contradict or update any of the fields in the entry."
+   "at": "2026-12-25T12:09:54.782Z",
+   "outcome": "rejected"
   },
   "electric-vehicle-incentives": {
-   "at": "2026-12-04T05:55:18.770Z",
-   "outcome": "no change proposed: The provided sources do not mention Electric Vehicle Incentives or their impact on N2O emissions, therefore no correction can be made."
+   "at": "2026-12-25T12:09:54.782Z",
+   "outcome": "no change proposed: None of the provided sources discuss electric vehicle incentives, N2O emissions, or related claims, so there is no basis to correct any field."
   },
   "emergency-shelter-provision": {
-   "at": "2026-12-04T05:55:18.770Z",
-   "outcome": "no change proposed: The entry is accurate and up-to-date according to the provided sources."
+   "at": "2026-12-25T12:09:54.782Z",
+   "outcome": "no change proposed: None of the provided sources contain information that contradicts or updates any of the entry's fields."
   },
   "f-gas-emission-reduction": {
    "at": "2026-12-04T05:55:18.770Z",
@@ -1776,6 +1776,34 @@
    "status": "rejected",
    "reason": "evidence check failed: the old text is not found exactly once in the source file",
    "at": "2026-12-24T12:24:15.324Z"
+  },
+  {
+   "id": "1f2ed0d291d0",
+   "entry": "country-led-development-planning",
+   "field": "claim",
+   "old": "Country-led development planning can increase Net ODA received (% of GNI) by 10-20%, according to the OECD.",
+   "new": "Country-led development planning is associated with increased Net ODA received, but the exact magnitude is not specified; evidence shows a significant positive relationship between net ODA and renewable energy investments in Africa.",
+   "source": {
+    "url": "https://europepmc.org/article/MED/40028594",
+    "title": "Can aid foster Africa's attainment of a just energy transition and external debt sustainability?"
+   },
+   "quote": "there was a significant and positive relationship between the net official development assistance and the energy sector for renewable energy",
+   "why": "The original claim of a 10‑20% increase per OECD is not supported by the source, which only reports a positive relationship without quantifying the effect.",
+   "proposer": {
+    "id": "gpt-oss-120b",
+    "vendor": "openai",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: the old text is not found exactly once in the source file",
+   "at": "2026-12-25T12:09:54.782Z"
   }
  ],
  "health": {
@@ -1848,7 +1876,7 @@
    "last": "worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
   },
   "gpt-oss-120b": {
-   "calls": 68,
+   "calls": 71,
    "errors": 2,
    "last": "empty"
   },
@@ -1903,22 +1931,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-24T15:51:04.930Z",
-   "examined": 3,
-   "proposed": 0,
-   "accepted": 0,
-   "uncertain": 0,
-   "rejected": 0,
-   "pending": 0,
-   "none": 2,
-   "panel_failures": 0,
-   "failures": [
-    "qwen3-30b: worker-ai HTTP 502 5028: @cf/qwen/qwen3-30b-a3b-fp8 was deprecated on 2026-11-20. See the model catalog for a",
-    "nemotron-3: worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog",
-    "nemotron-3: worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
-   ]
-  },
   {
    "at": "2026-11-25T15:33:56.374Z",
    "examined": 3,
@@ -2274,11 +2286,23 @@
    "none": 0,
    "panel_failures": 0,
    "failures": []
+  },
+  {
+   "at": "2026-12-25T12:09:54.782Z",
+   "examined": 3,
+   "proposed": 1,
+   "accepted": 0,
+   "uncertain": 0,
+   "rejected": 1,
+   "pending": 0,
+   "none": 2,
+   "panel_failures": 0,
+   "failures": []
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-12-24T12:24:15.324Z"
+ "at": "2026-12-25T12:09:54.782Z"
 }
