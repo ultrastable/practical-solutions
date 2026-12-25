@@ -1,12 +1,12 @@
 {
- "at": "2026-12-25T11:00:31.022Z",
+ "at": "2026-12-25T18:57:21.737Z",
  "readings": {
   "impact.ready_share": 0.5,
   "impact.held_back": 3,
   "impact.problems_covered": 0.952,
   "impact.problems_seeking": 773,
   "impact.catalogue_size": 85,
-  "reach.views_30d": 38310
+  "reach.views_30d": 38825
  },
  "assessments": [
   {
@@ -47,9 +47,9 @@
   {
    "id": "reach.views_30d",
    "status": "rising",
-   "gap": 4794,
-   "value": 38310,
-   "change": 0.0358
+   "gap": 4279,
+   "value": 38825,
+   "change": 0.0303
   }
  ],
  "series": {
@@ -157,6 +157,10 @@
    {
     "at": 1798139580304,
     "v": 0.5
+   },
+   {
+    "at": 1798225039555,
+    "v": 0.5
    }
   ],
   "impact.held_back": [
@@ -262,6 +266,10 @@
    },
    {
     "at": 1798139580304,
+    "v": 3
+   },
+   {
+    "at": 1798225039555,
     "v": 3
    }
   ],
@@ -369,6 +377,10 @@
    {
     "at": 1798139580304,
     "v": 0.952
+   },
+   {
+    "at": 1798225039555,
+    "v": 0.952
    }
   ],
   "impact.catalogue_size": [
@@ -474,6 +486,10 @@
    },
    {
     "at": 1798139580304,
+    "v": 85
+   },
+   {
+    "at": 1798225039555,
     "v": 85
    }
   ],
@@ -581,6 +597,10 @@
    {
     "at": 1798139580304,
     "v": 38310
+   },
+   {
+    "at": 1798225039555,
+    "v": 38825
    }
   ],
   "impact.problems_seeking": [
@@ -686,6 +706,10 @@
    },
    {
     "at": 1798139580304,
+    "v": 773
+   },
+   {
+    "at": 1798225039555,
     "v": 773
    }
   ]
@@ -1512,7 +1536,10 @@
    "predicted": 0.516,
    "due": 1798204600037,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
-   "at": 1797599808429
+   "at": 1797599808429,
+   "outcome": "missed",
+   "settled_at": 1798225039555,
+   "reading": 0.5
   },
   {
    "key": "ready:renewable-energy-integration",
@@ -1523,7 +1550,10 @@
    "predicted": 0.516,
    "due": 1798204600037,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
-   "at": 1797599808429
+   "at": 1797599808429,
+   "outcome": "missed",
+   "settled_at": 1798225039555,
+   "reading": 0.5
   },
   {
    "key": "ready:electric-vehicle-incentives",
@@ -1534,7 +1564,10 @@
    "predicted": 0.516,
    "due": 1798204600037,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
-   "at": 1797599808429
+   "at": 1797599808429,
+   "outcome": "missed",
+   "settled_at": 1798225039555,
+   "reading": 0.5
   },
   {
    "key": "ready:mentorship-for-female-teachers",
@@ -1545,7 +1578,10 @@
    "predicted": 0.516,
    "due": 1798204600037,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
-   "at": 1797599808429
+   "at": 1797599808429,
+   "outcome": "missed",
+   "settled_at": 1798225039555,
+   "reading": 0.5
   },
   {
    "key": "ready:renewable-energy-subsidies-wb-en-ghg-all-mt-ce-a",
@@ -1556,7 +1592,10 @@
    "predicted": 0.516,
    "due": 1798204600037,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
-   "at": 1797599808429
+   "at": 1797599808429,
+   "outcome": "missed",
+   "settled_at": 1798225039555,
+   "reading": 0.5
   },
   {
    "key": "ready:inclusive-school-infrastructure",
@@ -1567,7 +1606,10 @@
    "predicted": 0.516,
    "due": 1798204600037,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
-   "at": 1797599808429
+   "at": 1797599808429,
+   "outcome": "missed",
+   "settled_at": 1798225039555,
+   "reading": 0.5
   },
   {
    "key": "ready:renewable-energy-subsidies-wb-en-ghg-co2-mt-ce-a",
@@ -1799,6 +1841,28 @@
    "due": 1798744380304,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
    "at": 1798139588053
+  },
+  {
+   "key": "ready:tuberculosis-intervention",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.516,
+   "due": 1798829839555,
+   "prediction": "impact.ready_share >= 0.516 within 168 h",
+   "at": 1798225041737
+  },
+  {
+   "key": "ready:reducing-newborn-deaths",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.516,
+   "due": 1798829839555,
+   "prediction": "impact.ready_share >= 0.516 within 168 h",
+   "at": 1798225041737
   }
  ]
 }
