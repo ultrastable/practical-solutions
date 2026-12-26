@@ -1,6 +1,6 @@
 {
  "schema": "ps-impl-evidence/1",
- "at": "2026-12-26T01:39:57.556Z",
+ "at": "2026-12-26T10:33:03.916Z",
  "note": "Real papers with a DOI that resolved at Crossref and an abstract that names the intervention. A lead to read, never a finding.",
  "items": {
   "emissions-market": {
@@ -418,7 +418,7 @@
    ]
   },
   "electric-vehicle-incentives": {
-   "at": "2026-12-19T09:36:07.361Z",
+   "at": "2026-12-26T10:32:59.784Z",
    "query": "Implement Electric Vehicle Incentives Reduce Nitrous",
    "hits": [
     {
@@ -445,7 +445,7 @@
    ]
   },
   "mentorship-for-female-teachers": {
-   "at": "2026-12-19T09:36:19.800Z",
+   "at": "2026-12-26T10:33:01.558Z",
    "query": "Implement mentorship female teachers upper secondary",
    "hits": [
     {
@@ -463,11 +463,11 @@
      "abstract": "BackgroundA number of school-based policies or practices have been found to be effective in improving child diet and physical activity, and preventing excessive weight gain, tobacco or harmful alcohol use. Schools, however, frequently fail to implement such evidence-based interventions.ObjectivesThe primary aims of the review are to examine the effectiveness of strategies aiming to improve the implementation of school-based policies, programs or practices to address child diet, physical activity, obesity, tobacco or alcohol use.Secondary objectives of the review are to: Examine the effectiveness of implementation strategies on health behaviour (e.g. fruit and vegetable consumption) and anthr"
     },
     {
-     "title": "Strategies for enhancing the implementation of school-based policies or practices targeting diet, physical activity, obesity, tobacco or alcohol use",
-     "year": 2022,
-     "doi": "10.1002/14651858.cd011677.pub3",
-     "url": "https://doi.org/10.1002/14651858.cd011677.pub3",
-     "abstract": "BackgroundSeveral school-based interventions are effective in improving child diet and physical activity, and preventing excessive weight gain, and tobacco or harmful alcohol use. However, schools are frequently unsuccessful in implementing such evidence-based interventions.Objectives1. To evaluate the benefits and harms of strategies aiming to improve school implementation of interventions to address student diet, physical activity, tobacco or alcohol use, and obesity. 2. To evaluate the benefits and harms of strategies to improve intervention implementation on measures of student diet, physical activity, obesity, tobacco use or alcohol use; describe their cost or cost-effectiveness; and an"
+     "title": "Interventions for improving coverage of childhood immunisation in low- and middle-income countries",
+     "year": 2023,
+     "doi": "10.1002/14651858.cd008145.pub4",
+     "url": "https://doi.org/10.1002/14651858.cd008145.pub4",
+     "abstract": "BackgroundImmunisation plays a major role in reducing childhood morbidity and mortality. Getting children immunised against potentially fatal and debilitating vaccine-preventable diseases remains a challenge despite the availability of efficacious vaccines, particularly in low- and middle-income countries. With the introduction of new vaccines, this becomes increasingly difficult. There is therefore a current need to synthesise the available evidence on the strategies used to bridge this gap. This is a second update of the Cochrane Review first published in 2011 and updated in 2016, and it focuses on interventions for improving childhood immunisation coverage in low- and middle-income countr"
     }
    ]
   },
@@ -499,7 +499,7 @@
    ]
   },
   "inclusive-school-infrastructure": {
-   "at": "2026-12-19T09:36:36.471Z",
+   "at": "2026-12-26T10:33:02.752Z",
    "query": "Implement Inclusive School Infrastructure Achieve Parity",
    "hits": [
     {
@@ -526,7 +526,7 @@
    ]
   },
   "renewable-energy-subsidies-wb-en-ghg-co2-mt-ce-a": {
-   "at": "2026-12-19T09:36:45.802Z",
+   "at": "2026-12-26T10:33:03.916Z",
    "query": "Implement Renewable Energy Subsidies Reduce Carbon",
    "hits": [
     {
@@ -755,5 +755,22 @@
    ]
   }
  },
- "log": []
+ "log": [
+  {
+   "id": "electric-vehicle-incentives",
+   "event": "kept 3 of 8"
+  },
+  {
+   "id": "mentorship-for-female-teachers",
+   "event": "kept 3 of 8"
+  },
+  {
+   "id": "inclusive-school-infrastructure",
+   "event": "kept 3 of 8"
+  },
+  {
+   "id": "renewable-energy-subsidies-wb-en-ghg-co2-mt-ce-a",
+   "event": "kept 3 of 8"
+  }
+ ]
 }
