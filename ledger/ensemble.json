@@ -138,16 +138,16 @@
    "outcome": "no change proposed: None of the provided sources contain information that contradicts or updates any of the entry's fields."
   },
   "f-gas-emission-reduction": {
-   "at": "2026-12-04T05:55:18.770Z",
-   "outcome": "no change proposed: None of the provided sources discuss F‑gas emissions, process optimisation or redesign, so no source indicates that any field in the entry is wrong, out of date, or imprecise."
+   "at": "2026-12-26T11:38:47.798Z",
+   "outcome": "no change proposed: None of the provided sources discuss F‑gas emissions, process optimization, or the cited IEA claim, so there is no source evidence to indicate any field is wrong, outdated, or imprecise."
   },
   "faostat-sustainable-agriculture-practices": {
-   "at": "2026-12-05T14:19:08.226Z",
-   "outcome": "no change proposed: The entry's claim of a 12% reduction in nitrous oxide emissions is not directly supported or refuted by the sources, but the sources do not provide a more precise or updated figure."
+   "at": "2026-12-26T11:38:47.798Z",
+   "outcome": "rejected"
   },
   "ilo-vocational-training-for-un-women": {
-   "at": "2026-12-05T14:19:08.226Z",
-   "outcome": "rejected"
+   "at": "2026-12-26T11:38:47.798Z",
+   "outcome": "no change proposed: None of the provided sources directly relate to or contradict the information in the catalogue entry about implementing vocational training programs to reduce vulnerable female employment."
   },
   "inclusive-school-infrastructure": {
    "at": "2026-12-05T14:19:08.226Z",
@@ -1804,6 +1804,36 @@
    "status": "rejected",
    "reason": "evidence check failed: the old text is not found exactly once in the source file",
    "at": "2026-12-25T12:09:54.782Z"
+  },
+  {
+   "id": "b9c03f565d16",
+   "entry": "faostat-sustainable-agriculture-practices",
+   "field": "claim",
+   "old": "Sustainable agriculture practices can reduce nitrous oxide emissions by up to 12% of current anthropogenic CO2-C(e) emissions, as stated in source 2.",
+   "new": "Enhanced efficiency nitrogen fertilizers (e.g., nitrification inhibitors) can reduce nitrous oxide emissions by 8%–54% relative to conventional urea, while maintaining wheat yields, according to field trials in semi‑arid cereal systems (source 3).",
+   "source": {
+    "url": "https://europepmc.org/article/MED/42706651",
+    "title": "An evaluation of the N&lt;sub&gt;2&lt;/sub&gt;O emission reduction potential of enhanced efficiency nitrogen fertilizers and application timing in a semi-arid cereal cropping system."
+   },
+   "quote": "both the NI and the UNI reduced annual cumulative N2O emissions relative to urea by 8%-54% and 36%-64%, respectively.",
+   "why": "The original claim of a 12% reduction of anthropogenic CO2‑C(e) emissions is not supported by source 2; source 3 provides a concrete, evidence‑based reduction range for sustainable nitrogen management",
+   "proposer": {
+    "id": "gpt-oss-120b",
+    "vendor": "openai",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "the quote is not in the abstract",
+     "numbers not in the abstract: 3",
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: the quote is not in the abstract; numbers not in the abstract: 3; the old text is not found exactly once in the source file",
+   "at": "2026-12-26T11:38:47.798Z"
   }
  ],
  "health": {
@@ -1876,12 +1906,12 @@
    "last": "worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
   },
   "gpt-oss-120b": {
-   "calls": 71,
+   "calls": 73,
    "errors": 2,
    "last": "empty"
   },
   "llama-3.3-70b": {
-   "calls": 20,
+   "calls": 21,
    "errors": 0
   }
  },
@@ -1931,20 +1961,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-25T15:33:56.374Z",
-   "examined": 3,
-   "proposed": 2,
-   "accepted": 1,
-   "uncertain": 0,
-   "rejected": 1,
-   "pending": 0,
-   "none": 1,
-   "panel_failures": 0,
-   "failures": [
-    "qwen3-30b: worker-ai HTTP 502 5028: @cf/qwen/qwen3-30b-a3b-fp8 was deprecated on 2026-11-20. See the model catalog for a"
-   ]
-  },
   {
    "at": "2026-11-26T15:09:31.882Z",
    "examined": 3,
@@ -2298,11 +2314,23 @@
    "none": 2,
    "panel_failures": 0,
    "failures": []
+  },
+  {
+   "at": "2026-12-26T11:38:47.798Z",
+   "examined": 3,
+   "proposed": 1,
+   "accepted": 0,
+   "uncertain": 0,
+   "rejected": 1,
+   "pending": 0,
+   "none": 2,
+   "panel_failures": 0,
+   "failures": []
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-12-25T12:09:54.782Z"
+ "at": "2026-12-26T11:38:47.798Z"
 }
