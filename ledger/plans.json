@@ -1741,21 +1741,6 @@
    "at": "2026-12-17T10:34:09.487Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow' | not ok 358 - every user story passes against the rendered site | error: |-"
   },
-  "who-finprotection-imp-np-rel-level-sh": {
-   "n": 1,
-   "at": "2026-12-19T19:20:08.912Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
-  },
-  "wb-en-ghg-co2-ip-mt-ce-ar5": {
-   "n": 2,
-   "at": "2026-12-20T06:24:17.310Z",
-   "why": "no usable source for \"renewable energy lowers co2 output\""
-  },
-  "wb-se-sec-tcaq-zs": {
-   "n": 1,
-   "at": "2026-12-19T19:21:16.322Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
-  },
   "sdg-6-4-2": {
    "n": 1,
    "at": "2026-12-21T19:08:52.025Z",
@@ -1809,6 +1794,21 @@
   "sdg-2-1-2": {
    "n": 1,
    "at": "2026-12-26T20:58:08.027Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
+  },
+  "who-finprotection-imp-np-rel-level-sh": {
+   "n": 1,
+   "at": "2026-12-26T22:23:29.725Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
+  },
+  "wb-en-ghg-co2-ip-mt-ce-ar5": {
+   "n": 1,
+   "at": "2026-12-26T22:23:49.670Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
+  },
+  "wb-se-sec-tcaq-zs": {
+   "n": 1,
+   "at": "2026-12-26T22:24:10.942Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
   }
  },
@@ -2165,5 +2165,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-26T20:58:08.030Z"
+ "at": "2026-12-26T22:24:10.944Z"
 }
