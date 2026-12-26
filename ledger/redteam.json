@@ -1,6 +1,6 @@
 {
  "schema": "ps-redteam/1",
- "at": "2026-12-25T11:46:55.365Z",
+ "at": "2026-12-26T11:15:28.621Z",
  "model": "workers-ai (tenant model Worker)",
  "bySubject": {
   "cash": {
@@ -238,7 +238,7 @@
    ]
   },
   "graduation": {
-   "at": "2026-12-10T20:10:36.083Z",
+   "at": "2026-12-26T11:15:28.621Z",
    "family": "meta",
    "findings": [
     {
@@ -254,7 +254,7 @@
      "pass": "red_team",
      "q": 15,
      "challenge": "Inequitable distribution of benefits",
-     "falsifier": "Households with lower social status or less access to markets show no improvement or even decline in consumption and food security",
+     "falsifier": "Households that received the graduation approach package showed no improvement or even declined in well-being compared to those that did not receive it",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -263,7 +263,7 @@
      "pass": "red_team",
      "q": 15,
      "challenge": "Assumed coaching quality and local market conditions",
-     "falsifier": "Poor coaching quality or unfavorable local market conditions lead to no significant gains in consumption and food security",
+     "falsifier": "Poor coaching quality or unfavorable local market conditions led to no significant gains in consumption and food security",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -271,8 +271,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Insufficient cost-benefit analysis",
-     "falsifier": "Alternative interventions, such as cash transfers alone, are found to be more cost-effective in raising consumption and food security",
+     "challenge": "Insufficient program design or implementation",
+     "falsifier": "Program participants showed high dropout rates, or coaching and training were not effectively tailored to local needs and capacities",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -280,7 +280,7 @@
    ]
   },
   "helmets": {
-   "at": "2026-12-10T20:10:36.083Z",
+   "at": "2026-12-26T11:15:28.621Z",
    "family": "meta",
    "findings": [
     {
@@ -295,8 +295,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Enforcement of helmet laws disproportionately affects certain groups",
-     "falsifier": "Data indicating that enforcement of helmet laws leads to a significant increase in citations or accidents among specific demographics",
+     "challenge": "Enforcement of helmet laws may disproportionately affect certain groups, such as low-income riders",
+     "falsifier": "Data showing that enforcement of helmet laws leads to a significant increase in citations or fines for low-income riders",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -304,8 +304,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assuming all helmets provide equal protection",
-     "falsifier": "Evidence that low-quality helmets do not provide the same level of protection as high-quality ones, leading to inconsistent safety outcomes",
+     "challenge": "The assumption that all helmets are of high quality and properly used",
+     "falsifier": "A study revealing that a significant number of helmets used do not meet safety standards or are not worn correctly",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -313,8 +313,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Failure to account for other factors contributing to motorcycle accidents",
-     "falsifier": "A pre-mortem analysis revealing that factors such as road conditions, vehicle maintenance, and rider training have a more significant impact on accident rates than helmet use",
+     "challenge": "The benefit of helmets may be overstated due to methodological limitations of the studies",
+     "falsifier": "A re-analysis of the data from the Cochrane Review using more rigorous methodology, showing a significantly lower benefit of helmets",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -2368,14 +2368,14 @@
    ]
   },
   "un-industrial-development-organization-ccs": {
-   "at": "2026-12-10T20:10:36.083Z",
+   "at": "2026-12-26T11:15:28.621Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
      "challenge": "Ineffectiveness of Carbon Capture and Storage",
-     "falsifier": "Observation of no significant reduction in Methane emissions despite widespread implementation of Carbon Capture and Storage",
+     "falsifier": "Observation of no significant reduction in methane emissions from industrial processes after implementing Carbon Capture and Storage",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -2383,8 +2383,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Disproportionate Impact on Vulnerable Communities",
-     "falsifier": "Documentation of increased health problems or environmental degradation in communities surrounding industrial processes with Carbon Capture and Storage",
+     "challenge": "Disproportionate Impact on Certain Industries or Communities",
+     "falsifier": "Evidence of increased economic or environmental burdens on specific industries or communities due to the implementation of Carbon Capture and Storage",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -2392,8 +2392,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assumed Scalability and Cost-Effectiveness",
-     "falsifier": "Studies showing that Carbon Capture and Storage is not economically viable or cannot be scaled up to meet industrial demands",
+     "challenge": "Overestimation of Technological Feasibility",
+     "falsifier": "Discovery of significant technical limitations or costs associated with scaling up Carbon Capture and Storage for various industrial processes",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -2401,8 +2401,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Technical Limitations and Implementation Barriers",
-     "falsifier": "Identification of significant technical hurdles or impractical implementation requirements that prevent effective deployment of Carbon Capture and Storage in various industrial settings",
+     "challenge": "Insufficient Consideration of Alternative Solutions",
+     "falsifier": "Identification of alternative methane reduction strategies that are more effective or cost-efficient than Carbon Capture and Storage for certain industrial processes",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -2410,14 +2410,14 @@
    ]
   },
   "who-recommended-insecticide-treated-bed-nets": {
-   "at": "2026-12-10T20:10:36.083Z",
+   "at": "2026-12-26T11:15:28.621Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
      "challenge": "Insecticide-treated bed nets have no significant impact on malaria incidence",
-     "falsifier": "A randomized controlled trial showing no reduction in malaria cases in areas where bed nets are widely used",
+     "falsifier": "A randomized controlled trial showing no reduction in malaria cases among users of insecticide-treated bed nets",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -2425,8 +2425,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Certain populations may not benefit from bed nets due to pre-existing health conditions or inadequate access",
-     "falsifier": "Studies indicating increased mortality rates among specific groups, such as pregnant women or young children, despite bed net usage",
+     "challenge": "Vulnerable populations, such as children and pregnant women, may not benefit from insecticide-treated bed nets",
+     "falsifier": "Epidemiological data indicating no decrease in malaria-related hospitalizations or deaths among children and pregnant women in areas where insecticide-treated bed nets are widely distributed",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -2434,8 +2434,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assuming universal access to and proper use of bed nets",
-     "falsifier": "Surveys revealing significant disparities in bed net distribution or usage rates among target populations",
+     "challenge": "Assuming universal access to and proper use of insecticide-treated bed nets",
+     "falsifier": "Surveys or observational studies revealing low usage rates or improper use of insecticide-treated bed nets among target populations",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -2443,8 +2443,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Inadequate consideration of potential confounding factors, such as concurrent public health initiatives or environmental changes",
-     "falsifier": "Analysis of malaria incidence trends revealing correlations with factors unrelated to bed net usage, such as changes in mosquito populations or weather patterns",
+     "challenge": "Insecticide-treated bed nets may lose effectiveness over time due to insecticide resistance or net degradation",
+     "falsifier": "Entomological studies demonstrating increased insecticide resistance among malaria-carrying mosquitoes or accelerated net degradation in field conditions",
      "severity": 2,
      "source": "model",
      "family": "meta"
