@@ -1,12 +1,12 @@
 {
- "at": "2026-12-25T18:57:21.737Z",
+ "at": "2026-12-26T01:40:06.579Z",
  "readings": {
   "impact.ready_share": 0.5,
   "impact.held_back": 3,
   "impact.problems_covered": 0.952,
   "impact.problems_seeking": 773,
   "impact.catalogue_size": 85,
-  "reach.views_30d": 38825
+  "reach.views_30d": 37570
  },
  "assessments": [
   {
@@ -46,10 +46,10 @@
   },
   {
    "id": "reach.views_30d",
-   "status": "rising",
-   "gap": 4279,
-   "value": 38825,
-   "change": 0.0303
+   "status": "plateau",
+   "gap": 5534,
+   "value": 37570,
+   "change": 0.0012
   }
  ],
  "series": {
@@ -600,7 +600,7 @@
    },
    {
     "at": 1798225039555,
-    "v": 38825
+    "v": 37570
    }
   ],
   "impact.problems_seeking": [
@@ -1620,7 +1620,10 @@
    "predicted": 0.516,
    "due": 1798228789631,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
-   "at": 1797623997783
+   "at": 1797623997783,
+   "outcome": "missed",
+   "settled_at": 1798249203777,
+   "reading": 0.5
   },
   {
    "key": "ready:faostat-sustainable-agriculture-practices",
@@ -1631,7 +1634,10 @@
    "predicted": 0.516,
    "due": 1798228789631,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
-   "at": 1797623997783
+   "at": 1797623997783,
+   "outcome": "missed",
+   "settled_at": 1798249203777,
+   "reading": 0.5
   },
   {
    "key": "ready:country-led-development-planning",
@@ -1642,7 +1648,10 @@
    "predicted": 0.516,
    "due": 1798228789631,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
-   "at": 1797623997783
+   "at": 1797623997783,
+   "outcome": "missed",
+   "settled_at": 1798249203777,
+   "reading": 0.5
   },
   {
    "key": "ready:regenerative-agriculture-practices",
@@ -1653,7 +1662,10 @@
    "predicted": 0.516,
    "due": 1798228789631,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
-   "at": 1797623997783
+   "at": 1797623997783,
+   "outcome": "missed",
+   "settled_at": 1798249203777,
+   "reading": 0.5
   },
   {
    "key": "ready:ilo-vocational-training-for-un-women",
@@ -1664,7 +1676,10 @@
    "predicted": 0.516,
    "due": 1798228789631,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
-   "at": 1797623997783
+   "at": 1797623997783,
+   "outcome": "missed",
+   "settled_at": 1798249203777,
+   "reading": 0.5
   },
   {
    "key": "ready:manure-management-practices",
@@ -1675,7 +1690,10 @@
    "predicted": 0.516,
    "due": 1798228789631,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
-   "at": 1797623997783
+   "at": 1797623997783,
+   "outcome": "missed",
+   "settled_at": 1798249203777,
+   "reading": 0.5
   },
   {
    "key": "ready:job-training-programs",
@@ -1686,7 +1704,10 @@
    "predicted": 0.516,
    "due": 1798246338239,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
-   "at": 1797641541255
+   "at": 1797641541255,
+   "outcome": "missed",
+   "settled_at": 1798249203777,
+   "reading": 0.5
   },
   {
    "key": "ready:teacher-training-programs-wb-se-sec-tcaq-up-ma-z",
@@ -1697,7 +1718,10 @@
    "predicted": 0.516,
    "due": 1798246338239,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
-   "at": 1797641541255
+   "at": 1797641541255,
+   "outcome": "missed",
+   "settled_at": 1798249203777,
+   "reading": 0.5
   },
   {
    "key": "ready:leak-detection-and-repair",
@@ -1708,7 +1732,10 @@
    "predicted": 0.516,
    "due": 1798246338239,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
-   "at": 1797641541255
+   "at": 1797641541255,
+   "outcome": "missed",
+   "settled_at": 1798249203777,
+   "reading": 0.5
   },
   {
    "key": "held:emissions-market",
@@ -1863,6 +1890,28 @@
    "due": 1798829839555,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
    "at": 1798225041737
+  },
+  {
+   "key": "reach:index:2973",
+   "lever": "reindex",
+   "metric": "reach.views_30d",
+   "op": ">=",
+   "base": 37570,
+   "predicted": 37670,
+   "due": 1798854003777,
+   "prediction": "reach.views_30d >= 37670 within 168 h",
+   "at": 1798249206579
+  },
+  {
+   "key": "reach:surface:2973",
+   "lever": "surface",
+   "metric": "reach.views_30d",
+   "op": ">=",
+   "base": 37570,
+   "predicted": 37670,
+   "due": 1798854003777,
+   "prediction": "reach.views_30d >= 37670 within 168 h",
+   "at": 1798249206579
   }
  ]
 }

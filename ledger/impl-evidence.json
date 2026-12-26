@@ -1,6 +1,6 @@
 {
  "schema": "ps-impl-evidence/1",
- "at": "2026-12-25T18:57:14.325Z",
+ "at": "2026-12-26T01:39:57.556Z",
  "note": "Real papers with a DOI that resolved at Crossref and an abstract that names the intervention. A lead to read, never a finding.",
  "items": {
   "emissions-market": {
@@ -755,30 +755,5 @@
    ]
   }
  },
- "log": [
-  {
-   "id": "cash",
-   "event": "kept 1 of 8"
-  },
-  {
-   "id": "rural-electrification",
-   "event": "kept 1 of 8"
-  },
-  {
-   "id": "graduation",
-   "event": "kept 2 of 8"
-  },
-  {
-   "id": "latrine-subsidy",
-   "event": "kept 0 of 0"
-  },
-  {
-   "id": "reducing-newborn-deaths",
-   "event": "kept 3 of 8"
-  },
-  {
-   "id": "migrant-rescue-operations",
-   "event": "kept 3 of 8"
-  }
- ]
+ "log": []
 }
