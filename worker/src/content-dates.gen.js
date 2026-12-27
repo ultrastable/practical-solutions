@@ -116,6 +116,7 @@ export const DATES = {
  "solution:unfccc-renewable-energy-initiatives": "2026-12-03T03:05:21.350Z",
  "solution:unfccc-renewable-energy-subsidies": "2026-12-02T15:42:37.133Z",
  "solution:unfccc-rice-cultivation-management": "2026-12-01T22:02:20.478Z",
+ "solution:unfccc-rice-management": "2026-12-27T20:00:19.524Z",
  "solution:unicef-mentorship-programme": "2026-12-16T01:17:23.835Z",
  "solution:unicef-teacher-training-incentives": "2026-12-21T19:08:01.013Z",
  "solution:unicef-teacher-training-initiative": "2026-12-24T17:49:43.976Z",
