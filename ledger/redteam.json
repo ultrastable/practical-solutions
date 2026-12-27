@@ -1,6 +1,6 @@
 {
  "schema": "ps-redteam/1",
- "at": "2026-12-26T11:15:28.621Z",
+ "at": "2026-12-27T11:25:55.612Z",
  "model": "workers-ai (tenant model Worker)",
  "bySubject": {
   "cash": {
@@ -322,14 +322,14 @@
    ]
   },
   "hypertension": {
-   "at": "2026-12-11T21:23:36.181Z",
+   "at": "2026-12-27T11:25:55.612Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Effectiveness in diverse settings",
-     "falsifier": "A multicenter study showing no significant improvement in blood pressure control in low-income clinics",
+     "challenge": "Lack of effectiveness in non-integrated health systems",
+     "falsifier": "A study showing no significant improvement in blood pressure control in a non-integrated health system using the same protocol",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -337,8 +337,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Vulnerable population outcomes",
-     "falsifier": "Evidence of poor health outcomes or increased mortality rates among low-income patients with limited access to the protocol",
+     "challenge": "Vulnerable populations with limited access to healthcare",
+     "falsifier": "Data showing poor blood pressure control outcomes in low-income clinics or underserved communities using the protocol",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -346,8 +346,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assumed access to healthcare resources",
-     "falsifier": "Data showing that patients in low-income clinics lack consistent access to necessary medications, follow-up appointments, or tracking technologies",
+     "challenge": "Assumption of adequate resources and infrastructure",
+     "falsifier": "Evidence of inadequate resources, such as insufficient staffing or lack of access to necessary medications, in clinics attempting to implement the protocol",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -355,8 +355,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Protocol implementation barriers",
-     "falsifier": "A survey of healthcare providers in low-income clinics identifying significant obstacles to implementing and maintaining the protocol, such as staffing shortages or inadequate training",
+     "challenge": "Inadequate consideration of external factors affecting protocol success",
+     "falsifier": "A review revealing that the protocol's success is highly dependent on factors such as patient engagement, socioeconomic status, or access to healthcare services, which are not accounted for in the protocol",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -364,14 +364,14 @@
    ]
   },
   "immunisation": {
-   "at": "2026-12-11T21:23:36.181Z",
+   "at": "2026-12-27T11:25:55.612Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
      "challenge": "Incentives have no effect on immunisation uptake",
-     "falsifier": "A study showing no significant difference in immunisation rates between regions with and without incentives",
+     "falsifier": "A significant decrease in immunisation rates after removing incentives",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -379,8 +379,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Incentives may disproportionately benefit certain groups",
-     "falsifier": "Data showing that the incentive program primarily benefits affluent or well-connected individuals, rather than the intended low- and middle-income populations",
+     "challenge": "Vulnerable populations are disproportionately affected by unreliable supply",
+     "falsifier": "Higher immunisation rates among disadvantaged groups in areas with unreliable supply",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -388,8 +388,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assuming that the incentive is the primary driver of increased immunisation uptake",
-     "falsifier": "Research indicating that other factors, such as improved healthcare infrastructure or community outreach, are more significant contributors to increased immunisation rates",
+     "challenge": "Assuming that small gifts are the primary motivator for immunisation",
+     "falsifier": "Significant increase in immunisation uptake when non-incentivised, reliable camps are compared to incentivised, unreliable ones",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -397,8 +397,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Inadequate consideration of external factors",
-     "falsifier": "A review of similar programs in other regions revealing that external factors, such as cultural or socioeconomic differences, significantly impact the effectiveness of immunisation incentives",
+     "challenge": "Inadequate planning for scalability and regional differences",
+     "falsifier": "Failed replication of results in multiple regions with varied socio-economic profiles",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -406,14 +406,14 @@
    ]
   },
   "itn": {
-   "at": "2026-12-11T21:23:36.181Z",
+   "at": "2026-12-27T11:25:55.612Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Insecticide-treated bed nets have no effect on child mortality",
-     "falsifier": "A randomized controlled trial showing no significant reduction in child deaths in areas where treated nets are used",
+     "challenge": "Insecticide-treated bed nets have no impact on child mortality",
+     "falsifier": "A randomized controlled trial showing no significant difference in child mortality between areas with and without insecticide-treated bed nets",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -421,8 +421,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Vulnerable populations are not adequately protected by treated nets",
-     "falsifier": "Data showing increased malaria-related illnesses or deaths among specific groups, such as pregnant women or young children, despite treated net use",
+     "challenge": "Vulnerable populations, such as pregnant women and children under 5, may not benefit from treated nets",
+     "falsifier": "Data showing that treated bed nets do not reduce malaria-related morbidity and mortality in pregnant women and children under 5",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -430,8 +430,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assuming universal access and proper use of treated nets",
-     "falsifier": "Studies revealing significant disparities in net distribution, access, or usage patterns among target populations",
+     "challenge": "Assuming that dual-insecticide nets will always be effective against resistant mosquito populations",
+     "falsifier": "Emergence of mosquito populations resistant to both insecticides used in dual-insecticide nets",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -439,8 +439,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Emergence of new mosquito resistance patterns or changes in malaria transmission dynamics",
-     "falsifier": "Surveillance data indicating a rise in malaria cases or changes in mosquito behavior that render current treated nets ineffective",
+     "challenge": "Inadequate distribution, incorrect use, or poor maintenance of treated bed nets",
+     "falsifier": "Observations of low net usage rates, improper net hanging, or significant net damage in areas where they are distributed",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -448,13 +448,13 @@
    ]
   },
   "kmc": {
-   "at": "2026-12-11T21:23:36.181Z",
+   "at": "2026-12-27T11:25:55.612Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Increased mortality rate",
+     "challenge": "Increased mortality with skin-to-skin contact",
      "falsifier": "Observation of higher death rates in the first 28 days among babies receiving skin-to-skin contact",
      "severity": 2,
      "source": "model",
@@ -463,8 +463,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Vulnerable populations",
-     "falsifier": "Evidence of increased morbidity or mortality among babies with certain medical conditions or from disadvantaged backgrounds",
+     "challenge": "Vulnerable populations excluded from the study",
+     "falsifier": "Evidence of increased mortality or morbidity among babies outside the 1.0-1.8 kg weight range or in non-tertiary hospital settings",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -472,8 +472,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assumption of adequate support for mothers",
-     "falsifier": "Studies showing that lack of support for mothers leads to decreased adherence to skin-to-skin contact and reduced benefits",
+     "challenge": "Assumed universal access to supportive care for mothers",
+     "falsifier": "Observation of decreased adherence to skin-to-skin contact due to lack of support for mothers, leading to no significant reduction in mortality",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -481,8 +481,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Inadequate hospital infrastructure",
-     "falsifier": "Observations of hospitals lacking resources or staff to implement skin-to-skin contact effectively",
+     "challenge": "Inadequate consideration of community-start effect",
+     "falsifier": "Studies showing no significant reduction in mortality when skin-to-skin contact is initiated in community settings rather than tertiary hospital units",
      "severity": 2,
      "source": "model",
      "family": "meta"
