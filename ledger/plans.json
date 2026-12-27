@@ -1798,17 +1798,17 @@
   },
   "tuberculosis-intervention": {
    "n": 1,
-   "at": "2026-12-27T07:18:12.626Z",
+   "at": "2026-12-27T13:55:18.313Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 271 - an entry with no plan says so instead of showing padding | error: \"Cannot read properties of unde"
   },
   "wb-en-ghg-ch4-zg-ar5": {
    "n": 1,
-   "at": "2026-12-27T07:18:32.287Z",
+   "at": "2026-12-27T13:55:40.280Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
   },
   "wb-se-pre-tcaq-fe-zs": {
    "n": 1,
-   "at": "2026-12-27T07:18:51.380Z",
+   "at": "2026-12-27T13:56:02.567Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
   }
  },
@@ -2165,5 +2165,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-27T07:18:51.382Z"
+ "at": "2026-12-27T13:56:02.569Z"
 }
