@@ -1,6 +1,6 @@
 {
  "schema": "ps-impl-evidence/1",
- "at": "2026-12-26T22:21:32.190Z",
+ "at": "2026-12-27T06:25:58.207Z",
  "note": "Real papers with a DOI that resolved at Crossref and an abstract that names the intervention. A lead to read, never a finding.",
  "items": {
   "emissions-market": {
@@ -398,7 +398,7 @@
    ]
   },
   "renewable-energy-integration": {
-   "at": "2026-12-19T23:58:41.141Z",
+   "at": "2026-12-27T06:25:53.383Z",
    "query": "Reduce carbon dioxide emissions from power",
    "hits": [
     {
@@ -472,7 +472,7 @@
    ]
   },
   "renewable-energy-subsidies-wb-en-ghg-all-mt-ce-a": {
-   "at": "2026-12-19T23:58:41.709Z",
+   "at": "2026-12-27T06:25:54.751Z",
    "query": "Implement Renewable Energy Subsidies Reduce Greenhouse",
    "hits": [
     {
@@ -553,7 +553,7 @@
    ]
   },
   "faostat-sustainable-agriculture-practices": {
-   "at": "2026-12-19T23:58:42.250Z",
+   "at": "2026-12-27T06:25:55.143Z",
    "query": "Implement sustainable agriculture practices reduce nitrous",
    "hits": [
     {
@@ -580,7 +580,7 @@
    ]
   },
   "country-led-development-planning": {
-   "at": "2026-12-19T23:58:43.195Z",
+   "at": "2026-12-27T06:25:55.941Z",
    "query": "Implement country-led development planning increase Net",
    "hits": [
     {
@@ -607,7 +607,7 @@
    ]
   },
   "regenerative-agriculture-practices": {
-   "at": "2026-12-19T23:58:44.299Z",
+   "at": "2026-12-27T06:25:57.831Z",
    "query": "Implement Regenerative Agriculture Practices Reduce Nitrous",
    "hits": [
     {
@@ -634,7 +634,7 @@
    ]
   },
   "ilo-vocational-training-for-un-women": {
-   "at": "2026-12-19T23:58:47.270Z",
+   "at": "2026-12-27T06:25:58.207Z",
    "query": "Implement Vocational Training Programs reduce vulnerable",
    "hits": [
     {
@@ -755,5 +755,30 @@
    ]
   }
  },
- "log": []
+ "log": [
+  {
+   "id": "renewable-energy-integration",
+   "event": "kept 2 of 8"
+  },
+  {
+   "id": "renewable-energy-subsidies-wb-en-ghg-all-mt-ce-a",
+   "event": "kept 3 of 8"
+  },
+  {
+   "id": "faostat-sustainable-agriculture-practices",
+   "event": "kept 3 of 8"
+  },
+  {
+   "id": "country-led-development-planning",
+   "event": "kept 3 of 8"
+  },
+  {
+   "id": "regenerative-agriculture-practices",
+   "event": "kept 3 of 8"
+  },
+  {
+   "id": "ilo-vocational-training-for-un-women",
+   "event": "kept 2 of 8"
+  }
+ ]
 }
