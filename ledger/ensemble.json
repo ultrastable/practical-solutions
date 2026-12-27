@@ -150,15 +150,15 @@
    "outcome": "no change proposed: None of the provided sources directly relate to or contradict the information in the catalogue entry about implementing vocational training programs to reduce vulnerable female employment."
   },
   "inclusive-school-infrastructure": {
-   "at": "2026-12-05T14:19:08.226Z",
-   "outcome": "no change proposed: None of the provided sources discuss inclusive school infrastructure or its impact on enrollment rates, so the entry cannot be shown to be incorrect or outdated."
+   "at": "2026-12-27T11:45:43.008Z",
+   "outcome": "no change proposed: None of the provided sources discuss inclusive school infrastructure, enrollment impacts, or related limits, so there is no evidence to correct any field."
   },
   "insecticide-treated-bed-nets": {
-   "at": "2026-12-06T14:22:57.947Z",
+   "at": "2026-12-27T11:45:43.008Z",
    "outcome": "rejected"
   },
   "insecticide-treated-bed-nets-for-malaria": {
-   "at": "2026-12-06T14:22:57.947Z",
+   "at": "2026-12-27T11:45:43.008Z",
    "outcome": "rejected"
   },
   "iron-supplementation-for-women": {
@@ -1834,6 +1834,62 @@
    "status": "rejected",
    "reason": "evidence check failed: the quote is not in the abstract; numbers not in the abstract: 3; the old text is not found exactly once in the source file",
    "at": "2026-12-26T11:38:47.798Z"
+  },
+  {
+   "id": "8a3e9dda07c1",
+   "entry": "insecticide-treated-bed-nets",
+   "field": "claim",
+   "old": "Insecticide-Treated Bed Nets can reduce malaria incidence by 50% as stated in the World Health Organization report",
+   "new": "Insecticide-Treated Bed Nets can reduce malaria incidence by more than 50% in areas with high coverage",
+   "source": {
+    "url": "https://europepmc.org/article/MED/42911940",
+    "title": "Strategies and approaches to vector control effectiveness toward the elimination of malaria in mainland Tanzania: An implementation case study analysis."
+   },
+   "quote": "Councils with ITN access above 80% consistently reported lower malaria incidence rates, whereas those with access below 50% were generally associated with higher malaria burden",
+   "why": "The original claim of 50% reduction is outdated and imprecise, as the source suggests a more significant reduction in malaria incidence is possible with high ITN coverage",
+   "proposer": {
+    "id": "llama-3.3-70b",
+    "vendor": "meta",
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: the old text is not found exactly once in the source file",
+   "at": "2026-12-27T11:45:43.008Z"
+  },
+  {
+   "id": "1bc5474b9311",
+   "entry": "insecticide-treated-bed-nets-for-malaria",
+   "field": "claim",
+   "old": "Insecticide-Treated Bed Nets can reduce malaria incidence by 50% as stated in the World Health Organization report",
+   "new": "Insecticide-Treated Bed Nets can reduce malaria incidence by up to 50% as stated in the World Health Organization report",
+   "source": {
+    "url": "https://europepmc.org/article/MED/42911940",
+    "title": "Strategies and approaches to vector control effectiveness toward the elimination of malaria in mainland Tanzania: An implementation case study analysis."
+   },
+   "quote": "Councils with ITN access above 80% consistently reported lower malaria incidence rates",
+   "why": "The source indicates that higher ITN access is associated with lower malaria incidence, suggesting a reduction up to a certain threshold rather than a fixed 50%.",
+   "proposer": {
+    "id": "mistral-small-3.1",
+    "vendor": "mistral",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: the old text is not found exactly once in the source file",
+   "at": "2026-12-27T11:45:43.008Z"
   }
  ],
  "health": {
@@ -1872,7 +1928,7 @@
    "last": "Unexpected token 'O', \"OK\r\n\" is not valid JSON"
   },
   "mistral-small-3.1": {
-   "calls": 25,
+   "calls": 26,
    "errors": 0
   },
   "gemma-4": {
@@ -1906,12 +1962,12 @@
    "last": "worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
   },
   "gpt-oss-120b": {
-   "calls": 73,
+   "calls": 74,
    "errors": 2,
    "last": "empty"
   },
   "llama-3.3-70b": {
-   "calls": 21,
+   "calls": 22,
    "errors": 0
   }
  },
@@ -1961,18 +2017,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-26T15:09:31.882Z",
-   "examined": 3,
-   "proposed": 3,
-   "accepted": 0,
-   "uncertain": 0,
-   "rejected": 3,
-   "pending": 0,
-   "none": 0,
-   "panel_failures": 0,
-   "failures": []
-  },
   {
    "at": "2026-11-27T15:01:47.445Z",
    "examined": 3,
@@ -2326,11 +2370,23 @@
    "none": 2,
    "panel_failures": 0,
    "failures": []
+  },
+  {
+   "at": "2026-12-27T11:45:43.008Z",
+   "examined": 3,
+   "proposed": 2,
+   "accepted": 0,
+   "uncertain": 0,
+   "rejected": 2,
+   "pending": 0,
+   "none": 1,
+   "panel_failures": 0,
+   "failures": []
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-12-26T11:38:47.798Z"
+ "at": "2026-12-27T11:45:43.008Z"
 }
