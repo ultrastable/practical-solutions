@@ -1,6 +1,6 @@
 {
  "schema": "ps-redteam/1",
- "at": "2026-12-27T11:25:55.612Z",
+ "at": "2026-12-28T13:40:23.014Z",
  "model": "workers-ai (tenant model Worker)",
  "bySubject": {
   "cash": {
@@ -490,14 +490,14 @@
    ]
   },
   "mobile-money": {
-   "at": "2026-12-12T20:04:26.705Z",
+   "at": "2026-12-28T13:40:23.014Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Lack of agent network density does not hinder money transfer",
-     "falsifier": "Observation of significantly reduced transaction rates in areas with low agent density",
+     "challenge": "Lack of agent network density",
+     "falsifier": "Observation of low transaction volumes in areas with high agent density",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -505,8 +505,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Vulnerable populations are disproportionately affected by agent network limitations",
-     "falsifier": "Evidence of lower poverty rates among households with limited access to mobile money services",
+     "challenge": "Vulnerable populations excluded from agent networks",
+     "falsifier": "Evidence of decreased financial inclusion among rural or low-income households",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -514,8 +514,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assuming agent density is the primary factor in poverty reduction",
-     "falsifier": "Discovery of alternative factors, such as financial literacy or access to other financial services, contributing more significantly to poverty reduction",
+     "challenge": "Assumed positive impact of regulation on agent network effectiveness",
+     "falsifier": "Discovery of restrictive regulations hindering agent network growth or effectiveness",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -523,8 +523,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Regulatory barriers or agent network limitations could undermine the effectiveness of mobile money services",
-     "falsifier": "Identification of areas with high agent density and favorable regulations where poverty rates remain unchanged or have increased",
+     "challenge": "Inadequate consideration of external factors influencing poverty rates",
+     "falsifier": "Identification of significant external factors (e.g., economic downturns, natural disasters) contributing to poverty rates, unrelated to mobile money agent networks",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -532,7 +532,7 @@
    ]
   },
   "ors-zinc": {
-   "at": "2026-12-12T20:04:26.705Z",
+   "at": "2026-12-28T13:40:23.014Z",
    "family": "meta",
    "findings": [
     {
@@ -548,7 +548,7 @@
      "pass": "red_team",
      "q": 15,
      "challenge": "Delayed treatment due to reliance on zinc",
-     "falsifier": "A study showing increased mortality or morbidity rates among children whose caregivers delayed seeking medical attention due to administering zinc",
+     "falsifier": "A study demonstrating increased mortality or morbidity in children whose caregivers delayed seeking medical attention due to administering zinc",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -556,8 +556,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assuming caregivers can access and administer treatment promptly",
-     "falsifier": "Data showing significant disparities in treatment access or delays in treatment administration among disadvantaged populations",
+     "challenge": "Assumption of early caregiver intervention",
+     "falsifier": "Data showing that a significant proportion of caregivers do not seek medical attention early enough for zinc treatment to be effective",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -565,8 +565,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Inadequate treatment outcomes due to poor treatment adherence",
-     "falsifier": "A prospective study revealing low adherence rates to oral rehydration salts plus zinc treatment among children with diarrhoea, resulting in reduced treatment efficacy",
+     "challenge": "Inadequate treatment outcomes in certain populations",
+     "falsifier": "A retrospective analysis revealing poor treatment outcomes in specific subgroups, such as malnourished children or those with underlying health conditions",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -976,14 +976,14 @@
    ]
   },
   "reducing-newborn-deaths": {
-   "at": "2026-12-12T20:04:26.705Z",
+   "at": "2026-12-28T13:40:23.014Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
      "challenge": "Ineffective newborn care",
-     "falsifier": "Increase in newborn deaths despite improved care",
+     "falsifier": "Increased newborn deaths despite improved care",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -992,7 +992,7 @@
      "pass": "red_team",
      "q": 15,
      "challenge": "Vulnerable populations",
-     "falsifier": "Disproportionate newborn death rates in disadvantaged communities",
+     "falsifier": "Disproportionate newborn deaths in disadvantaged communities",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1010,7 +1010,7 @@
      "pass": "red_team",
      "q": 15,
      "challenge": "Inadequate healthcare infrastructure",
-     "falsifier": "Lack of resources or trained personnel to sustain improved newborn care",
+     "falsifier": "Newborn deaths due to preventable causes despite improved care",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -2452,14 +2452,14 @@
    ]
   },
   "carbon-capture-and-storage-for-power-industry": {
-   "at": "2026-12-12T20:04:26.705Z",
+   "at": "2026-12-28T13:40:23.014Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Long-term ineffectiveness",
-     "falsifier": "Observation of increased methane emissions over a 10-year period after implementing carbon capture and storage",
+     "challenge": "Ineffectiveness of Carbon Capture and Storage",
+     "falsifier": "Observation of no significant reduction in methane emissions from power plants using carbon capture and storage",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -2467,8 +2467,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Insufficient consideration of environmental impacts",
-     "falsifier": "Detection of significant environmental damage or health risks associated with carbon capture and storage technology",
+     "challenge": "Assumed Long-term Effectiveness",
+     "falsifier": "Evidence showing that carbon capture and storage is not effective in reducing methane emissions over an extended period",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -2476,17 +2476,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assumed scalability and cost-effectiveness",
-     "falsifier": "Evidence showing that carbon capture and storage technology is not economically viable or scalable for widespread adoption",
-     "severity": 2,
-     "source": "model",
-     "family": "meta"
-    },
-    {
-     "pass": "red_team",
-     "q": 15,
-     "challenge": "Overreliance on unproven technology",
-     "falsifier": "Identification of critical technological flaws or unforeseen consequences that render carbon capture and storage ineffective",
+     "challenge": "Unforeseen Consequences",
+     "falsifier": "Identification of unforeseen technical or operational issues that render carbon capture and storage ineffective in reducing methane emissions",
      "severity": 2,
      "source": "model",
      "family": "meta"
