@@ -1,6 +1,6 @@
 {
  "schema": "ps-impl-evidence/1",
- "at": "2026-12-28T12:19:45.892Z",
+ "at": "2026-12-28T22:55:28.960Z",
  "note": "Real papers with a DOI that resolved at Crossref and an abstract that names the intervention. A lead to read, never a finding.",
  "items": {
   "emissions-market": {
@@ -755,10 +755,5 @@
    ]
   }
  },
- "log": [
-  {
-   "id": "job-training-programs",
-   "event": "kept 2 of 8"
-  }
- ]
+ "log": []
 }
