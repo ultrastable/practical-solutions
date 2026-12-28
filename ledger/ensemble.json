@@ -162,16 +162,16 @@
    "outcome": "rejected"
   },
   "iron-supplementation-for-women": {
-   "at": "2026-12-06T14:22:57.947Z",
+   "at": "2026-12-28T14:12:18.426Z",
    "outcome": "rejected"
   },
   "iron-supplementation-programs": {
-   "at": "2026-12-07T16:56:59.790Z",
-   "outcome": "no change proposed: None of the provided sources give a specific 12% reduction figure or contradict the claim about iron supplementation reducing anaemia in non‑pregnant women."
+   "at": "2026-12-28T14:12:18.426Z",
+   "outcome": "no change proposed: The entry is accurate and up-to-date according to the provided sources."
   },
   "job-training-programs": {
-   "at": "2026-12-07T16:56:59.790Z",
-   "outcome": "rejected"
+   "at": "2026-12-28T14:12:18.426Z",
+   "outcome": "no change proposed: None of the provided sources discuss job training programs, their impact on vulnerable employment, or the International Labour Organization, so no field can be confirmed as wrong or outdated."
   },
   "landfill-methane-capture": {
    "at": "2026-12-07T16:56:59.790Z",
@@ -1890,6 +1890,34 @@
    "status": "rejected",
    "reason": "evidence check failed: the old text is not found exactly once in the source file",
    "at": "2026-12-27T11:45:43.008Z"
+  },
+  {
+   "id": "09ce90556a97",
+   "entry": "iron-supplementation-for-women",
+   "field": "works_where",
+   "old": "low- and middle-income countries",
+   "new": "low-, middle-, and high-income countries",
+   "source": {
+    "url": "https://europepmc.org/article/MED/42516809",
+    "title": "An Updated Review on Iron Deficiency Anemia: From Epidemiology to Diagnosis, Etiology, Prevention and Treatment."
+   },
+   "quote": "Iron deficiency anemia (IDA) accounts for two-thirds of all anemias worldwide, affecting around 1.2 billion people globally.",
+   "why": "The quote indicates that iron deficiency anemia is a global issue, suggesting that iron supplementation programs can be effective in various income settings, not just low- and middle-income countries.",
+   "proposer": {
+    "id": "llama-3.3-70b",
+    "vendor": "meta",
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: the old text is not found exactly once in the source file",
+   "at": "2026-12-28T14:12:18.426Z"
   }
  ],
  "health": {
@@ -1928,7 +1956,7 @@
    "last": "Unexpected token 'O', \"OK\r\n\" is not valid JSON"
   },
   "mistral-small-3.1": {
-   "calls": 26,
+   "calls": 27,
    "errors": 0
   },
   "gemma-4": {
@@ -1962,12 +1990,12 @@
    "last": "worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
   },
   "gpt-oss-120b": {
-   "calls": 74,
+   "calls": 75,
    "errors": 2,
    "last": "empty"
   },
   "llama-3.3-70b": {
-   "calls": 22,
+   "calls": 23,
    "errors": 0
   }
  },
@@ -2017,18 +2045,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-27T15:01:47.445Z",
-   "examined": 3,
-   "proposed": 1,
-   "accepted": 0,
-   "uncertain": 1,
-   "rejected": 0,
-   "pending": 0,
-   "none": 2,
-   "panel_failures": 0,
-   "failures": []
-  },
   {
    "at": "2026-11-28T14:09:50.261Z",
    "examined": 3,
@@ -2382,11 +2398,23 @@
    "none": 1,
    "panel_failures": 0,
    "failures": []
+  },
+  {
+   "at": "2026-12-28T14:12:18.426Z",
+   "examined": 3,
+   "proposed": 1,
+   "accepted": 0,
+   "uncertain": 0,
+   "rejected": 1,
+   "pending": 0,
+   "none": 2,
+   "panel_failures": 0,
+   "failures": []
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-12-27T11:45:43.008Z"
+ "at": "2026-12-28T14:12:18.426Z"
 }
