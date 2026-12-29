@@ -174,16 +174,16 @@
    "outcome": "no change proposed: None of the provided sources discuss job training programs, their impact on vulnerable employment, or the International Labour Organization, so no field can be confirmed as wrong or outdated."
   },
   "landfill-methane-capture": {
-   "at": "2026-12-07T16:56:59.790Z",
-   "outcome": "no change proposed: None of the provided sources contain information about EPA estimates or N₂O emission reductions from landfill methane capture, so no field can be verified as wrong or outdated."
+   "at": "2026-12-29T13:29:11.577Z",
+   "outcome": "no change proposed: The sources do not provide specific data to challenge or update the existing entry."
   },
   "lifestyle-intervention-program-for-diabetes": {
-   "at": "2026-12-08T16:39:34.537Z",
-   "outcome": "rejected"
+   "at": "2026-12-29T13:29:11.577Z",
+   "outcome": "no change proposed: None of the provided sources contain information that contradicts or updates any of the entry's fields."
   },
   "manure-management-practices": {
-   "at": "2026-12-08T16:39:34.537Z",
-   "outcome": "rejected"
+   "at": "2026-12-29T13:29:11.577Z",
+   "outcome": "no change proposed: The provided sources do not contain information that contradicts or updates any of the entry's fields."
   },
   "mentorship-for-female-teachers": {
    "at": "2026-12-08T16:39:34.537Z",
@@ -1956,7 +1956,7 @@
    "last": "Unexpected token 'O', \"OK\r\n\" is not valid JSON"
   },
   "mistral-small-3.1": {
-   "calls": 27,
+   "calls": 28,
    "errors": 0
   },
   "gemma-4": {
@@ -1990,7 +1990,7 @@
    "last": "worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
   },
   "gpt-oss-120b": {
-   "calls": 75,
+   "calls": 77,
    "errors": 2,
    "last": "empty"
   },
@@ -2045,20 +2045,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-28T14:09:50.261Z",
-   "examined": 3,
-   "proposed": 2,
-   "accepted": 0,
-   "uncertain": 0,
-   "rejected": 2,
-   "pending": 0,
-   "none": 1,
-   "panel_failures": 0,
-   "failures": [
-    "gemma-4: empty"
-   ]
-  },
   {
    "at": "2026-11-29T14:12:33.531Z",
    "examined": 3,
@@ -2410,11 +2396,23 @@
    "none": 2,
    "panel_failures": 0,
    "failures": []
+  },
+  {
+   "at": "2026-12-29T13:29:11.577Z",
+   "examined": 3,
+   "proposed": 0,
+   "accepted": 0,
+   "uncertain": 0,
+   "rejected": 0,
+   "pending": 0,
+   "none": 3,
+   "panel_failures": 0,
+   "failures": []
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-12-28T14:12:18.426Z"
+ "at": "2026-12-29T13:29:11.577Z"
 }
