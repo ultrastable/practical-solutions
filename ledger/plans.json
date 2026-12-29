@@ -1798,17 +1798,17 @@
   },
   "tuberculosis-intervention": {
    "n": 1,
-   "at": "2026-12-29T09:40:45.800Z",
+   "at": "2026-12-29T17:32:27.828Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
   },
   "wb-en-ghg-ch4-zg-ar5": {
    "n": 1,
-   "at": "2026-12-29T09:41:12.461Z",
+   "at": "2026-12-29T17:32:50.891Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
   },
   "wb-se-pre-tcaq-fe-zs": {
    "n": 1,
-   "at": "2026-12-29T09:41:39.069Z",
+   "at": "2026-12-29T17:33:14.679Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
   }
  },
@@ -2165,5 +2165,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-29T09:41:39.073Z"
+ "at": "2026-12-29T17:33:14.682Z"
 }
