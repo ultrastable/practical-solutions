@@ -1,6 +1,6 @@
 {
  "schema": "ps-redteam/1",
- "at": "2026-12-28T13:40:23.014Z",
+ "at": "2026-12-29T13:01:47.335Z",
  "model": "workers-ai (tenant model Worker)",
  "bySubject": {
   "cash": {
@@ -574,7 +574,7 @@
    ]
   },
   "rural-electrification": {
-   "at": "2026-12-13T19:29:25.697Z",
+   "at": "2026-12-29T13:01:47.335Z",
    "family": "meta",
    "findings": [
     {
@@ -589,8 +589,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Potential harm to taxpayers or other beneficiaries due to high cost per household",
-     "falsifier": "Evidence of subsidised connections being cost-effective or having long-term benefits that outweigh the costs",
+     "challenge": "Potential harm to taxpayers or other beneficiaries of alternative allocations of subsidy funds",
+     "falsifier": "Evidence that alternative uses of subsidy funds yield greater benefits for the target population or society as a whole",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -598,8 +598,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assuming that short-term effects are representative of long-term outcomes",
-     "falsifier": "Longitudinal study showing significant positive effects on income or schooling after a longer period",
+     "challenge": "Assumption that grid connections are the most effective way to improve rural household outcomes",
+     "falsifier": "Studies showing that other technologies, such as mini-grids or solar, are more effective or cost-efficient in improving household outcomes",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -607,8 +607,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Potential failure to consider alternative technologies or support systems",
-     "falsifier": "Comparison study showing that alternative technologies (e.g., mini-grids, solar) or productive-use support have greater positive effects on rural households",
+     "challenge": "Potential for subsidised connections to have long-term benefits not captured in the short-run study",
+     "falsifier": "Longitudinal studies showing significant positive effects of subsidised connections on household income or schooling over a longer horizon",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -658,14 +658,14 @@
    ]
   },
   "cash-birth-certificate": {
-   "at": "2026-12-13T19:29:25.697Z",
+   "at": "2026-12-29T13:01:47.335Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Conditioning cash transfers on birth certificates does not increase registration",
-     "falsifier": "A significant increase in birth registration among households receiving unconditional cash transfers",
+     "challenge": "Lack of registration increase without condition",
+     "falsifier": "A significant increase in birth registrations in areas without conditional cash transfer programs",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -673,8 +673,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Vulnerable families are excluded from cash transfers due to registration requirements",
-     "falsifier": "No significant difference in cash transfer receipt rates between families with and without access to registry offices",
+     "challenge": "Exclusion of vulnerable families",
+     "falsifier": "Evidence of poor households being denied cash transfers due to inability to obtain birth certificates, leading to increased poverty",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -682,8 +682,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assuming all families have equal access to registry offices",
-     "falsifier": "A significant correlation between distance to registry offices and birth registration rates among cash transfer recipients",
+     "challenge": "Assumed accessibility of registration services",
+     "falsifier": "Data showing that a significant proportion of the target population lacks access to registration offices or faces barriers to registration",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -691,8 +691,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "The trial's results may not be generalizable to other provinces or contexts",
-     "falsifier": "Replication of the trial's findings in multiple provinces with diverse socioeconomic and demographic characteristics",
+     "challenge": "Inequitable distribution of benefits",
+     "falsifier": "Analysis revealing that the conditional cash transfer program disproportionately benefits families who already have access to registration services, exacerbating existing inequalities",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -700,14 +700,14 @@
    ]
   },
   "cytisine": {
-   "at": "2026-12-13T19:29:25.697Z",
+   "at": "2026-12-29T13:01:47.335Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
      "challenge": "Cytisine is less effective than nicotine replacement",
-     "falsifier": "A randomized controlled trial showing nicotine replacement has a higher success rate than cytisine",
+     "falsifier": "A randomized controlled trial showing nicotine replacement has a significantly higher success rate than cytisine",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -716,7 +716,7 @@
      "pass": "red_team",
      "q": 15,
      "challenge": "Cytisine's side effects outweigh its benefits",
-     "falsifier": "A study demonstrating a significant increase in hospitalizations due to cytisine's side effects",
+     "falsifier": "A study demonstrating a significant increase in hospitalizations or severe health complications due to cytisine's side effects",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -724,8 +724,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Cytisine's effectiveness is not generalizable to all populations",
-     "falsifier": "A trial showing cytisine is ineffective in a specific demographic group",
+     "challenge": "Brief behavioural support is sufficient for all smokers",
+     "falsifier": "Research showing that more extensive or personalized support significantly improves quit rates with cytisine",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -733,8 +733,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Cytisine's licensing status affects its efficacy",
-     "falsifier": "A comparison of cytisine's efficacy in licensed vs. unlicensed countries showing a significant difference",
+     "challenge": "Lack of licensing in every country indicates inadequate safety or efficacy",
+     "falsifier": "Regulatory filings or trials revealing previously undisclosed safety concerns or inefficacy in certain populations",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1018,14 +1018,14 @@
    ]
   },
   "tuberculosis-intervention": {
-   "at": "2026-12-13T19:29:25.697Z",
+   "at": "2026-12-29T13:01:47.335Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Incidence increase despite improved treatment outcomes",
-     "falsifier": "Rising TB incidence rates in regions with high treatment success rates",
+     "challenge": "Improving treatment outcomes has no impact on incidence",
+     "falsifier": "Increased treatment success rates correlated with stable or rising incidence rates",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1033,8 +1033,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Vulnerable populations not benefiting from improved treatment outcomes",
-     "falsifier": "Disproportionate TB incidence and mortality rates among low-income or marginalized communities",
+     "challenge": "Vulnerable populations are disproportionately affected by ineffective treatment",
+     "falsifier": "Improved treatment outcomes in high-risk groups, such as HIV co-infected individuals, do not lead to reduced incidence",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1042,8 +1042,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assuming improved treatment outcomes directly reduce incidence",
-     "falsifier": "Discovery of a significant time lag between improved treatment outcomes and incidence reduction",
+     "challenge": "Assuming antibiotic resistance does not significantly impact treatment outcomes",
+     "falsifier": "Emergence of widespread antibiotic resistance leading to decreased treatment effectiveness and increased incidence",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -1051,8 +1051,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Overlooking the impact of antibiotic resistance and co-infection with HIV",
-     "falsifier": "Emergence of widespread antibiotic-resistant TB strains or high co-infection rates with HIV in areas with improved treatment outcomes",
+     "challenge": "Overlooking the impact of co-infections on treatment outcomes",
+     "falsifier": "High incidence of co-infections, such as HIV-TB, undermining the effectiveness of improved treatment outcomes in reducing overall incidence",
      "severity": 2,
      "source": "model",
      "family": "meta"
