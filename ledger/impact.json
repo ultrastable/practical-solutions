@@ -1,12 +1,12 @@
 {
- "at": "2026-12-29T23:53:57.928Z",
+ "at": "2026-12-30T07:09:12.580Z",
  "readings": {
   "impact.ready_share": 0.5,
   "impact.held_back": 3,
   "impact.problems_covered": 0.952,
   "impact.problems_seeking": 773,
   "impact.catalogue_size": 85,
-  "reach.views_30d": 38927
+  "reach.views_30d": 37936
  },
  "assessments": [
   {
@@ -46,10 +46,10 @@
   },
   {
    "id": "reach.views_30d",
-   "status": "plateau",
-   "gap": 4177,
-   "value": 38927,
-   "change": 0.0031
+   "status": "falling",
+   "gap": 5168,
+   "value": 37936,
+   "change": -0.0199
   }
  ],
  "series": {
@@ -680,7 +680,7 @@
    },
    {
     "at": 1798588437921,
-    "v": 38927
+    "v": 37936
    }
   ],
   "impact.problems_seeking": [
