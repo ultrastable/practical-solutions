@@ -1781,21 +1781,6 @@
    "at": "2026-12-29T18:06:12.349Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
   },
-  "tuberculosis-intervention": {
-   "n": 1,
-   "at": "2026-12-29T23:42:51.672Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
-  },
-  "wb-en-ghg-ch4-zg-ar5": {
-   "n": 1,
-   "at": "2026-12-29T23:43:17.392Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
-  },
-  "wb-se-pre-tcaq-fe-zs": {
-   "n": 1,
-   "at": "2026-12-29T23:43:42.909Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
-  },
   "wb-sn-itk-msfi-zs": {
    "n": 1,
    "at": "2026-12-29T23:55:46.637Z",
@@ -1809,6 +1794,21 @@
   "sdg-2-1-2": {
    "n": 1,
    "at": "2026-12-29T23:56:31.013Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
+  },
+  "tuberculosis-intervention": {
+   "n": 1,
+   "at": "2026-12-30T06:34:24.199Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 271 - an entry with no plan says so instead of showing padding | error: \"Cannot read properties of unde"
+  },
+  "wb-en-ghg-ch4-zg-ar5": {
+   "n": 1,
+   "at": "2026-12-30T06:34:42.689Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
+  },
+  "wb-se-pre-tcaq-fe-zs": {
+   "n": 1,
+   "at": "2026-12-30T06:35:01.979Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
   }
  },
@@ -2165,5 +2165,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2026-12-29T23:56:31.016Z"
+ "at": "2026-12-30T06:35:01.981Z"
 }
