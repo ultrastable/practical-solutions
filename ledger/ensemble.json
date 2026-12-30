@@ -186,15 +186,15 @@
    "outcome": "no change proposed: The provided sources do not contain information that contradicts or updates any of the entry's fields."
   },
   "mentorship-for-female-teachers": {
-   "at": "2026-12-08T16:39:34.537Z",
-   "outcome": "no sources: Europe PMC HTTP 500"
+   "at": "2026-12-30T12:48:09.470Z",
+   "outcome": "no change proposed: The provided sources discuss teacher psychosocial challenges, moral injury, and role conflict but do not address mentorship programs, so they do not contradict any field in the entry."
   },
   "migrant-rescue-operations": {
-   "at": "2026-12-09T18:55:34.535Z",
-   "outcome": "no change proposed: The provided source does not contain information that contradicts or updates any of the entry's fields."
+   "at": "2026-12-30T12:48:09.470Z",
+   "outcome": "rejected"
   },
   "regenerative-agriculture-practices": {
-   "at": "2026-12-09T18:55:34.535Z",
+   "at": "2026-12-30T12:48:09.470Z",
    "outcome": "rejected"
   },
   "renewable-energy-integration": {
@@ -1918,6 +1918,62 @@
    "status": "rejected",
    "reason": "evidence check failed: the old text is not found exactly once in the source file",
    "at": "2026-12-28T14:12:18.426Z"
+  },
+  {
+   "id": "d6dd2a38a6ad",
+   "entry": "migrant-rescue-operations",
+   "field": "claim",
+   "old": "Migrant rescue operations can reduce deaths and disappearances by 20-30% according to the International Organization for Migration (IOM)",
+   "new": "Policy interventions targeting Libyan militias engaged in human smuggling have been shown to be effective, though specific mortality reduction percentages are not provided.",
+   "source": {
+    "url": "https://europepmc.org/article/MED/32735571",
+    "title": "Political and environmental risks influence migration and human smuggling across the Mediterranean Sea."
+   },
+   "quote": "An event study design demonstrates the effectiveness of a policy intervention that targeted Libyan militias engaged in human smuggling.",
+   "why": "The source does not give a 20‑30% reduction figure, only that a policy intervention was effective.",
+   "proposer": {
+    "id": "gpt-oss-120b",
+    "vendor": "openai",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: the old text is not found exactly once in the source file",
+   "at": "2026-12-30T12:48:09.470Z"
+  },
+  {
+   "id": "bd300eab0f93",
+   "entry": "regenerative-agriculture-practices",
+   "field": "claim",
+   "old": "Regenerative agriculture practices can reduce N2O emissions by 30-50% according to the Intergovernmental Panel on Climate Change (IPCC), with a potential reduction of 1.4 Gt CO2e per year.",
+   "new": "Regenerative agriculture practices can contribute to reductions in N₂O emissions, though the exact percentage reduction varies among studies and contexts.",
+   "source": {
+    "url": "https://europepmc.org/article/MED/42589027",
+    "title": "The Necessity and Feasibility of Implementing Regenerative Practices in Pasture-Based Beef Cattle Farming."
+   },
+   "quote": "It is important to strive for the regenerative management of beef cattle farming.",
+   "why": "The source highlights the relevance of regenerative practices for emission mitigation but does not provide the specific IPCC 30‑50% figure, making the original claim unsupported.",
+   "proposer": {
+    "id": "gpt-oss-120b",
+    "vendor": "openai",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: the old text is not found exactly once in the source file",
+   "at": "2026-12-30T12:48:09.470Z"
   }
  ],
  "health": {
@@ -1990,7 +2046,7 @@
    "last": "worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
   },
   "gpt-oss-120b": {
-   "calls": 77,
+   "calls": 80,
    "errors": 2,
    "last": "empty"
   },
@@ -2045,20 +2101,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-29T14:12:33.531Z",
-   "examined": 3,
-   "proposed": 2,
-   "accepted": 0,
-   "uncertain": 0,
-   "rejected": 2,
-   "pending": 0,
-   "none": 1,
-   "panel_failures": 0,
-   "failures": [
-    "gemma-4: empty"
-   ]
-  },
   {
    "at": "2026-11-30T16:52:15.837Z",
    "examined": 3,
@@ -2408,11 +2450,23 @@
    "none": 3,
    "panel_failures": 0,
    "failures": []
+  },
+  {
+   "at": "2026-12-30T12:48:09.470Z",
+   "examined": 3,
+   "proposed": 2,
+   "accepted": 0,
+   "uncertain": 0,
+   "rejected": 2,
+   "pending": 0,
+   "none": 1,
+   "panel_failures": 0,
+   "failures": []
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-12-29T13:29:11.577Z"
+ "at": "2026-12-30T12:48:09.470Z"
 }
