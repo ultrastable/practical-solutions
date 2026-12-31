@@ -198,16 +198,16 @@
    "outcome": "rejected"
   },
   "renewable-energy-integration": {
-   "at": "2026-12-09T18:55:34.535Z",
-   "outcome": "no change proposed: The entry is accurate and up-to-date according to the provided sources."
+   "at": "2026-12-31T13:02:48.578Z",
+   "outcome": "no change proposed: None of the provided sources discuss renewable energy integration's impact on power‑industry CO₂ emissions, so no source demonstrates that the claim is wrong or outdated."
   },
   "renewable-energy-subsidies": {
-   "at": "2026-12-10T20:50:38.134Z",
-   "outcome": "no change proposed: The provided sources do not contain information that contradicts or updates the existing entry, so no corrections are proposed."
+   "at": "2026-12-31T13:02:48.578Z",
+   "outcome": "no change proposed: No source provides data on renewable energy subsidies or the cited 4.8% reduction, so the entry cannot be verified or corrected."
   },
   "renewable-energy-subsidies-wb-en-ghg-all-mt-ce-a": {
-   "at": "2026-12-10T20:50:38.134Z",
-   "outcome": "no change proposed: The entry's claim, limits, works_where, takes, and first_test fields are consistent with the information provided in the sources."
+   "at": "2026-12-31T13:02:48.578Z",
+   "outcome": "rejected"
   },
   "renewable-energy-subsidies-wb-en-ghg-ch4-mt-ce-a": {
    "at": "2026-12-10T20:50:38.134Z",
@@ -1974,6 +1974,35 @@
    "status": "rejected",
    "reason": "evidence check failed: the old text is not found exactly once in the source file",
    "at": "2026-12-30T12:48:09.470Z"
+  },
+  {
+   "id": "db9964dd935e",
+   "entry": "renewable-energy-subsidies-wb-en-ghg-all-mt-ce-a",
+   "field": "claim",
+   "old": "Renewable energy subsidies can reduce greenhouse gas emissions by 1.8 gigatons of CO2-equivalent per year, as stated in the National Renewable Energy Laboratory's report.",
+   "new": "Renewable energy subsidies can help reduce greenhouse gas emissions, but the exact reduction amount (e.g., 1.8 gigatons CO₂‑equivalent per year) is not established in the cited literature.",
+   "source": {
+    "url": "https://europepmc.org/article/MED/42115151",
+    "title": "Australian Climate Leadership in 2026: COP-Out or Step-Up for Health?"
+   },
+   "quote": "Decisions taken now will shape the health of millions... champion the end of fossil fuels.",
+   "why": "The provided sources discuss climate policy and the need for transition away from fossil fuels but do not supply the specific 1.8 Gt CO₂‑eq figure cited in the entry.",
+   "proposer": {
+    "id": "gpt-oss-120b",
+    "vendor": "openai",
+    "model": "@cf/openai/gpt-oss-120b"
+   },
+   "checks": {
+    "ok": false,
+    "failed": [
+     "the quote is not in the abstract",
+     "the old text is not found exactly once in the source file"
+    ]
+   },
+   "votes": [],
+   "status": "rejected",
+   "reason": "evidence check failed: the quote is not in the abstract; the old text is not found exactly once in the source file",
+   "at": "2026-12-31T13:02:48.578Z"
   }
  ],
  "health": {
@@ -2046,7 +2075,7 @@
    "last": "worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
   },
   "gpt-oss-120b": {
-   "calls": 80,
+   "calls": 83,
    "errors": 2,
    "last": "empty"
   },
@@ -2101,20 +2130,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-30T16:52:15.837Z",
-   "examined": 3,
-   "proposed": 2,
-   "accepted": 1,
-   "uncertain": 0,
-   "rejected": 1,
-   "pending": 0,
-   "none": 1,
-   "panel_failures": 0,
-   "failures": [
-    "gemma-4: empty"
-   ]
-  },
   {
    "at": "2026-12-01T23:49:37.766Z",
    "examined": 3,
@@ -2462,11 +2477,23 @@
    "none": 1,
    "panel_failures": 0,
    "failures": []
+  },
+  {
+   "at": "2026-12-31T13:02:48.578Z",
+   "examined": 3,
+   "proposed": 1,
+   "accepted": 0,
+   "uncertain": 0,
+   "rejected": 1,
+   "pending": 0,
+   "none": 2,
+   "panel_failures": 0,
+   "failures": []
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-12-30T12:48:09.470Z"
+ "at": "2026-12-31T13:02:48.578Z"
 }
