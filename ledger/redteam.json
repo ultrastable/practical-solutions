@@ -1,10 +1,10 @@
 {
  "schema": "ps-redteam/1",
- "at": "2026-12-30T12:15:03.426Z",
+ "at": "2026-12-31T12:42:33.770Z",
  "model": "workers-ai (tenant model Worker)",
  "bySubject": {
   "cash": {
-   "at": "2026-12-16T00:43:54.699Z",
+   "at": "2026-12-31T12:42:33.770Z",
    "family": "meta",
    "findings": [
     {
@@ -20,7 +20,7 @@
      "pass": "red_team",
      "q": 15,
      "challenge": "Inflation hurts local businesses",
-     "falsifier": "Data showing a significant increase in local business closures or revenue decline following the introduction of unconditional cash transfers",
+     "falsifier": "Data showing a significant increase in local business closures or revenue decline following the implementation of unconditional cash transfers",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -38,7 +38,7 @@
      "pass": "red_team",
      "q": 15,
      "challenge": "Long-term dependence on cash transfers",
-     "falsifier": "A longitudinal study showing that households receiving unconditional cash transfers exhibit decreased income-earning activities or asset accumulation over time",
+     "falsifier": "A long-term study showing that households receiving unconditional cash transfers exhibit decreased income-earning capabilities or increased dependence on transfers over time",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -46,14 +46,14 @@
    ]
   },
   "chlorine": {
-   "at": "2026-12-16T00:43:54.699Z",
+   "at": "2026-12-31T12:42:33.770Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Increased child mortality with chlorination",
-     "falsifier": "Observation of higher child mortality rates in communities with free, automatic or supervised chlorine dosing at community water points",
+     "challenge": "Ineffective Chlorine Dosing",
+     "falsifier": "Increased child mortality rates in areas with free, automatic, or supervised chlorine dosing at community water points",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -61,8 +61,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Vulnerable populations not using dispensers",
-     "falsifier": "Evidence of no reduction in child mortality among households that do not use the chlorine dispensers",
+     "challenge": "Inadequate User Adoption",
+     "falsifier": "Low usage rates of chlorine dispensers among households, particularly in areas with existing water treatment practices",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -70,8 +70,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assumed high usage of dispensers",
-     "falsifier": "Discovery of low dispenser usage rates due to lack of maintenance, user preference, or other factors",
+     "challenge": "Assumed Universal Access",
+     "falsifier": "Significant portions of the population lacking access to community water points with chlorine dosing",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -79,8 +79,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Ineffective chlorination in certain contexts",
-     "falsifier": "Studies showing no significant reduction in child mortality in areas where households already treat water or sources are piped and treated",
+     "challenge": "Ineffective Implementation",
+     "falsifier": "Poor maintenance, inadequate training, or insufficient supply chain for chlorine dispensers, leading to reduced effectiveness",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -868,14 +868,14 @@
    ]
   },
   "tb-community-screening": {
-   "at": "2026-12-16T00:43:54.699Z",
+   "at": "2026-12-31T12:42:33.770Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
      "challenge": "Ineffective Reduction",
-     "falsifier": "No significant decrease in tuberculosis cases after three yearly rounds of sputum testing",
+     "falsifier": "No significant difference in tuberculosis prevalence after three yearly rounds of sputum testing",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -883,17 +883,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assumed Cost-Effectiveness",
-     "falsifier": "Rapid tests are not cost-effective in low-prevalence settings, leading to wasted resources",
-     "severity": 2,
-     "source": "model",
-     "family": "meta"
-    },
-    {
-     "pass": "red_team",
-     "q": 15,
-     "challenge": "Inadequate Implementation",
-     "falsifier": "Poor adherence to the testing protocol or inadequate follow-up care for those testing positive",
+     "challenge": "Inadequate Resource Allocation",
+     "falsifier": "Alternative interventions, such as improved contact tracing or targeted testing, are more effective and efficient in reducing tuberculosis prevalence",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -901,13 +892,13 @@
    ]
   },
   "vita": {
-   "at": "2026-12-16T00:43:54.699Z",
+   "at": "2026-12-31T12:42:33.770Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Vitamin A supplementation has no effect on child mortality",
+     "challenge": "No effect on mortality",
      "falsifier": "A randomized controlled trial showing no significant difference in child mortality between vitamin A supplemented and non-supplemented groups",
      "severity": 2,
      "source": "model",
@@ -916,8 +907,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Vitamin A supplementation may harm children with adequate or excessive vitamin A levels",
-     "falsifier": "Reports of vitamin A toxicity or adverse effects in children who received high-dose capsules despite having sufficient vitamin A levels",
+     "challenge": "Assumed deficiency levels",
+     "falsifier": "Nationwide surveys indicating vitamin A deficiency levels below the threshold for supplementation benefits",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -925,17 +916,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assuming that high-dose vitamin A capsules are the most effective and efficient way to address deficiency",
-     "falsifier": "Studies showing that alternative interventions, such as food fortification or frequent low-dose supplementation, are more effective or cost-effective than high-dose capsules",
-     "severity": 2,
-     "source": "model",
-     "family": "meta"
-    },
-    {
-     "pass": "red_team",
-     "q": 15,
-     "challenge": "Inadequate monitoring and evaluation of vitamin A supplementation programs",
-     "falsifier": "Audits or evaluations revealing poor program implementation, inadequate coverage, or insufficient monitoring of outcomes",
+     "challenge": "Inadequate dosage or administration",
+     "falsifier": "Investigations revealing inconsistent or inadequate distribution of vitamin A capsules, leading to reduced efficacy",
      "severity": 2,
      "source": "model",
      "family": "meta"
