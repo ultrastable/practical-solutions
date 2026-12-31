@@ -1,10 +1,10 @@
 {
  "schema": "ps-impl-evidence/1",
- "at": "2026-12-31T17:28:45.122Z",
+ "at": "2026-12-31T23:51:33.785Z",
  "note": "Real papers with a DOI that resolved at Crossref and an abstract that names the intervention. A lead to read, never a finding.",
  "items": {
   "emissions-market": {
-   "at": "2026-12-24T19:12:09.692Z",
+   "at": "2026-12-31T23:51:31.308Z",
    "query": "regulated pollution market continuous monitoring",
    "hits": [
     {
@@ -24,7 +24,7 @@
    ]
   },
   "tb-community-screening": {
-   "at": "2026-12-24T19:12:18.553Z",
+   "at": "2026-12-31T23:51:31.986Z",
    "query": "Test adult high-burden community once symptoms",
    "hits": [
     {
@@ -51,7 +51,7 @@
    ]
   },
   "smartphones-for-women": {
-   "at": "2026-12-24T19:12:20.432Z",
+   "at": "2026-12-31T23:51:32.403Z",
    "query": "Give women smartphone",
    "hits": [
     {
@@ -67,18 +67,11 @@
      "doi": "10.1111/bdi.12609",
      "url": "https://doi.org/10.1111/bdi.12609",
      "abstract": "The Canadian Network for Mood and Anxiety Treatments (CANMAT) previously published treatment guidelines for bipolar disorder in 2005, along with international commentaries and subsequent updates in 2007, 2009, and 2013. The last two updates were published in collaboration with the International Society for Bipolar Disorders (ISBD). These 2018 CANMAT and ISBD Bipolar Treatment Guidelines represent the significant advances in the field since the last full edition was published in 2005, including updates to diagnosis and management as well as new research into pharmacological and psychological treatments. These advances have been translated into clear and easy to use recommendations for first, "
-    },
-    {
-     "title": "Exercise for preventing falls in older people living in the community",
-     "year": 2019,
-     "doi": "10.1002/14651858.cd012424.pub2",
-     "url": "https://doi.org/10.1002/14651858.cd012424.pub2",
-     "abstract": "BackgroundAt least one-third of community-dwelling people over 65 years of age fall each year. Exercises that target balance, gait and muscle strength have been found to prevent falls in these people. An up-to-date synthesis of the evidence is important given the major long-term consequences associated with falls and fall-related injuries OBJECTIVES: To assess the effects (benefits and harms) of exercise interventions for preventing falls in older people living in the community.Search methodsWe searched CENTRAL, MEDLINE, Embase, three other databases and two trial registers up to 2 May 2018, together with reference checking and contact with study authors to identify additional studies.Select"
     }
    ]
   },
   "clean-cooking": {
-   "at": "2026-12-24T19:12:20.874Z",
+   "at": "2026-12-31T23:51:32.901Z",
    "query": "Clean-fuel stoves",
    "hits": [
     {
@@ -104,7 +97,7 @@
    ]
   },
   "immunisation": {
-   "at": "2026-12-24T19:12:54.330Z",
+   "at": "2026-12-31T23:51:33.785Z",
    "query": "Reliable immunisation camps small incentive",
    "hits": [
     {
@@ -169,7 +162,7 @@
    "hits": []
   },
   "tuberculosis-intervention": {
-   "at": "2026-12-24T19:12:50.637Z",
+   "at": "2026-12-31T23:51:33.439Z",
    "query": "Improve TB Outcomes",
    "hits": [
     {
@@ -755,5 +748,30 @@
    ]
   }
  },
- "log": []
+ "log": [
+  {
+   "id": "emissions-market",
+   "event": "kept 2 of 8"
+  },
+  {
+   "id": "tb-community-screening",
+   "event": "kept 3 of 8"
+  },
+  {
+   "id": "smartphones-for-women",
+   "event": "kept 2 of 8"
+  },
+  {
+   "id": "clean-cooking",
+   "event": "kept 1 of 8"
+  },
+  {
+   "id": "tuberculosis-intervention",
+   "event": "kept 1 of 8"
+  },
+  {
+   "id": "immunisation",
+   "event": "kept 3 of 8"
+  }
+ ]
 }

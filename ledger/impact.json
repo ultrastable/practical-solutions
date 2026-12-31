@@ -1,12 +1,12 @@
 {
- "at": "2026-12-31T17:28:49.931Z",
+ "at": "2026-12-31T23:51:38.947Z",
  "readings": {
   "impact.ready_share": 0.5,
   "impact.held_back": 3,
   "impact.problems_covered": 0.952,
   "impact.problems_seeking": 773,
   "impact.catalogue_size": 85,
-  "reach.views_30d": 37258
+  "reach.views_30d": 37633
  },
  "assessments": [
   {
@@ -47,9 +47,9 @@
   {
    "id": "reach.views_30d",
    "status": "falling",
-   "gap": 5846,
-   "value": 37258,
-   "change": -0.0447
+   "gap": 5471,
+   "value": 37633,
+   "change": -0.0157
   }
  ],
  "series": {
@@ -181,6 +181,10 @@
    {
     "at": 1798675077017,
     "v": 0.5
+   },
+   {
+    "at": 1798761098942,
+    "v": 0.5
    }
   ],
   "impact.held_back": [
@@ -310,6 +314,10 @@
    },
    {
     "at": 1798675077017,
+    "v": 3
+   },
+   {
+    "at": 1798761098942,
     "v": 3
    }
   ],
@@ -441,6 +449,10 @@
    {
     "at": 1798675077017,
     "v": 0.952
+   },
+   {
+    "at": 1798761098942,
+    "v": 0.952
    }
   ],
   "impact.catalogue_size": [
@@ -570,6 +582,10 @@
    },
    {
     "at": 1798675077017,
+    "v": 85
+   },
+   {
+    "at": 1798761098942,
     "v": 85
    }
   ],
@@ -701,6 +717,10 @@
    {
     "at": 1798675077017,
     "v": 37258
+   },
+   {
+    "at": 1798761098942,
+    "v": 37633
    }
   ],
   "impact.problems_seeking": [
@@ -830,6 +850,10 @@
    },
    {
     "at": 1798675077017,
+    "v": 773
+   },
+   {
+    "at": 1798761098942,
     "v": 773
    }
   ]
@@ -1950,7 +1974,10 @@
    "predicted": 0.516,
    "due": 1798744380304,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
-   "at": 1798139588053
+   "at": 1798139588053,
+   "outcome": "missed",
+   "settled_at": 1798761098942,
+   "reading": 0.5
   },
   {
    "key": "ready:cash",
@@ -1961,7 +1988,10 @@
    "predicted": 0.516,
    "due": 1798744380304,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
-   "at": 1798139588053
+   "at": 1798139588053,
+   "outcome": "missed",
+   "settled_at": 1798761098942,
+   "reading": 0.5
   },
   {
    "key": "ready:rural-electrification",
@@ -1972,7 +2002,10 @@
    "predicted": 0.516,
    "due": 1798744380304,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
-   "at": 1798139588053
+   "at": 1798139588053,
+   "outcome": "missed",
+   "settled_at": 1798761098942,
+   "reading": 0.5
   },
   {
    "key": "ready:graduation",
@@ -1983,7 +2016,10 @@
    "predicted": 0.516,
    "due": 1798744380304,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
-   "at": 1798139588053
+   "at": 1798139588053,
+   "outcome": "missed",
+   "settled_at": 1798761098942,
+   "reading": 0.5
   },
   {
    "key": "ready:clean-cooking",
@@ -1994,7 +2030,10 @@
    "predicted": 0.516,
    "due": 1798744380304,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
-   "at": 1798139588053
+   "at": 1798139588053,
+   "outcome": "missed",
+   "settled_at": 1798761098942,
+   "reading": 0.5
   },
   {
    "key": "ready:latrine-subsidy",
@@ -2005,7 +2044,10 @@
    "predicted": 0.516,
    "due": 1798744380304,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
-   "at": 1798139588053
+   "at": 1798139588053,
+   "outcome": "missed",
+   "settled_at": 1798761098942,
+   "reading": 0.5
   },
   {
    "key": "ready:tuberculosis-intervention",
