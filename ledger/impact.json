@@ -1,12 +1,12 @@
 {
- "at": "2026-12-31T07:12:36.050Z",
+ "at": "2026-12-31T17:28:49.931Z",
  "readings": {
   "impact.ready_share": 0.5,
   "impact.held_back": 3,
   "impact.problems_covered": 0.952,
   "impact.problems_seeking": 773,
   "impact.catalogue_size": 85,
-  "reach.views_30d": 36614
+  "reach.views_30d": 37258
  },
  "assessments": [
   {
@@ -47,9 +47,9 @@
   {
    "id": "reach.views_30d",
    "status": "falling",
-   "gap": 6490,
-   "value": 36614,
-   "change": -0.0596
+   "gap": 5846,
+   "value": 37258,
+   "change": -0.0447
   }
  ],
  "series": {
@@ -700,7 +700,7 @@
    },
    {
     "at": 1798675077017,
-    "v": 36614
+    "v": 37258
    }
   ],
   "impact.problems_seeking": [
@@ -1866,7 +1866,10 @@
    "predicted": 2,
    "due": 1798714370385,
    "prediction": "impact.held_back <= 2 within 168 h",
-   "at": 1798109577605
+   "at": 1798109577605,
+   "outcome": "missed",
+   "settled_at": 1798738129924,
+   "reading": 3
   },
   {
    "key": "held:tb-community-screening",
@@ -1877,7 +1880,10 @@
    "predicted": 2,
    "due": 1798714370385,
    "prediction": "impact.held_back <= 2 within 168 h",
-   "at": 1798109577605
+   "at": 1798109577605,
+   "outcome": "missed",
+   "settled_at": 1798738129924,
+   "reading": 3
   },
   {
    "key": "held:smartphones-for-women",
@@ -1888,7 +1894,10 @@
    "predicted": 2,
    "due": 1798714370385,
    "prediction": "impact.held_back <= 2 within 168 h",
-   "at": 1798109577605
+   "at": 1798109577605,
+   "outcome": "missed",
+   "settled_at": 1798738129924,
+   "reading": 3
   },
   {
    "key": "seek:wb-sm-pop-opip-ea",
@@ -1899,7 +1908,10 @@
    "predicted": 763.25,
    "due": 1798714370385,
    "prediction": "impact.problems_seeking <= 763.25 within 168 h",
-   "at": 1798109577605
+   "at": 1798109577605,
+   "outcome": "missed",
+   "settled_at": 1798738129924,
+   "reading": 773
   },
   {
    "key": "seek:wb-sm-pop-opip-eo",
@@ -1910,7 +1922,10 @@
    "predicted": 763.25,
    "due": 1798714370385,
    "prediction": "impact.problems_seeking <= 763.25 within 168 h",
-   "at": 1798109577605
+   "at": 1798109577605,
+   "outcome": "missed",
+   "settled_at": 1798738129924,
+   "reading": 773
   },
   {
    "key": "seek:wb-sm-pop-idpc",
@@ -1921,7 +1936,10 @@
    "predicted": 763.25,
    "due": 1798714370385,
    "prediction": "impact.problems_seeking <= 763.25 within 168 h",
-   "at": 1798109577605
+   "at": 1798109577605,
+   "outcome": "missed",
+   "settled_at": 1798738129924,
+   "reading": 773
   },
   {
    "key": "ready:immunisation",
