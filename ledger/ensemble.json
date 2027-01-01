@@ -210,16 +210,16 @@
    "outcome": "rejected"
   },
   "renewable-energy-subsidies-wb-en-ghg-ch4-mt-ce-a": {
-   "at": "2026-12-10T20:50:38.134Z",
-   "outcome": "no change proposed: None of the provided sources contain information about renewable energy subsidies, methane emission reductions, limits set by IEA/UNEP, or related testing, so no field can be verified or corrected."
+   "at": "2027-01-01T13:37:21.988Z",
+   "outcome": "no change proposed: None of the provided abstracts contain data on renewable energy subsidies reducing methane emissions, so no field can be corrected based on these sources."
   },
   "renewable-energy-subsidies-wb-en-ghg-co2-mt-ce-a": {
-   "at": "2026-12-11T21:55:54.821Z",
-   "outcome": "no change proposed: None of the sources provide relevant information to correct or update the entry."
+   "at": "2027-01-01T13:37:21.988Z",
+   "outcome": "no change proposed: None of the provided sources address renewable energy subsidies or quantify a 10% emission reduction, so the entry cannot be verified or corrected based on them."
   },
   "renewable-energy-subsidies-wb-en-ghg-co2-zg-ar5": {
-   "at": "2026-12-11T21:55:54.821Z",
-   "outcome": "rejected"
+   "at": "2027-01-01T13:37:21.988Z",
+   "outcome": "no change proposed: The provided sources do not contain information that directly contradicts or updates the fields in the entry."
   },
   "supplementary-nutrition-programs": {
    "at": "2026-12-11T21:55:54.821Z",
@@ -2075,12 +2075,12 @@
    "last": "worker-ai HTTP 502 5028: @cf/nvidia/nemotron-3-120b-a12b was deprecated on 2026-11-20. See the model catalog"
   },
   "gpt-oss-120b": {
-   "calls": 83,
+   "calls": 85,
    "errors": 2,
    "last": "empty"
   },
   "llama-3.3-70b": {
-   "calls": 23,
+   "calls": 24,
    "errors": 0
   }
  },
@@ -2130,18 +2130,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-01T23:49:37.766Z",
-   "examined": 3,
-   "proposed": 1,
-   "accepted": 0,
-   "uncertain": 0,
-   "rejected": 1,
-   "pending": 0,
-   "none": 2,
-   "panel_failures": 0,
-   "failures": []
-  },
   {
    "at": "2026-12-03T04:58:35.833Z",
    "examined": 3,
@@ -2489,11 +2477,23 @@
    "none": 2,
    "panel_failures": 0,
    "failures": []
+  },
+  {
+   "at": "2027-01-01T13:37:21.988Z",
+   "examined": 3,
+   "proposed": 0,
+   "accepted": 0,
+   "uncertain": 0,
+   "rejected": 0,
+   "pending": 0,
+   "none": 3,
+   "panel_failures": 0,
+   "failures": []
   }
  ],
  "metrics": {
   "measured": false,
   "pairs": []
  },
- "at": "2026-12-31T13:02:48.578Z"
+ "at": "2027-01-01T13:37:21.988Z"
 }
