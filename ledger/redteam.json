@@ -1,6 +1,6 @@
 {
  "schema": "ps-redteam/1",
- "at": "2026-12-31T12:42:33.770Z",
+ "at": "2027-01-01T13:10:30.743Z",
  "model": "workers-ai (tenant model Worker)",
  "bySubject": {
   "cash": {
@@ -88,14 +88,14 @@
    ]
   },
   "clean-cooking": {
-   "at": "2026-12-16T15:37:34.112Z",
+   "at": "2027-01-01T13:10:30.743Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assumes no significant reduction in severe infant pneumonia",
-     "falsifier": "A subsequent large-scale trial demonstrating a clear and significant reduction in severe infant pneumonia among infants in households using LPG stoves",
+     "challenge": "Alternative fuel sources have significant health benefits",
+     "falsifier": "A study showing significant reduction in severe infant pneumonia with consistent LPG stove use",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -103,8 +103,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Ignores potential benefits for other vulnerable populations",
-     "falsifier": "Evidence showing that LPG stoves significantly reduce pneumonia incidence among elderly or immunocompromised individuals",
+     "challenge": "Vulnerable populations are not affected by mixed fuel use",
+     "falsifier": "Data showing increased pneumonia rates in infants from households with mixed fuel use",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -112,8 +112,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assumes mixed fuel use is the primary factor influencing outcomes",
-     "falsifier": "Studies indicating that consistent use of LPG stoves, without mixing with other fuels, leads to significant health benefits",
+     "challenge": "Consistent LPG stove use is assumed in all households",
+     "falsifier": "Surveys indicating widespread inconsistent use of LPG stoves among trial participants",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -121,8 +121,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Overlooks potential methodological limitations or biases in the trial",
-     "falsifier": "A re-analysis of the trial data using alternative statistical methods or addressing previously unaccounted biases that reveals a significant reduction in severe infant pneumonia",
+     "challenge": "The trial's methodology is sound and unbiased",
+     "falsifier": "A review revealing significant methodological flaws or biases in the trial's design or execution",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -130,14 +130,14 @@
    ]
   },
   "deworming": {
-   "at": "2026-12-16T15:37:34.112Z",
+   "at": "2027-01-01T13:10:30.743Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "No significant impact on attendance",
-     "falsifier": "A study showing no correlation between deworming and attendance rates",
+     "challenge": "Lack of significant impact on attendance",
+     "falsifier": "A study showing no correlation between deworming treatment and increased school attendance",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -145,8 +145,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Potential harm to children with unnecessary treatment",
-     "falsifier": "Evidence of adverse effects from mass deworming treatment",
+     "challenge": "Potential harm to children due to over-treatment or side effects",
+     "falsifier": "Evidence of significant adverse effects or increased morbidity in treated children",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -154,8 +154,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assumption of high worm infestation rates",
-     "falsifier": "Data showing low worm infestation rates in treated populations",
+     "challenge": "Assumption of uniform worm infestation rates",
+     "falsifier": "Data showing significant variability in worm infestation rates among treated populations",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -163,8 +163,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Inadequate consideration of external factors",
-     "falsifier": "A study controlling for external factors (e.g., nutrition, healthcare) showing no effect of deworming",
+     "challenge": "Inadequate consideration of external factors influencing treatment outcomes",
+     "falsifier": "A study identifying external factors (e.g., nutrition, healthcare access) that significantly impact treatment efficacy",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -172,14 +172,14 @@
    ]
   },
   "emissions-market": {
-   "at": "2026-12-16T15:37:34.112Z",
+   "at": "2027-01-01T13:10:30.743Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
      "challenge": "Emissions increased under the cap-and-trade market",
-     "falsifier": "Higher emissions levels at plants in the market compared to those under standard rules",
+     "falsifier": "Observation of higher emissions at plants in the market compared to those under standard rules",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -187,8 +187,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Local communities experience adverse health effects",
-     "falsifier": "Increased respiratory problems or other health issues in areas surrounding plants participating in the cap-and-trade market",
+     "challenge": "Local communities are negatively impacted by the cap-and-trade market",
+     "falsifier": "Evidence of adverse health effects or decreased air quality in surrounding areas",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -197,7 +197,7 @@
      "pass": "red_team",
      "q": 15,
      "challenge": "Assuming continuous monitoring is effective and unbiased",
-     "falsifier": "Discovery of inaccuracies or inconsistencies in the monitoring data that skew the results",
+     "falsifier": "Discovery of monitoring errors or biases that skew emissions data",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -205,8 +205,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Inadequate enforcement or cheating by plants",
-     "falsifier": "Evidence of plants manipulating emissions data or failing to comply with market regulations without facing consequences",
+     "challenge": "The cap-and-trade market is not scalable or generalizable",
+     "falsifier": "Failure to replicate emissions reductions in other cities or industries",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -925,14 +925,14 @@
    ]
   },
   "women-leaders": {
-   "at": "2026-12-16T15:37:34.112Z",
+   "at": "2027-01-01T13:10:30.743Z",
    "family": "meta",
    "findings": [
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Lack of impact on funding priorities",
-     "falsifier": "No significant difference in funding allocations between councils with female and male heads",
+     "challenge": "Lack of representation effectiveness",
+     "falsifier": "Observation of no significant change in funding priorities after reservation of village-council head posts for women",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -940,8 +940,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Negative consequences for men or other groups",
-     "falsifier": "Evidence of decreased funding for projects benefiting men or other demographics in councils with reserved female leadership",
+     "challenge": "Inequitable distribution of resources",
+     "falsifier": "Evidence of men or other groups being disproportionately harmed or disadvantaged by the changed funding priorities",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -949,8 +949,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Assumed representation of women's interests",
-     "falsifier": "Studies showing that female council heads do not accurately represent the preferences of women in their constituency",
+     "challenge": "Assumed homogeneous female preferences",
+     "falsifier": "Discovery of diverse and conflicting preferences among women, leading to inconsistent or ineffective representation",
      "severity": 2,
      "source": "model",
      "family": "meta"
@@ -958,8 +958,8 @@
     {
      "pass": "red_team",
      "q": 15,
-     "challenge": "Ineffective implementation or unintended consequences",
-     "falsifier": "Investigations revealing that the reservation policy led to tokenism, decreased effectiveness, or other unintended negative outcomes",
+     "challenge": "Inadequate consideration of contextual factors",
+     "falsifier": "Identification of external factors (e.g., economic conditions, social norms) that outweigh the impact of reserved leadership seats on funding priorities",
      "severity": 2,
      "source": "model",
      "family": "meta"
