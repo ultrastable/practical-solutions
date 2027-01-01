@@ -42,9 +42,9 @@
    "why": "no usable source for \"job placement youth employment\""
   },
   "wb-dt-oda-odat-mp-zs": {
-   "n": 3,
-   "at": "2026-12-21T19:03:47.371Z",
-   "why": "no usable source for \"trade facilitation agreement imports rise\""
+   "n": 4,
+   "at": "2027-01-01T08:23:10.032Z",
+   "why": "no usable source for \"trade capacity building imports growth\""
   },
   "wb-dt-oda-odat-gi-zs": {
    "n": 2,
@@ -67,19 +67,9 @@
    "why": "no usable source for \"protected area expansion ecosystem services\""
   },
   "wb-eg-fec-rnew-zs": {
-   "n": 2,
-   "at": "2026-12-16T21:32:53.416Z",
-   "why": "no usable source for \"wind farms boost renewable energy\""
-  },
-  "wb-iq-cpa-tran-xq": {
-   "n": 2,
-   "at": "2026-12-16T21:47:46.525Z",
-   "why": "no usable source for \"e government transparency accountability\""
-  },
-  "sdg-14-5-1": {
-   "n": 2,
-   "at": "2026-12-16T21:50:39.075Z",
-   "why": "no usable source for \"sustainable fishing practices marine ecosystem\""
+   "n": 3,
+   "at": "2027-01-01T08:23:23.365Z",
+   "why": "no usable source for \"wind farm investments renewable energy production\""
   },
   "sdg-7-a-1": {
    "n": 2,
@@ -102,24 +92,19 @@
    "why": "no usable source for \"community literacy initiatives female empowerment\""
   },
   "wb-bx-trf-pwkr-dt-gd-zs": {
-   "n": 5,
-   "at": "2026-12-21T19:03:43.133Z",
-   "why": "no usable source for \"migrant worker remittance services\""
+   "n": 6,
+   "at": "2027-01-01T08:23:06.640Z",
+   "why": "no usable source for \"cross border payment remittance facilitation\""
   },
   "wb-sl-emp-vuln-ma-zs": {
-   "n": 2,
-   "at": "2026-12-21T19:05:51.447Z",
-   "why": "no usable source for \"apprenticeship schemes job security\""
+   "n": 3,
+   "at": "2027-01-01T08:23:15.681Z",
+   "why": "no usable source for \"apprenticeship schemes skill acquisition\""
   },
   "sdg-2-1-1": {
    "n": 1,
    "at": "2026-12-16T21:46:23.181Z",
    "why": "no usable source for \"community gardens increase food access\""
-  },
-  "wb-er-ptd-totl-zs": {
-   "n": 1,
-   "at": "2026-12-16T21:48:34.729Z",
-   "why": "no usable source for \"sustainable land use conservation outcomes\""
   },
   "sdg-15-1-2": {
    "n": 1,
@@ -1737,19 +1722,19 @@
    "why": "no candidate had usable sources"
   },
   "wb-en-atm-pm25-mc-zs": {
-   "n": 1,
-   "at": "2026-12-17T10:34:09.487Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'catalogue and all routes together are too slow' | not ok 358 - every user story passes against the rendered site | error: |-"
+   "n": 2,
+   "at": "2027-01-01T08:23:20.951Z",
+   "why": "no usable source for \"clean energy air pollution mitigation\""
   },
   "sdg-6-4-2": {
-   "n": 1,
-   "at": "2026-12-21T19:08:52.025Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
+   "n": 2,
+   "at": "2027-01-01T08:23:13.315Z",
+   "why": "no usable source for \"efficient irrigation reduces withdrawal\""
   },
   "sdg-15-5-1": {
-   "n": 1,
-   "at": "2026-12-21T19:09:15.018Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
+   "n": 2,
+   "at": "2027-01-01T08:23:18.015Z",
+   "why": "no usable source for \"protected area establishment species protection\""
   },
   "who-finprotection-imp-np-rel-level-sh": {
    "n": 1,
@@ -1767,19 +1752,19 @@
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
   },
   "wb-se-pre-tcaq-zs": {
-   "n": 1,
-   "at": "2026-12-31T18:49:14.765Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
+   "n": 2,
+   "at": "2027-01-01T08:22:52.241Z",
+   "why": "no usable source for \"professional development teacher effectiveness preprimary\""
   },
   "wb-en-ghg-n2o-pi-mt-ce-ar5": {
-   "n": 1,
-   "at": "2026-12-31T18:49:33.164Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
+   "n": 2,
+   "at": "2027-01-01T08:22:54.750Z",
+   "why": "no usable source for \"fuel switching reduces N2O pollution\""
   },
   "who-finprotection-imp-prel-level-million": {
-   "n": 1,
-   "at": "2026-12-31T18:49:51.755Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 336 - POST-QUALITY-1: no post trails off, has one link, and wording matches the evidence grade | error:"
+   "n": 2,
+   "at": "2027-01-01T08:23:00.896Z",
+   "why": "no usable source for \"microfinance alleviates health costs\""
   },
   "wb-sn-itk-msfi-zs": {
    "n": 1,
@@ -1792,9 +1777,9 @@
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 205 - from birth, the loop runs by itself: detect, verify by a different reviewer, publish, predict, sc"
   },
   "sdg-2-1-2": {
-   "n": 1,
-   "at": "2027-01-01T00:41:08.984Z",
-   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 205 - from birth, the loop runs by itself: detect, verify by a different reviewer, publish, predict, sc"
+   "n": 2,
+   "at": "2027-01-01T08:23:03.660Z",
+   "why": "no usable source for \"agriculture training enhances food availability\""
   },
   "tuberculosis-intervention": {
    "n": 1,
@@ -1809,6 +1794,21 @@
   "wb-se-pre-tcaq-fe-zs": {
    "n": 1,
    "at": "2027-01-01T07:36:06.761Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
+  },
+  "wb-iq-cpa-tran-xq": {
+   "n": 1,
+   "at": "2027-01-01T08:25:25.663Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
+  },
+  "wb-er-ptd-totl-zs": {
+   "n": 1,
+   "at": "2027-01-01T08:25:52.121Z",
+   "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
+  },
+  "sdg-14-5-1": {
+   "n": 1,
+   "at": "2027-01-01T08:26:18.619Z",
    "why": "held back by the test suite: not ok 24 - ASK-2: every suggested question answers well with no model, from solutions or the catalogue, with links that exist | error: |- | not ok 54 - change posts fit the limit, carry the link and the hook, and never oversell a contested entry | error: |- | not ok 104 - every page and data route renders within the CPU budget (catalogue build included) | error: 'cata"
   }
  },
@@ -2165,5 +2165,5 @@
    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   }
  ],
- "at": "2027-01-01T07:36:06.765Z"
+ "at": "2027-01-01T08:26:18.622Z"
 }
