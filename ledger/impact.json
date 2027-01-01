@@ -1,12 +1,12 @@
 {
- "at": "2026-12-31T23:51:38.947Z",
+ "at": "2027-01-01T07:33:12.671Z",
  "readings": {
   "impact.ready_share": 0.5,
   "impact.held_back": 3,
   "impact.problems_covered": 0.952,
   "impact.problems_seeking": 773,
   "impact.catalogue_size": 85,
-  "reach.views_30d": 37633
+  "reach.views_30d": 36718
  },
  "assessments": [
   {
@@ -47,9 +47,9 @@
   {
    "id": "reach.views_30d",
    "status": "falling",
-   "gap": 5471,
-   "value": 37633,
-   "change": -0.0157
+   "gap": 6386,
+   "value": 36718,
+   "change": -0.0369
   }
  ],
  "series": {
@@ -720,7 +720,7 @@
    },
    {
     "at": 1798761098942,
-    "v": 37633
+    "v": 36718
    }
   ],
   "impact.problems_seeking": [
@@ -2114,6 +2114,72 @@
    "due": 1799305951895,
    "prediction": "reach.views_30d >= 36714 within 168 h",
    "at": 1798701156050
+  },
+  {
+   "key": "ready:teacher-training-programs",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.516,
+   "due": 1799393585234,
+   "prediction": "impact.ready_share >= 0.516 within 168 h",
+   "at": 1798788792671
+  },
+  {
+   "key": "ready:sustainable-agriculture-practices",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.516,
+   "due": 1799393585234,
+   "prediction": "impact.ready_share >= 0.516 within 168 h",
+   "at": 1798788792671
+  },
+  {
+   "key": "ready:f-gas-emission-reduction",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.516,
+   "due": 1799393585234,
+   "prediction": "impact.ready_share >= 0.516 within 168 h",
+   "at": 1798788792671
+  },
+  {
+   "key": "ready:renewable-energy-subsidies",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.516,
+   "due": 1799393585234,
+   "prediction": "impact.ready_share >= 0.516 within 168 h",
+   "at": 1798788792671
+  },
+  {
+   "key": "ready:emergency-shelter-provision",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.516,
+   "due": 1799393585234,
+   "prediction": "impact.ready_share >= 0.516 within 168 h",
+   "at": 1798788792671
+  },
+  {
+   "key": "ready:lifestyle-intervention-program-for-diabetes",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.516,
+   "due": 1799393585234,
+   "prediction": "impact.ready_share >= 0.516 within 168 h",
+   "at": 1798788792671
   }
  ]
 }
