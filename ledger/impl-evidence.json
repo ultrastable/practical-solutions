@@ -1,6 +1,6 @@
 {
  "schema": "ps-impl-evidence/1",
- "at": "2027-01-01T07:33:01.128Z",
+ "at": "2027-01-01T17:41:16.242Z",
  "note": "Real papers with a DOI that resolved at Crossref and an abstract that names the intervention. A lead to read, never a finding.",
  "items": {
   "emissions-market": {
@@ -694,7 +694,7 @@
    ]
   },
   "teacher-training-programs-wb-se-sec-tcaq-up-ma-z": {
-   "at": "2026-12-25T11:00:27.147Z",
+   "at": "2027-01-01T17:41:15.836Z",
    "query": "Implement Teacher Training Programs increase percentage",
    "hits": [
     {
@@ -721,7 +721,7 @@
    ]
   },
   "leak-detection-and-repair": {
-   "at": "2026-12-25T11:00:28.142Z",
+   "at": "2027-01-01T17:41:16.242Z",
    "query": "Reduce Methane Emissions from Fugitive Emissions",
    "hits": [
     {
@@ -750,27 +750,11 @@
  },
  "log": [
   {
-   "id": "teacher-training-programs",
+   "id": "teacher-training-programs-wb-se-sec-tcaq-up-ma-z",
    "event": "kept 3 of 8"
   },
   {
-   "id": "sustainable-agriculture-practices",
-   "event": "kept 3 of 8"
-  },
-  {
-   "id": "f-gas-emission-reduction",
-   "event": "kept 3 of 8"
-  },
-  {
-   "id": "renewable-energy-subsidies",
-   "event": "kept 3 of 8"
-  },
-  {
-   "id": "emergency-shelter-provision",
-   "event": "kept 3 of 8"
-  },
-  {
-   "id": "lifestyle-intervention-program-for-diabetes",
+   "id": "leak-detection-and-repair",
    "event": "kept 3 of 8"
   }
  ]
