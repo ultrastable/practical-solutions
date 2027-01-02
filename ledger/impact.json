@@ -1,12 +1,12 @@
 {
- "at": "2027-01-02T00:03:53.019Z",
+ "at": "2027-01-02T06:59:53.231Z",
  "readings": {
   "impact.ready_share": 0.5,
   "impact.held_back": 3,
   "impact.problems_covered": 0.952,
   "impact.problems_seeking": 773,
   "impact.catalogue_size": 85,
-  "reach.views_30d": 36555
+  "reach.views_30d": 36815
  },
  "assessments": [
   {
@@ -47,9 +47,9 @@
   {
    "id": "reach.views_30d",
    "status": "falling",
-   "gap": 6549,
-   "value": 36555,
-   "change": -0.0366
+   "gap": 6289,
+   "value": 36815,
+   "change": -0.0306
   }
  ],
  "series": {
@@ -740,7 +740,7 @@
    },
    {
     "at": 1798848224782,
-    "v": 36555
+    "v": 36815
    }
   ],
   "impact.problems_seeking": [
@@ -2110,7 +2110,10 @@
    "predicted": 37670,
    "due": 1798854003777,
    "prediction": "reach.views_30d >= 37670 within 168 h",
-   "at": 1798249206579
+   "at": 1798249206579,
+   "outcome": "missed",
+   "settled_at": 1798873188545,
+   "reading": 36815
   },
   {
    "key": "reach:surface:2973",
@@ -2121,7 +2124,10 @@
    "predicted": 37670,
    "due": 1798854003777,
    "prediction": "reach.views_30d >= 37670 within 168 h",
-   "at": 1798249206579
+   "at": 1798249206579,
+   "outcome": "missed",
+   "settled_at": 1798873188545,
+   "reading": 36815
   },
   {
    "key": "reach:index:2974",
@@ -2331,6 +2337,50 @@
    "due": 1799453024782,
    "prediction": "impact.ready_share >= 0.516 within 168 h",
    "at": 1798848233019
+  },
+  {
+   "key": "ready:manure-management-practices",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.516,
+   "due": 1799477988545,
+   "prediction": "impact.ready_share >= 0.516 within 168 h",
+   "at": 1798873193230
+  },
+  {
+   "key": "ready:job-training-programs",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.516,
+   "due": 1799477988545,
+   "prediction": "impact.ready_share >= 0.516 within 168 h",
+   "at": 1798873193230
+  },
+  {
+   "key": "ready:teacher-training-programs-wb-se-sec-tcaq-up-ma-z",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.516,
+   "due": 1799477988545,
+   "prediction": "impact.ready_share >= 0.516 within 168 h",
+   "at": 1798873193230
+  },
+  {
+   "key": "ready:leak-detection-and-repair",
+   "lever": "raise-ready",
+   "metric": "impact.ready_share",
+   "op": ">=",
+   "base": 0.5,
+   "predicted": 0.516,
+   "due": 1799477988545,
+   "prediction": "impact.ready_share >= 0.516 within 168 h",
+   "at": 1798873193231
   }
  ]
 }
